@@ -8,6 +8,7 @@ output/pdf/*_pages/
 outputs/**/*_pages/
 outputs/**/qa_*.png
 outputs/metadata/figures/histograms/irpf_distribution_histograms.pdf
+outputs/metadata/figures/ccdfs/irpf_distribution_ccdfs_usd_2026.pdf
 data/raw/pdfs/cache/**
 data/raw/pdfs/private/**
 data/raw/pdfs/tmp/**
