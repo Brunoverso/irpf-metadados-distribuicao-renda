@@ -30,15 +30,17 @@ PLOT_LEFT = 180
 PLOT_RIGHT = 90
 PLOT_TOP = 180
 PLOT_BOTTOM = 240
+PDF_GRID_COLUMNS = 3
+PDF_GRID_ROWS = 2
 
 FREQUENCY_FIELDS = [
-    ("pessoas_fisicas_notificadas", "Pessoas fisicas notificadas"),
-    ("contribuintes_total", "Contribuintes"),
-    ("declarantes", "Declarantes"),
-    ("declarantes_total", "Declarantes"),
-    ("numero_declarantes", "Declarantes"),
-    ("numero_declaracoes", "Declaracoes"),
-    ("quantidade_declarantes", "Declarantes"),
+    ("pessoas_fisicas_notificadas", "Notified individuals"),
+    ("contribuintes_total", "Taxpayers"),
+    ("declarantes", "Filers"),
+    ("declarantes_total", "Filers"),
+    ("numero_declarantes", "Filers"),
+    ("numero_declaracoes", "Returns"),
+    ("quantidade_declarantes", "Filers"),
 ]
 
 BRACKET_LABEL_FIELDS = [
@@ -79,13 +81,14 @@ MANIFEST_FIELDS = [
     "frequency_field",
     "frequency_label",
     "threshold_unit",
+    "endnote_number",
     "figure_svg",
     "figure_pdf",
     "points_csv",
-    "fonte",
-    "pagina_pdf",
-    "pagina_impressa",
-    "quadro",
+    "source_citation",
+    "pdf_page",
+    "printed_page",
+    "table_label",
     "note",
 ]
 
@@ -271,6 +274,56 @@ def first_nonempty(row: dict[str, str], fields: list[str]) -> str:
     return ""
 
 
+def english_scope(value: str) -> str:
+    value = ascii_text(value)
+    if value.lower() == "brasil":
+        return "Brazil"
+    return value
+
+
+def english_table_label(value: str) -> str:
+    value = ascii_text(value)
+    if not value:
+        return ""
+
+    exact = {
+        "Tabela sem numero": "Unnumbered table",
+        "Tabelas sem numero das paginas 71 e 77": "Unnumbered tables on pages 71 and 77",
+        "Tabela beta - Contribuintes no Distrito Federal e sua renda liquida por classes de renda - 1934/44": (
+            "Table beta - Taxpayers in the Federal District and their net income by income classes - 1934/44"
+        ),
+        "Tabela 03 - Renda tributavel bruta, por faixas de renda": (
+            "Table 03 - Gross taxable income by income brackets"
+        ),
+        "Tabela 46 - Distribuicao da Renda Bruta para o ano de 2006": (
+            "Table 46 - Gross income distribution for 2006"
+        ),
+        "Tabela 8 - Resumo das declaracoes por tipo de formulario, UF e faixa de rendimentos totais em salarios minimos": (
+            "Table 8 - Summary of returns by form type, state, and total income bracket in minimum wages"
+        ),
+        "Tabela 8 - Resumo das Declaracoes por Tipo de Formulario, UF e Faixa de Rendimentos Totais em salarios-minimos": (
+            "Table 8 - Summary of returns by form type, state, and total income bracket in minimum wages"
+        ),
+        "Tabela 9 - Resumo das Declaracoes Por Faixa de Rendimentos Totais": (
+            "Table 9 - Summary of returns by total income bracket"
+        ),
+        "Tabela 9 - Resumo das Declaracoes Por Faixa de Rendimentos Totais em salarios minimos": (
+            "Table 9 - Summary of returns by total income bracket in minimum wages"
+        ),
+        "Tabela 9 - Resumo das Declaracoes Por Faixa de Rendimentos Totais em salarios-minimos": (
+            "Table 9 - Summary of returns by total income bracket in minimum wages"
+        ),
+    }
+    if value in exact:
+        return exact[value]
+
+    value = re.sub(r"^Quadro n\.?\s*", "Table ", value, flags=re.IGNORECASE)
+    value = re.sub(r"^Quadro\s+", "Table ", value, flags=re.IGNORECASE)
+    value = re.sub(r"^Tabela\s+", "Table ", value, flags=re.IGNORECASE)
+    value = re.sub(r"^Anexo\s+", "Appendix ", value, flags=re.IGNORECASE)
+    return value
+
+
 def value_lookup(
     value_rows: list[dict[str, str]],
 ) -> dict[tuple[str, str, str], dict[str, tuple[float, str, str]]]:
@@ -451,7 +504,7 @@ def make_ccdf_spec(
 
     year = clean(rows[0].get("calendar_year"))
     source_table_id = clean(rows[0].get("source_table_id"))
-    scope = ascii_text(first_present(rows, "geographic_scope") or first_present(rows, "unidade_geografica"))
+    scope = english_scope(first_present(rows, "geographic_scope") or first_present(rows, "unidade_geografica"))
     tax_return_year = clean(first_present(rows, "tax_return_year") or first_present(rows, "ano_exercicio"))
     source_block = clean(first_present(rows, "source_block") or first_present(rows, "fonte_bloco"))
     ccdf_id = f"irpf_ccdf_{year}_{slugify(source_table_id, 86)}"
@@ -460,19 +513,20 @@ def make_ccdf_spec(
     title_parts = [f"CCDF IRPF {year}"]
     if scope:
         title_parts.append(scope)
-    title_parts.append("renda liquida")
+    title_parts.append("Net income")
     title = " - ".join(title_parts)
     source = ascii_text(first_present(rows, "fonte"))
     subtitle = source[:167].rstrip() + "..." if len(source) > 170 else source
     note = (
-        "CCDF: proporcao acumulada de declarantes/contribuintes com renda >= limite inferior da faixa. "
-        "Eixo X em US$ de 2026; limites iguais a zero entram no total, mas nao no eixo log."
+        "CCDF: cumulative share of filers, taxpayers, or notified individuals with income greater than or equal "
+        "to the lower bracket threshold. X-axis in 2026 USD; zero thresholds enter the denominator but are omitted "
+        "from the log axis."
     )
-    if scope and scope.lower() != "brasil":
-        note += f" Serie regional/local: {scope}."
+    if scope and scope.lower() != "brazil":
+        note += f" Regional/local series: {scope}."
     statuses = sorted({point.conversion_status for point in plotted_points if point.conversion_status})
     if any("partial" in status for status in statuses):
-        note += " CPI de 2026 parcial."
+        note += " 2026 CPI is partial."
     if len(note) > 390:
         note = note[:387].rstrip() + "..."
 
@@ -492,7 +546,7 @@ def make_ccdf_spec(
             fonte=source,
             pagina_pdf=clean(first_present(rows, "pagina_pdf") or first_present(rows, "pagina_pdf_tabela")),
             pagina_impressa=clean(first_present(rows, "pagina_impressa") or first_present(rows, "pagina_impressa_tabela")),
-            quadro=clean(first_present(rows, "quadro") or first_present(rows, "tabela")),
+            quadro=english_table_label(first_present(rows, "quadro") or first_present(rows, "tabela")),
             points=points,
             svg_path=svg_path,
         ),
@@ -510,7 +564,7 @@ def plot_bounds(points: list[CCDFPoint]) -> tuple[float, float, float]:
     return min_x, max_x, floor_y
 
 
-def write_svg(spec: CCDFSpec) -> None:
+def write_svg(spec: CCDFSpec, endnote_number: int) -> None:
     plot_width = SVG_WIDTH - PLOT_LEFT - PLOT_RIGHT
     plot_height = SVG_HEIGHT - PLOT_TOP - PLOT_BOTTOM
     min_x, max_x, min_y = plot_bounds(spec.points)
@@ -573,13 +627,21 @@ def write_svg(spec: CCDFSpec) -> None:
         )
         parts.append(f'<circle class="point" cx="{x:.1f}" cy="{y:.1f}" r="7"><title>{escape(title)}</title></circle>')
 
-    parts.append(svg_text(PLOT_LEFT + plot_width / 2, SVG_HEIGHT - 135, "Limite inferior da faixa (US$ de 2026, escala log)", class_="axis", text_anchor="middle"))
+    parts.append(
+        svg_text(
+            PLOT_LEFT + plot_width / 2,
+            SVG_HEIGHT - 135,
+            "Lower bracket threshold (2026 USD, log scale)",
+            class_="axis",
+            text_anchor="middle",
+        )
+    )
     parts.append(
         f'<text class="axis" transform="translate(56,{PLOT_TOP + plot_height / 2:.1f}) rotate(-90)" '
-        f'text-anchor="middle">{escape("P(X >= x), escala log")}</text>'
+        f'text-anchor="middle">{escape("P(X >= x), log scale")}</text>'
     )
-    for i, line in enumerate(wrap_svg_text(spec.note, 112)[:3]):
-        parts.append(svg_text(50, SVG_HEIGHT - 82 + i * 34, line, class_="note"))
+    endnote_label = f"Endnote [{endnote_number}] is listed in the PDF endnotes and manifest."
+    parts.append(svg_text(50, SVG_HEIGHT - 82, endnote_label, class_="note"))
     parts.append("</svg>")
 
     spec.svg_path.parent.mkdir(parents=True, exist_ok=True)
@@ -654,11 +716,11 @@ def draw_pdf_page(pdf: canvas.Canvas, spec: CCDFSpec, page_width: float, page_he
 
     pdf.setFillColorRGB(0.18, 0.19, 0.21)
     pdf.setFont("Helvetica", 18)
-    pdf.drawCentredString(left + plot_width / 2, 62, "Limite inferior da faixa (US$ de 2026, escala log)")
+    pdf.drawCentredString(left + plot_width / 2, 62, "Lower bracket threshold (2026 USD, log scale)")
     pdf.saveState()
     pdf.translate(34, frame_bottom + plot_height / 2)
     pdf.rotate(90)
-    pdf.drawCentredString(0, 0, "P(X >= x), escala log")
+    pdf.drawCentredString(0, 0, "P(X >= x), log scale")
     pdf.restoreState()
 
     pdf.setFillColorRGB(0.29, 0.31, 0.34)
@@ -666,14 +728,177 @@ def draw_pdf_page(pdf: canvas.Canvas, spec: CCDFSpec, page_width: float, page_he
     draw_wrapped_pdf_text(pdf, 34, 36, spec.note, 132, 15)
 
 
+def limited_ticks(ticks: list[float], max_count: int) -> list[float]:
+    if len(ticks) <= max_count:
+        return ticks
+    stride = math.ceil(len(ticks) / max_count)
+    selected = [tick for index, tick in enumerate(ticks) if index % stride == 0]
+    if ticks[-1] not in selected:
+        selected.append(ticks[-1])
+    return selected
+
+
+def draw_ccdf_panel(
+    pdf: canvas.Canvas,
+    spec: CCDFSpec,
+    endnote_number: int,
+    x: float,
+    y: float,
+    width: float,
+    height: float,
+) -> None:
+    title = f"{ascii_text(spec.title)} [{endnote_number}]"
+    source = ascii_text(spec.subtitle)
+    if len(source) > 98:
+        source = source[:95].rstrip() + "..."
+
+    title_y = y + height - 13
+    pdf.setFillColorRGB(0.12, 0.13, 0.15)
+    pdf.setFont("Helvetica-Bold", 8.8)
+    pdf.drawString(x, title_y, title[:86])
+    pdf.setFont("Helvetica", 5.6)
+    draw_wrapped_pdf_text(pdf, x, title_y - 9, source, 92, 6.4)
+
+    left = x + 43
+    right = x + width - 10
+    frame_bottom = y + 42
+    frame_top = y + height - 44
+    plot_width = right - left
+    plot_height = frame_top - frame_bottom
+    min_x, max_x, min_y = plot_bounds(spec.points)
+    plotted = [point for point in spec.points if point.included_in_log_plot and point.lower_limit_usd_2026]
+
+    def x_pos(value: float) -> float:
+        return log_scale(value, min_x, max_x, left, right)
+
+    def y_pos(value: float) -> float:
+        return log_scale(value, min_y, 1, frame_bottom, frame_top)
+
+    pdf.setStrokeColorRGB(0.85, 0.87, 0.90)
+    pdf.setLineWidth(0.35)
+    pdf.setFont("Helvetica", 5.5)
+    for tick in limited_ticks(log_ticks(min_x, max_x), 5):
+        tick_x = x_pos(tick)
+        pdf.line(tick_x, frame_bottom, tick_x, frame_top)
+        pdf.setFillColorRGB(0.29, 0.31, 0.34)
+        pdf.drawCentredString(tick_x, frame_bottom - 8, format_usd(tick))
+    for tick in limited_ticks(y_ticks(min_y), 6):
+        tick_y = y_pos(tick)
+        pdf.line(left, tick_y, right, tick_y)
+        pdf.setFillColorRGB(0.29, 0.31, 0.34)
+        pdf.drawRightString(left - 4, tick_y - 2, format_share(tick))
+
+    pdf.setStrokeColorRGB(0.48, 0.52, 0.56)
+    pdf.rect(left, frame_bottom, plot_width, plot_height, stroke=1, fill=0)
+
+    pdf.setStrokeColorRGB(0.18, 0.44, 0.62)
+    pdf.setLineWidth(1.05)
+    previous: tuple[float, float] | None = None
+    for point in plotted:
+        if point.lower_limit_usd_2026 is None:
+            continue
+        current = (x_pos(point.lower_limit_usd_2026), y_pos(point.ccdf_share))
+        if previous is not None:
+            pdf.line(previous[0], previous[1], current[0], current[1])
+        previous = current
+
+    pdf.setFillColorRGB(0.18, 0.44, 0.62)
+    for point in plotted:
+        if point.lower_limit_usd_2026 is not None:
+            pdf.circle(x_pos(point.lower_limit_usd_2026), y_pos(point.ccdf_share), 1.7, stroke=0, fill=1)
+
+    pdf.setFillColorRGB(0.18, 0.19, 0.21)
+    pdf.setFont("Helvetica", 6.4)
+    pdf.drawCentredString(left + plot_width / 2, y + 9, "Lower threshold, 2026 USD (log)")
+    pdf.saveState()
+    pdf.translate(x + 8, frame_bottom + plot_height / 2)
+    pdf.rotate(90)
+    pdf.drawCentredString(0, 0, "P(X >= x), log")
+    pdf.restoreState()
+
+
+def draw_endnote_pages(
+    pdf: canvas.Canvas,
+    specs: list[CCDFSpec],
+    page_width: float,
+    page_height: float,
+    title: str,
+) -> None:
+    margin_x = 42
+    margin_top = 54
+    column_gap = 32
+    column_width = (page_width - 2 * margin_x - column_gap) / 2
+    x_positions = [margin_x, margin_x + column_width + column_gap]
+    column = 0
+    y = page_height - margin_top
+
+    def start_page() -> None:
+        nonlocal column, y
+        pdf.setFillColorRGB(0.12, 0.13, 0.15)
+        pdf.setFont("Helvetica-Bold", 20)
+        pdf.drawString(margin_x, page_height - 32, title)
+        pdf.setFont("Helvetica", 8)
+        column = 0
+        y = page_height - margin_top
+
+    start_page()
+    for index, spec in enumerate(specs, start=1):
+        details = []
+        if spec.fonte:
+            details.append(f"Source: {spec.fonte}.")
+        if spec.quadro:
+            details.append(f"Table: {spec.quadro}.")
+        if spec.pagina_pdf:
+            details.append(f"PDF page: {spec.pagina_pdf}.")
+        if spec.pagina_impressa:
+            details.append(f"Printed page: {spec.pagina_impressa}.")
+        details.append(spec.note)
+        text = f"[{index}] {spec.title}. " + " ".join(details)
+        lines = textwrap.wrap(ascii_text(text), width=92, break_long_words=False)
+        needed = len(lines) * 9 + 7
+        if y - needed < 34:
+            if column == 0:
+                column = 1
+                y = page_height - margin_top
+            else:
+                pdf.showPage()
+                start_page()
+        note_x = x_positions[column]
+        pdf.setFont("Helvetica", 7.4)
+        for line in lines:
+            pdf.drawString(note_x, y, line)
+            y -= 9
+        y -= 7
+
+
 def write_pdf(pdf_path: Path, specs: list[CCDFSpec]) -> None:
     pdf_path.parent.mkdir(parents=True, exist_ok=True)
     page_size = landscape(A3)
     pdf = canvas.Canvas(str(pdf_path), pagesize=page_size)
     page_width, page_height = page_size
-    for spec in specs:
-        draw_pdf_page(pdf, spec, page_width, page_height)
+    margin_x = 28
+    margin_top = 48
+    margin_bottom = 26
+    gap_x = 18
+    gap_y = 18
+    panel_width = (page_width - 2 * margin_x - (PDF_GRID_COLUMNS - 1) * gap_x) / PDF_GRID_COLUMNS
+    panel_height = (page_height - margin_top - margin_bottom - (PDF_GRID_ROWS - 1) * gap_y) / PDF_GRID_ROWS
+    panels_per_page = PDF_GRID_COLUMNS * PDF_GRID_ROWS
+
+    for page_start in range(0, len(specs), panels_per_page):
+        pdf.setFillColorRGB(0.12, 0.13, 0.15)
+        pdf.setFont("Helvetica-Bold", 14)
+        pdf.drawString(margin_x, page_height - 25, "IRPF CCDFs - compatible net-income series")
+        page_specs = specs[page_start : page_start + panels_per_page]
+        for offset, spec in enumerate(page_specs):
+            row = offset // PDF_GRID_COLUMNS
+            col = offset % PDF_GRID_COLUMNS
+            x = margin_x + col * (panel_width + gap_x)
+            y = page_height - margin_top - (row + 1) * panel_height - row * gap_y
+            draw_ccdf_panel(pdf, spec, page_start + offset + 1, x, y, panel_width, panel_height)
         pdf.showPage()
+
+    draw_endnote_pages(pdf, specs, page_width, page_height, "CCDF endnotes")
     pdf.save()
 
 
@@ -738,7 +963,8 @@ def build_ccdfs(
         spec, status, skip_note = make_ccdf_spec(group_rows, usd_lookup, output_dir)
         first = group_rows[0]
         if spec is not None:
-            write_svg(spec)
+            endnote_number = len(generated_specs) + 1
+            write_svg(spec, endnote_number)
             generated_specs.append(spec)
             plotted_count = sum(1 for point in spec.points if point.included_in_log_plot)
             manifest_rows.append(
@@ -756,13 +982,14 @@ def build_ccdfs(
                     "frequency_field": spec.frequency_field,
                     "frequency_label": spec.frequency_label,
                     "threshold_unit": "US$ 2026",
+                    "endnote_number": str(endnote_number),
                     "figure_svg": spec.svg_path.relative_to(ROOT).as_posix(),
                     "figure_pdf": output_pdf.relative_to(ROOT).as_posix(),
                     "points_csv": points_csv.relative_to(ROOT).as_posix(),
-                    "fonte": spec.fonte,
-                    "pagina_pdf": spec.pagina_pdf,
-                    "pagina_impressa": spec.pagina_impressa,
-                    "quadro": spec.quadro,
+                    "source_citation": spec.fonte,
+                    "pdf_page": spec.pagina_pdf,
+                    "printed_page": spec.pagina_impressa,
+                    "table_label": spec.quadro,
                     "note": spec.note,
                 }
             )
@@ -782,13 +1009,14 @@ def build_ccdfs(
                     "frequency_field": "",
                     "frequency_label": "",
                     "threshold_unit": "US$ 2026",
+                    "endnote_number": "",
                     "figure_svg": "",
                     "figure_pdf": "",
                     "points_csv": "",
-                    "fonte": ascii_text(first_present(group_rows, "fonte")),
-                    "pagina_pdf": clean(first_present(group_rows, "pagina_pdf")),
-                    "pagina_impressa": clean(first_present(group_rows, "pagina_impressa")),
-                    "quadro": clean(first_present(group_rows, "quadro")),
+                    "source_citation": ascii_text(first_present(group_rows, "fonte")),
+                    "pdf_page": clean(first_present(group_rows, "pagina_pdf")),
+                    "printed_page": clean(first_present(group_rows, "pagina_impressa")),
+                    "table_label": english_table_label(first_present(group_rows, "quadro") or first_present(group_rows, "tabela")),
                     "note": skip_note,
                 }
             )

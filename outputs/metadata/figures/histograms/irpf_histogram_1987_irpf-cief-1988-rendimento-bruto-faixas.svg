@@ -1,54 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
 <style>
 text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
-.title{font-size:42px;font-weight:700}
-.subtitle{font-size:24px;fill:#4a4f55}
-.axis{font-size:24px;fill:#30343a}
-.tick{font-size:20px;fill:#4a4f55}
-.note{font-size:20px;fill:#4a4f55}
+.title{font-size:48px;font-weight:700}
+.subtitle{font-size:30px;fill:#4a4f55}
+.axis{font-size:34px;fill:#30343a}
+.tick{font-size:30px;fill:#4a4f55}
+.note{font-size:27px;fill:#4a4f55}
 .bar{fill:#2f6f9f}
 .bar:hover{fill:#c85a28}
 .grid{stroke:#d8dde3;stroke-width:1}
 .frame{stroke:#7f8790;stroke-width:1;fill:none}
 </style>
-<rect x="0" y="0" width="1600" height="1120" fill="#ffffff"/>
-<text x="44.0" y="58.0" class="title">IRPF 1987 - Brasil - rendimento bruto total</text>
-<text x="44.0" y="94.0" class="subtitle">Brasil. Ministerio da Economia, Fazenda e Planejamento. Secretaria da Fazenda Nacional. Secretaria da Receita</text>
-<text x="44.0" y="124.0" class="subtitle">Federal. Coordenacao do Sistema de Informacoes Economico-...</text>
-<line x1="130" y1="690.0" x2="1380" y2="690.0" class="grid"/>
-<text x="114.0" y="697.0" class="tick" text-anchor="end">0</text>
-<line x1="130" y1="513.3" x2="1380" y2="513.3" class="grid"/>
-<text x="114.0" y="520.3" class="tick" text-anchor="end">1M</text>
-<line x1="130" y1="336.7" x2="1380" y2="336.7" class="grid"/>
-<text x="114.0" y="343.7" class="tick" text-anchor="end">2M</text>
-<line x1="130" y1="160.0" x2="1380" y2="160.0" class="grid"/>
-<text x="114.0" y="167.0" class="tick" text-anchor="end">3M</text>
-<rect x="130" y="160" width="1250" height="530" class="frame"/>
-<rect class="bar" x="132.5" y="595.5" width="108.6" height="94.5"><title>Ate 75.600: 534.755</title></rect>
-<text class="tick" transform="translate(186.8,720.0) rotate(58)" text-anchor="start">Ate 75.600</text>
-<rect class="bar" x="246.1" y="458.7" width="108.6" height="231.3"><title>75.601 a 122.500: 1.309.511</title></rect>
-<text class="tick" transform="translate(300.5,720.0) rotate(58)" text-anchor="start">75.601 a 122.500</text>
-<rect class="bar" x="359.8" y="184.6" width="108.6" height="505.4"><title>122.501 a 205.600: 2.860.623</title></rect>
-<text class="tick" transform="translate(414.1,720.0) rotate(58)" text-anchor="start">122.501 a 205.600</text>
-<rect class="bar" x="473.4" y="385.5" width="108.6" height="304.5"><title>205.601 a 303.600: 1.723.788</title></rect>
-<text class="tick" transform="translate(527.7,720.0) rotate(58)" text-anchor="start">205.601 a 303.600</text>
-<rect class="bar" x="587.0" y="506.8" width="108.6" height="183.2"><title>303.601 a 421.400: 1.036.758</title></rect>
-<text class="tick" transform="translate(641.4,720.0) rotate(58)" text-anchor="start">303.601 a 421.400</text>
-<rect class="bar" x="700.7" y="595.8" width="108.6" height="94.2"><title>421.401 a 533.600: 533.398</title></rect>
-<text class="tick" transform="translate(755.0,720.0) rotate(58)" text-anchor="start">421.401 a 533.600</text>
-<rect class="bar" x="814.3" y="601.0" width="108.6" height="89.0"><title>533.601 a 735.900: 503.890</title></rect>
-<text class="tick" transform="translate(868.6,720.0) rotate(58)" text-anchor="start">533.601 a 735.900</text>
-<rect class="bar" x="928.0" y="613.1" width="108.6" height="76.9"><title>735.901 a 1.188.600: 435.097</title></rect>
-<text class="tick" transform="translate(982.3,720.0) rotate(58)" text-anchor="start">735.901 a 1.188.600</text>
-<rect class="bar" x="1041.6" y="667.7" width="108.6" height="22.3"><title>1.188.601 a 1.617.700: 126.124</title></rect>
-<text class="tick" transform="translate(1095.9,720.0) rotate(58)" text-anchor="start">1.188.601 a 1.617.700</text>
-<rect class="bar" x="1155.2" y="681.4" width="108.6" height="8.6"><title>1.617.701 a 2.136.600: 48.879</title></rect>
-<text class="tick" transform="translate(1209.5,720.0) rotate(58)" text-anchor="start">1.617.701 a 2.136.600</text>
-<rect class="bar" x="1268.9" y="683.9" width="108.6" height="6.1"><title>Acima de 2.136.600: 34.653</title></rect>
-<text class="tick" transform="translate(1323.2,720.0) rotate(58)" text-anchor="start">Acima de 2.136.600</text>
-<text x="755.0" y="955.0" class="axis" text-anchor="middle">Faixas de renda publicadas (CZ$ 1,00)</text>
-<text class="axis" transform="translate(38,425.0) rotate(-90)" text-anchor="middle">Declarantes</text>
-<text x="44.0" y="1012.0" class="note">Eixo X: faixas de renda publicadas pela fonte (CZ$ 1,00). Eixo Y: declarantes. Fonte recebida por email de Pedro</text>
-<text x="44.0" y="1038.0" class="note">Herculano G. F. de Souza em 2026-09-24. O arquivo e um recorte digitalizado; a transcricao foi conferida visualmente</text>
-<text x="44.0" y="1064.0" class="note">contra a imagem da tabela. A tabela classifica por classes de rendimento bruto total; nao e a serie historica principal</text>
+<rect x="0" y="0" width="1800" height="1300" fill="#ffffff"/>
+<text x="50.0" y="66.0" class="title">IRPF 1987 - Brazil - Gross income</text>
+<text x="50.0" y="110.0" class="subtitle">Brasil. Ministerio da Economia, Fazenda e Planejamento. Secretaria da Fazenda Nacional. Secretaria da</text>
+<text x="50.0" y="148.0" class="subtitle">Receita Federal. Coordenacao do Sistema de Informacoes Economico-...</text>
+<line x1="150" y1="710.0" x2="1540" y2="710.0" class="grid"/>
+<text x="132.0" y="720.0" class="tick" text-anchor="end">0</text>
+<line x1="150" y1="533.3" x2="1540" y2="533.3" class="grid"/>
+<text x="132.0" y="543.3" class="tick" text-anchor="end">1M</text>
+<line x1="150" y1="356.7" x2="1540" y2="356.7" class="grid"/>
+<text x="132.0" y="366.7" class="tick" text-anchor="end">2M</text>
+<line x1="150" y1="180.0" x2="1540" y2="180.0" class="grid"/>
+<text x="132.0" y="190.0" class="tick" text-anchor="end">3M</text>
+<rect x="150" y="180" width="1390" height="530" class="frame"/>
+<rect class="bar" x="152.5" y="615.5" width="121.4" height="94.5"><title>Ate 75.600: 534.755</title></rect>
+<text class="tick" transform="translate(213.2,752.0) rotate(58)" text-anchor="start">Ate 75.600</text>
+<rect class="bar" x="278.9" y="478.7" width="121.4" height="231.3"><title>75.601 a 122.500: 1.309.511</title></rect>
+<text class="tick" transform="translate(339.5,752.0) rotate(58)" text-anchor="start">75.601 a 122.500</text>
+<rect class="bar" x="405.2" y="204.6" width="121.4" height="505.4"><title>122.501 a 205.600: 2.860.623</title></rect>
+<text class="tick" transform="translate(465.9,752.0) rotate(58)" text-anchor="start">122.501 a 205.600</text>
+<rect class="bar" x="531.6" y="405.5" width="121.4" height="304.5"><title>205.601 a 303.600: 1.723.788</title></rect>
+<text class="tick" transform="translate(592.3,752.0) rotate(58)" text-anchor="start">205.601 a 303.600</text>
+<rect class="bar" x="658.0" y="526.8" width="121.4" height="183.2"><title>303.601 a 421.400: 1.036.758</title></rect>
+<text class="tick" transform="translate(718.6,752.0) rotate(58)" text-anchor="start">303.601 a 421.400</text>
+<rect class="bar" x="784.3" y="615.8" width="121.4" height="94.2"><title>421.401 a 533.600: 533.398</title></rect>
+<text class="tick" transform="translate(845.0,752.0) rotate(58)" text-anchor="start">421.401 a 533.600</text>
+<rect class="bar" x="910.7" y="621.0" width="121.4" height="89.0"><title>533.601 a 735.900: 503.890</title></rect>
+<text class="tick" transform="translate(971.4,752.0) rotate(58)" text-anchor="start">533.601 a 735.900</text>
+<rect class="bar" x="1037.0" y="633.1" width="121.4" height="76.9"><title>735.901 a 1.188.600: 435.097</title></rect>
+<text class="tick" transform="translate(1097.7,752.0) rotate(58)" text-anchor="start">735.901 a 1.188.600</text>
+<rect class="bar" x="1163.4" y="687.7" width="121.4" height="22.3"><title>1.188.601 a 1.617.700: 126.124</title></rect>
+<text class="tick" transform="translate(1224.1,752.0) rotate(58)" text-anchor="start">1.188.601 a 1.617.700</text>
+<rect class="bar" x="1289.8" y="701.4" width="121.4" height="8.6"><title>1.617.701 a 2.136.600: 48.879</title></rect>
+<text class="tick" transform="translate(1350.5,752.0) rotate(58)" text-anchor="start">1.617.701 a 2.136.600</text>
+<rect class="bar" x="1416.1" y="703.9" width="121.4" height="6.1"><title>Acima de 2.136.600: 34.653</title></rect>
+<text class="tick" transform="translate(1476.8,752.0) rotate(58)" text-anchor="start">Acima de 2.136.600</text>
+<text x="845.0" y="1055.0" class="axis" text-anchor="middle">Published income brackets (CZ$ 1,00)</text>
+<text class="axis" transform="translate(48,445.0) rotate(-90)" text-anchor="middle">Filers</text>
+<text x="50.0" y="1162.0" class="note">Endnote [54] is listed in the PDF endnotes and manifest.</text>
 </svg>

@@ -1,54 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
 <style>
 text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
-.title{font-size:42px;font-weight:700}
-.subtitle{font-size:24px;fill:#4a4f55}
-.axis{font-size:24px;fill:#30343a}
-.tick{font-size:20px;fill:#4a4f55}
-.note{font-size:20px;fill:#4a4f55}
+.title{font-size:48px;font-weight:700}
+.subtitle{font-size:30px;fill:#4a4f55}
+.axis{font-size:34px;fill:#30343a}
+.tick{font-size:30px;fill:#4a4f55}
+.note{font-size:27px;fill:#4a4f55}
 .bar{fill:#2f6f9f}
 .bar:hover{fill:#c85a28}
 .grid{stroke:#d8dde3;stroke-width:1}
 .frame{stroke:#7f8790;stroke-width:1;fill:none}
 </style>
-<rect x="0" y="0" width="1600" height="1120" fill="#ffffff"/>
-<text x="44.0" y="58.0" class="title">IRPF 1988 - Brasil - rendimento bruto total</text>
-<text x="44.0" y="94.0" class="subtitle">Brasil. Ministerio da Fazenda. Secretaria da Receita Federal. Coordenacao do Sistema de Informacoes Economico-</text>
-<text x="44.0" y="124.0" class="subtitle">Fiscais. Imposto de Renda Pessoa Fisica 1989. Brasilia: M...</text>
-<line x1="130" y1="690.0" x2="1380" y2="690.0" class="grid"/>
-<text x="114.0" y="697.0" class="tick" text-anchor="end">0</text>
-<line x1="130" y1="584.0" x2="1380" y2="584.0" class="grid"/>
-<text x="114.0" y="591.0" class="tick" text-anchor="end">500k</text>
-<line x1="130" y1="478.0" x2="1380" y2="478.0" class="grid"/>
-<text x="114.0" y="485.0" class="tick" text-anchor="end">1M</text>
-<line x1="130" y1="372.0" x2="1380" y2="372.0" class="grid"/>
-<text x="114.0" y="379.0" class="tick" text-anchor="end">1.5M</text>
-<line x1="130" y1="266.0" x2="1380" y2="266.0" class="grid"/>
-<text x="114.0" y="273.0" class="tick" text-anchor="end">2M</text>
-<line x1="130" y1="160.0" x2="1380" y2="160.0" class="grid"/>
-<text x="114.0" y="167.0" class="tick" text-anchor="end">2.5M</text>
-<rect x="130" y="160" width="1250" height="530" class="frame"/>
-<rect class="bar" x="132.5" y="575.7" width="133.9" height="114.3"><title>Ate 620: 538.955</title></rect>
-<text class="tick" transform="translate(199.4,720.0) rotate(58)" text-anchor="start">Ate 620</text>
-<rect class="bar" x="271.4" y="184.5" width="133.9" height="505.5"><title>621 a 1.270: 2.384.275</title></rect>
-<text class="tick" transform="translate(338.3,720.0) rotate(58)" text-anchor="start">621 a 1.270</text>
-<rect class="bar" x="410.3" y="238.2" width="133.9" height="451.8"><title>1.271 a 1.951: 2.131.030</title></rect>
-<text class="tick" transform="translate(477.2,720.0) rotate(58)" text-anchor="start">1.271 a 1.951</text>
-<rect class="bar" x="549.2" y="425.1" width="133.9" height="264.9"><title>1.952 a 2.725: 1.249.737</title></rect>
-<text class="tick" transform="translate(616.1,720.0) rotate(58)" text-anchor="start">1.952 a 2.725</text>
-<rect class="bar" x="688.1" y="528.8" width="133.9" height="161.2"><title>2.726 a 3.592: 760.291</title></rect>
-<text class="tick" transform="translate(755.0,720.0) rotate(58)" text-anchor="start">2.726 a 3.592</text>
-<rect class="bar" x="826.9" y="572.5" width="133.9" height="117.5"><title>3.593 a 4.768: 554.422</title></rect>
-<text class="tick" transform="translate(893.9,720.0) rotate(58)" text-anchor="start">3.593 a 4.768</text>
-<rect class="bar" x="965.8" y="577.9" width="133.9" height="112.1"><title>4.769 a 7.245: 528.682</title></rect>
-<text class="tick" transform="translate(1032.8,720.0) rotate(58)" text-anchor="start">4.769 a 7.245</text>
-<rect class="bar" x="1104.7" y="639.3" width="133.9" height="50.7"><title>7.246 a 10.217: 239.383</title></rect>
-<text class="tick" transform="translate(1171.7,720.0) rotate(58)" text-anchor="start">7.246 a 10.217</text>
-<rect class="bar" x="1243.6" y="655.8" width="133.9" height="34.2"><title>Acima de 10.217: 161.359</title></rect>
-<text class="tick" transform="translate(1310.6,720.0) rotate(58)" text-anchor="start">Acima de 10.217</text>
-<text x="755.0" y="955.0" class="axis" text-anchor="middle">Faixas de renda publicadas (NCz$ 1,00)</text>
-<text class="axis" transform="translate(38,425.0) rotate(-90)" text-anchor="middle">Declarantes</text>
-<text x="44.0" y="1012.0" class="note">Eixo X: faixas de renda publicadas pela fonte (NCz$ 1,00). Eixo Y: declarantes. A publicacao traz o fechamento nacional</text>
-<text x="44.0" y="1038.0" class="note">por classes de rendimento bruto total. O Quadro 2 decompoe a renda liquida calculada apenas em tres blocos, e nao em</text>
-<text x="44.0" y="1064.0" class="note">classes finas de renda liquida. Por isso, a extracao foi preservada como serie paralela por rendimento bruto e nao</text>
+<rect x="0" y="0" width="1800" height="1300" fill="#ffffff"/>
+<text x="50.0" y="66.0" class="title">IRPF 1988 - Brazil - Gross income</text>
+<text x="50.0" y="110.0" class="subtitle">Brasil. Ministerio da Fazenda. Secretaria da Receita Federal. Coordenacao do Sistema de Informacoes</text>
+<text x="50.0" y="148.0" class="subtitle">Economico-Fiscais. Imposto de Renda Pessoa Fisica 1989. Brasilia: M...</text>
+<line x1="150" y1="710.0" x2="1540" y2="710.0" class="grid"/>
+<text x="132.0" y="720.0" class="tick" text-anchor="end">0</text>
+<line x1="150" y1="604.0" x2="1540" y2="604.0" class="grid"/>
+<text x="132.0" y="614.0" class="tick" text-anchor="end">500k</text>
+<line x1="150" y1="498.0" x2="1540" y2="498.0" class="grid"/>
+<text x="132.0" y="508.0" class="tick" text-anchor="end">1M</text>
+<line x1="150" y1="392.0" x2="1540" y2="392.0" class="grid"/>
+<text x="132.0" y="402.0" class="tick" text-anchor="end">1.5M</text>
+<line x1="150" y1="286.0" x2="1540" y2="286.0" class="grid"/>
+<text x="132.0" y="296.0" class="tick" text-anchor="end">2M</text>
+<line x1="150" y1="180.0" x2="1540" y2="180.0" class="grid"/>
+<text x="132.0" y="190.0" class="tick" text-anchor="end">2.5M</text>
+<rect x="150" y="180" width="1390" height="530" class="frame"/>
+<rect class="bar" x="152.5" y="595.7" width="149.4" height="114.3"><title>Ate 620: 538.955</title></rect>
+<text class="tick" transform="translate(227.2,752.0) rotate(58)" text-anchor="start">Ate 620</text>
+<rect class="bar" x="306.9" y="204.5" width="149.4" height="505.5"><title>621 a 1.270: 2.384.275</title></rect>
+<text class="tick" transform="translate(381.7,752.0) rotate(58)" text-anchor="start">621 a 1.270</text>
+<rect class="bar" x="461.4" y="258.2" width="149.4" height="451.8"><title>1.271 a 1.951: 2.131.030</title></rect>
+<text class="tick" transform="translate(536.1,752.0) rotate(58)" text-anchor="start">1.271 a 1.951</text>
+<rect class="bar" x="615.8" y="445.1" width="149.4" height="264.9"><title>1.952 a 2.725: 1.249.737</title></rect>
+<text class="tick" transform="translate(690.6,752.0) rotate(58)" text-anchor="start">1.952 a 2.725</text>
+<rect class="bar" x="770.3" y="548.8" width="149.4" height="161.2"><title>2.726 a 3.592: 760.291</title></rect>
+<text class="tick" transform="translate(845.0,752.0) rotate(58)" text-anchor="start">2.726 a 3.592</text>
+<rect class="bar" x="924.7" y="592.5" width="149.4" height="117.5"><title>3.593 a 4.768: 554.422</title></rect>
+<text class="tick" transform="translate(999.4,752.0) rotate(58)" text-anchor="start">3.593 a 4.768</text>
+<rect class="bar" x="1079.2" y="597.9" width="149.4" height="112.1"><title>4.769 a 7.245: 528.682</title></rect>
+<text class="tick" transform="translate(1153.9,752.0) rotate(58)" text-anchor="start">4.769 a 7.245</text>
+<rect class="bar" x="1233.6" y="659.3" width="149.4" height="50.7"><title>7.246 a 10.217: 239.383</title></rect>
+<text class="tick" transform="translate(1308.3,752.0) rotate(58)" text-anchor="start">7.246 a 10.217</text>
+<rect class="bar" x="1388.1" y="675.8" width="149.4" height="34.2"><title>Acima de 10.217: 161.359</title></rect>
+<text class="tick" transform="translate(1462.8,752.0) rotate(58)" text-anchor="start">Acima de 10.217</text>
+<text x="845.0" y="1055.0" class="axis" text-anchor="middle">Published income brackets (NCz$ 1,00)</text>
+<text class="axis" transform="translate(48,445.0) rotate(-90)" text-anchor="middle">Filers</text>
+<text x="50.0" y="1162.0" class="note">Endnote [55] is listed in the PDF endnotes and manifest.</text>
 </svg>

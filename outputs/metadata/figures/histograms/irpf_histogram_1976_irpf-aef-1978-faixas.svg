@@ -1,53 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
 <style>
 text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
-.title{font-size:42px;font-weight:700}
-.subtitle{font-size:24px;fill:#4a4f55}
-.axis{font-size:24px;fill:#30343a}
-.tick{font-size:20px;fill:#4a4f55}
-.note{font-size:20px;fill:#4a4f55}
+.title{font-size:48px;font-weight:700}
+.subtitle{font-size:30px;fill:#4a4f55}
+.axis{font-size:34px;fill:#30343a}
+.tick{font-size:30px;fill:#4a4f55}
+.note{font-size:27px;fill:#4a4f55}
 .bar{fill:#2f6f9f}
 .bar:hover{fill:#c85a28}
 .grid{stroke:#d8dde3;stroke-width:1}
 .frame{stroke:#7f8790;stroke-width:1;fill:none}
 </style>
-<rect x="0" y="0" width="1600" height="1120" fill="#ffffff"/>
-<text x="44.0" y="58.0" class="title">IRPF 1976 - Brasil</text>
-<text x="44.0" y="94.0" class="subtitle">Brasil. Ministerio da Fazenda. Anuario Economico-Fiscal 1978. Brasilia: Ministerio da Fazenda, 1978.</text>
-<line x1="130" y1="690.0" x2="1380" y2="690.0" class="grid"/>
-<text x="114.0" y="697.0" class="tick" text-anchor="end">0</text>
-<line x1="130" y1="557.5" x2="1380" y2="557.5" class="grid"/>
-<text x="114.0" y="564.5" class="tick" text-anchor="end">1M</text>
-<line x1="130" y1="425.0" x2="1380" y2="425.0" class="grid"/>
-<text x="114.0" y="432.0" class="tick" text-anchor="end">2M</text>
-<line x1="130" y1="292.5" x2="1380" y2="292.5" class="grid"/>
-<text x="114.0" y="299.5" class="tick" text-anchor="end">3M</text>
-<line x1="130" y1="160.0" x2="1380" y2="160.0" class="grid"/>
-<text x="114.0" y="167.0" class="tick" text-anchor="end">4M</text>
-<rect x="130" y="160" width="1250" height="530" class="frame"/>
-<rect class="bar" x="132.5" y="244.6" width="120.0" height="445.4"><title>Ate 35.100: 3.361.273</title></rect>
-<text class="tick" transform="translate(192.5,720.0) rotate(58)" text-anchor="start">Ate 35.100</text>
-<rect class="bar" x="257.5" y="600.4" width="120.0" height="89.6"><title>35.101 a 49.300: 676.078</title></rect>
-<text class="tick" transform="translate(317.5,720.0) rotate(58)" text-anchor="start">35.101 a 49.300</text>
-<rect class="bar" x="382.5" y="618.4" width="120.0" height="71.6"><title>49.301 a 70.900: 540.257</title></rect>
-<text class="tick" transform="translate(442.5,720.0) rotate(58)" text-anchor="start">49.301 a 70.900</text>
-<rect class="bar" x="507.5" y="637.1" width="120.0" height="52.9"><title>70.901 a 104.000: 399.475</title></rect>
-<text class="tick" transform="translate(567.5,720.0) rotate(58)" text-anchor="start">70.901 a 104.000</text>
-<rect class="bar" x="632.5" y="657.7" width="120.0" height="32.3"><title>104.001 a 151.200: 243.421</title></rect>
-<text class="tick" transform="translate(692.5,720.0) rotate(58)" text-anchor="start">104.001 a 151.200</text>
-<rect class="bar" x="757.5" y="670.6" width="120.0" height="19.4"><title>151.201 a 220.700: 146.616</title></rect>
-<text class="tick" transform="translate(817.5,720.0) rotate(58)" text-anchor="start">151.201 a 220.700</text>
-<rect class="bar" x="882.5" y="679.4" width="120.0" height="10.6"><title>220.701 a 321.300: 80.073</title></rect>
-<text class="tick" transform="translate(942.5,720.0) rotate(58)" text-anchor="start">220.701 a 321.300</text>
-<rect class="bar" x="1007.5" y="683.7" width="120.0" height="6.3"><title>321.301 a 675.000: 47.899</title></rect>
-<text class="tick" transform="translate(1067.5,720.0) rotate(58)" text-anchor="start">321.301 a 675.000</text>
-<rect class="bar" x="1132.5" y="689.0" width="120.0" height="1.0"><title>675.001 a 3.128.500: 7.758</title></rect>
-<text class="tick" transform="translate(1192.5,720.0) rotate(58)" text-anchor="start">675.001 a 3.128.500</text>
-<rect class="bar" x="1257.5" y="690.0" width="120.0" height="0.0"><title>Acima de 3.128.500: 211</title></rect>
-<text class="tick" transform="translate(1317.5,720.0) rotate(58)" text-anchor="start">Acima de 3.128.500</text>
-<text x="755.0" y="955.0" class="axis" text-anchor="middle">Faixas de renda publicadas (Cr$ 1,00)</text>
-<text class="axis" transform="translate(38,425.0) rotate(-90)" text-anchor="middle">Declarantes</text>
-<text x="44.0" y="1012.0" class="note">Eixo X: faixas de renda publicadas pela fonte (Cr$ 1,00). Eixo Y: declarantes. O AEF 1978 separa declaracoes</text>
-<text x="44.0" y="1038.0" class="note">apresentadas no Modelo Completo (MCT) e no Modelo Simplificado (MSO). Como os quadros 8.2.125 e 8.2.127 usam as mesmas</text>
-<text x="44.0" y="1064.0" class="note">classes de renda liquida, a tabela principal soma MCT e MSO por faixa. A tabela de origem preserva os valores de cada</text>
+<rect x="0" y="0" width="1800" height="1300" fill="#ffffff"/>
+<text x="50.0" y="66.0" class="title">IRPF 1976 - Brazil</text>
+<text x="50.0" y="110.0" class="subtitle">Brasil. Ministerio da Fazenda. Anuario Economico-Fiscal 1978. Brasilia: Ministerio da Fazenda, 1978.</text>
+<line x1="150" y1="710.0" x2="1540" y2="710.0" class="grid"/>
+<text x="132.0" y="720.0" class="tick" text-anchor="end">0</text>
+<line x1="150" y1="577.5" x2="1540" y2="577.5" class="grid"/>
+<text x="132.0" y="587.5" class="tick" text-anchor="end">1M</text>
+<line x1="150" y1="445.0" x2="1540" y2="445.0" class="grid"/>
+<text x="132.0" y="455.0" class="tick" text-anchor="end">2M</text>
+<line x1="150" y1="312.5" x2="1540" y2="312.5" class="grid"/>
+<text x="132.0" y="322.5" class="tick" text-anchor="end">3M</text>
+<line x1="150" y1="180.0" x2="1540" y2="180.0" class="grid"/>
+<text x="132.0" y="190.0" class="tick" text-anchor="end">4M</text>
+<rect x="150" y="180" width="1390" height="530" class="frame"/>
+<rect class="bar" x="152.5" y="264.6" width="134.0" height="445.4"><title>Ate 35.100: 3.361.273</title></rect>
+<text class="tick" transform="translate(219.5,752.0) rotate(58)" text-anchor="start">Ate 35.100</text>
+<rect class="bar" x="291.5" y="620.4" width="134.0" height="89.6"><title>35.101 a 49.300: 676.078</title></rect>
+<text class="tick" transform="translate(358.5,752.0) rotate(58)" text-anchor="start">35.101 a 49.300</text>
+<rect class="bar" x="430.5" y="638.4" width="134.0" height="71.6"><title>49.301 a 70.900: 540.257</title></rect>
+<text class="tick" transform="translate(497.5,752.0) rotate(58)" text-anchor="start">49.301 a 70.900</text>
+<rect class="bar" x="569.5" y="657.1" width="134.0" height="52.9"><title>70.901 a 104.000: 399.475</title></rect>
+<text class="tick" transform="translate(636.5,752.0) rotate(58)" text-anchor="start">70.901 a 104.000</text>
+<rect class="bar" x="708.5" y="677.7" width="134.0" height="32.3"><title>104.001 a 151.200: 243.421</title></rect>
+<text class="tick" transform="translate(775.5,752.0) rotate(58)" text-anchor="start">104.001 a 151.200</text>
+<rect class="bar" x="847.5" y="690.6" width="134.0" height="19.4"><title>151.201 a 220.700: 146.616</title></rect>
+<text class="tick" transform="translate(914.5,752.0) rotate(58)" text-anchor="start">151.201 a 220.700</text>
+<rect class="bar" x="986.5" y="699.4" width="134.0" height="10.6"><title>220.701 a 321.300: 80.073</title></rect>
+<text class="tick" transform="translate(1053.5,752.0) rotate(58)" text-anchor="start">220.701 a 321.300</text>
+<rect class="bar" x="1125.5" y="703.7" width="134.0" height="6.3"><title>321.301 a 675.000: 47.899</title></rect>
+<text class="tick" transform="translate(1192.5,752.0) rotate(58)" text-anchor="start">321.301 a 675.000</text>
+<rect class="bar" x="1264.5" y="709.0" width="134.0" height="1.0"><title>675.001 a 3.128.500: 7.758</title></rect>
+<text class="tick" transform="translate(1331.5,752.0) rotate(58)" text-anchor="start">675.001 a 3.128.500</text>
+<rect class="bar" x="1403.5" y="710.0" width="134.0" height="0.0"><title>Acima de 3.128.500: 211</title></rect>
+<text class="tick" transform="translate(1470.5,752.0) rotate(58)" text-anchor="start">Acima de 3.128.500</text>
+<text x="845.0" y="1055.0" class="axis" text-anchor="middle">Published income brackets (Cr$ 1,00)</text>
+<text class="axis" transform="translate(48,445.0) rotate(-90)" text-anchor="middle">Filers</text>
+<text x="50.0" y="1162.0" class="note">Endnote [43] is listed in the PDF endnotes and manifest.</text>
 </svg>

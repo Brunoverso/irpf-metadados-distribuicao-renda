@@ -12,7 +12,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
 .frame{stroke:#7f8790;stroke-width:1;fill:none}
 </style>
 <rect x="0" y="0" width="1800" height="1300" fill="#ffffff"/>
-<text x="50.0" y="66.0" class="title">CCDF IRPF 1966 - Guanabara - renda liquida</text>
+<text x="50.0" y="66.0" class="title">CCDF IRPF 1966 - Guanabara - Net income</text>
 <text x="50.0" y="110.0" class="subtitle">Brasil. Ministerio da Fazenda. Departamento do Imposto de Renda. Boletim Estatistico, n. 32. [S.l.]:</text>
 <text x="50.0" y="148.0" class="subtitle">Ministerio da Fazenda, agosto 1968.</text>
 <line x1="187.4" y1="180" x2="187.4" y2="1060" class="grid"/>
@@ -59,9 +59,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
 <circle class="point" cx="1403.7" cy="716.0" r="7"><title>34.09 a 51.12: 1.348 (1.5%) &gt;= US$ 157</title></circle>
 <circle class="point" cx="1582.9" cy="825.4" r="7"><title>51.13 a 68.16: 571 (0.63%) &gt;= US$ 235</title></circle>
 <circle class="point" cx="1710.0" cy="895.6" r="7"><title>Acima de 68.17: 329 (0.36%) &gt;= US$ 313</title></circle>
-<text x="945.0" y="1165.0" class="axis" text-anchor="middle">Limite inferior da faixa (US$ de 2026, escala log)</text>
-<text class="axis" transform="translate(56,620.0) rotate(-90)" text-anchor="middle">P(X &gt;= x), escala log</text>
-<text x="50.0" y="1218.0" class="note">CCDF: proporcao acumulada de declarantes/contribuintes com renda &gt;= limite inferior da faixa. Eixo X em US$ de</text>
-<text x="50.0" y="1252.0" class="note">2026; limites iguais a zero entram no total, mas nao no eixo log. Serie regional/local: Guanabara. CPI de 2026</text>
-<text x="50.0" y="1286.0" class="note">parcial.</text>
+<text x="945.0" y="1165.0" class="axis" text-anchor="middle">Lower bracket threshold (2026 USD, log scale)</text>
+<text class="axis" transform="translate(56,620.0) rotate(-90)" text-anchor="middle">P(X &gt;= x), log scale</text>
+<text x="50.0" y="1218.0" class="note">Endnote [31] is listed in the PDF endnotes and manifest.</text>
 </svg>

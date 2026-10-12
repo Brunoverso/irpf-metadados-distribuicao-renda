@@ -18,24 +18,26 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_INPUT = ROOT / "data" / "trusted" / "irpf_distribution_brackets_all_sources.csv"
 DEFAULT_OUTPUT_DIR = ROOT / "outputs" / "metadata" / "figures" / "histograms"
 DEFAULT_MANIFEST = DEFAULT_OUTPUT_DIR / "irpf_histogram_manifest.csv"
-DEFAULT_PDF = DEFAULT_OUTPUT_DIR / "irpf_distribution_histograms.pdf"
+DEFAULT_PDF = DEFAULT_OUTPUT_DIR / "irpf_distribution_histograms_grid.pdf"
 
-SVG_WIDTH = 1600
-SVG_HEIGHT = 1120
-PLOT_LEFT = 130
-PLOT_RIGHT = 220
-PLOT_TOP = 160
-PLOT_BOTTOM = 430
-HISTOGRAM_LABEL_LIMIT = 24
+SVG_WIDTH = 1800
+SVG_HEIGHT = 1300
+PLOT_LEFT = 150
+PLOT_RIGHT = 260
+PLOT_TOP = 180
+PLOT_BOTTOM = 590
+HISTOGRAM_LABEL_LIMIT = 22
+PDF_GRID_COLUMNS = 3
+PDF_GRID_ROWS = 2
 
 FREQUENCY_FIELDS = [
-    ("pessoas_fisicas_notificadas", "Pessoas fisicas notificadas"),
-    ("contribuintes_total", "Contribuintes"),
-    ("declarantes", "Declarantes"),
-    ("declarantes_total", "Declarantes"),
-    ("numero_declarantes", "Declarantes"),
-    ("numero_declaracoes", "Declaracoes"),
-    ("quantidade_declarantes", "Declarantes"),
+    ("pessoas_fisicas_notificadas", "Notified individuals"),
+    ("contribuintes_total", "Taxpayers"),
+    ("declarantes", "Filers"),
+    ("declarantes_total", "Filers"),
+    ("numero_declarantes", "Filers"),
+    ("numero_declaracoes", "Returns"),
+    ("quantidade_declarantes", "Filers"),
 ]
 
 BRACKET_LABEL_FIELDS = [
@@ -86,12 +88,13 @@ MANIFEST_FIELDS = [
     "bracket_label_field",
     "x_axis_label",
     "y_axis_label",
+    "endnote_number",
     "figure_svg",
     "figure_pdf",
-    "fonte",
-    "pagina_pdf",
-    "pagina_impressa",
-    "quadro",
+    "source_citation",
+    "pdf_page",
+    "printed_page",
+    "table_label",
     "note",
 ]
 
@@ -262,14 +265,133 @@ def truncate_label(value: str, limit: int = 28) -> str:
     return value[: limit - 1].rstrip() + "..."
 
 
+def english_income_type(value: str) -> str:
+    value = ascii_text(value).replace("_", " ")
+    normalized = value.lower()
+    if not normalized:
+        return ""
+    if "renda" in normalized and "liquida" in normalized:
+        return "Net income"
+    if "rendimento bruto total" in normalized or "renda bruta" in normalized or "rendimento bruto" in normalized:
+        return "Gross income"
+    if "rendimento tributavel" in normalized:
+        return "Taxable income"
+    if "rendimentos totais" in normalized or "rendimento total" in normalized:
+        return "Total income"
+    return value[:1].upper() + value[1:]
+
+
+def english_scope(value: str) -> str:
+    value = ascii_text(value)
+    if value.lower() == "brasil":
+        return "Brazil"
+    return value
+
+
+def english_unit(value: str) -> str:
+    value = ascii_text(value).replace("_", " ")
+    normalized = value.lower()
+    if not normalized:
+        return ""
+    if "salario" in normalized or normalized == "sm":
+        return "monthly minimum wages"
+    if normalized == "unidade publicada pela fonte":
+        return "source-published unit"
+    if "moeda" in normalized and "fonte" in normalized:
+        return "source currency"
+    return value
+
+
+def english_table_label(value: str) -> str:
+    value = ascii_text(value)
+    if not value:
+        return ""
+
+    exact = {
+        "Tabela sem numero": "Unnumbered table",
+        "Tabelas sem numero das paginas 71 e 77": "Unnumbered tables on pages 71 and 77",
+        "Tabela beta - Contribuintes no Distrito Federal e sua renda liquida por classes de renda - 1934/44": (
+            "Table beta - Taxpayers in the Federal District and their net income by income classes - 1934/44"
+        ),
+        "Tabela 03 - Renda tributavel bruta, por faixas de renda": (
+            "Table 03 - Gross taxable income by income brackets"
+        ),
+        "Tabela 46 - Distribuicao da Renda Bruta para o ano de 2006": (
+            "Table 46 - Gross income distribution for 2006"
+        ),
+        "Tabela 8 - Resumo das declaracoes por tipo de formulario, UF e faixa de rendimentos totais em salarios minimos": (
+            "Table 8 - Summary of returns by form type, state, and total income bracket in minimum wages"
+        ),
+        "Tabela 8 - Resumo das Declaracoes por Tipo de Formulario, UF e Faixa de Rendimentos Totais em salarios-minimos": (
+            "Table 8 - Summary of returns by form type, state, and total income bracket in minimum wages"
+        ),
+        "Tabela 9 - Resumo das Declaracoes Por Faixa de Rendimentos Totais": (
+            "Table 9 - Summary of returns by total income bracket"
+        ),
+        "Tabela 9 - Resumo das Declaracoes Por Faixa de Rendimentos Totais em salarios minimos": (
+            "Table 9 - Summary of returns by total income bracket in minimum wages"
+        ),
+        "Tabela 9 - Resumo das Declaracoes Por Faixa de Rendimentos Totais em salarios-minimos": (
+            "Table 9 - Summary of returns by total income bracket in minimum wages"
+        ),
+    }
+    if value in exact:
+        return exact[value]
+
+    value = re.sub(r"^Quadro n\.?\s*", "Table ", value, flags=re.IGNORECASE)
+    value = re.sub(r"^Quadro\s+", "Table ", value, flags=re.IGNORECASE)
+    value = re.sub(r"^Tabela\s+", "Table ", value, flags=re.IGNORECASE)
+    value = re.sub(r"^Anexo\s+", "Appendix ", value, flags=re.IGNORECASE)
+    return value
+
+
+def english_observation_note(value: str) -> str:
+    raw = ascii_text(value)
+    if not raw:
+        return ""
+    normalized = raw.lower()
+    notes: list[str] = []
+    if "fonte mapeada por pedro" in normalized:
+        notes.append("Source mapping follows Pedro Herculano's reference table.")
+    if "fonte nao listada" in normalized:
+        notes.append("Post-2013 extension based on official Federal Revenue publications.")
+    if "serie paralela" in normalized or "nao deve ser misturada" in normalized:
+        notes.append("Parallel/candidate series; do not mix directly with the main comparable net-income series.")
+    if "rendimento bruto" in normalized or "renda bruta" in normalized:
+        notes.append("The published table is organized by gross income rather than the historical net-income concept.")
+    if "renda tributavel" in normalized:
+        notes.append("The published table is organized by taxable income rather than the historical net-income concept.")
+    if "rtot" in normalized:
+        notes.append("Total income was derived from the components published by the source when needed.")
+    if "classe negativa" in normalized or "renda liquida negativa" in normalized:
+        notes.append("Negative net-income classes were treated explicitly for comparability; original source components remain documented in the trusted data.")
+    if "ocr" in normalized or "scan" in normalized or "recorte" in normalized or "borrad" in normalized or "conferid" in normalized:
+        notes.append("Values were checked against scan/OCR evidence; ambiguous readings and residual discrepancies remain documented in the trusted data.")
+    if "soma" in normalized or "difere" in normalized or "diferenca" in normalized or "fechamento" in normalized:
+        notes.append("Published subtotals and totals do not always match exactly; discrepancies were preserved for audit.")
+    if "coluna 1997" in normalized:
+        notes.append("The source column labeled 1997 corresponds to calendar year 1996.")
+    if "coluna 1998" in normalized:
+        notes.append("The source column labeled 1998 corresponds to calendar year 1997.")
+    if "wayback" in normalized:
+        notes.append("The source was recovered through the Wayback Machine because the original URL was unavailable.")
+    if "linha brasil" in normalized or "agregacao" in normalized:
+        notes.append("The Brazil-level row was reconstructed by aggregating detailed source rows.")
+    if "intervalo derivado" in normalized or "diferenca entre linhas acumuladas" in normalized:
+        notes.append("Interval brackets were derived from consecutive cumulative source rows.")
+    if not notes:
+        notes.append("Additional extraction note exists in the trusted data; see the row-level metadata for the full audit trail.")
+    return " ".join(dict.fromkeys(notes))
+
+
 def infer_unit(rows: list[dict[str, str]], label_field: str) -> str:
     if "sm" in label_field:
-        return "salarios minimos mensais"
+        return "monthly minimum wages"
     for field in ("unidade_limites_faixa", "unidade_monetaria_fonte", "unidade_monetaria_agregados", "moeda"):
-        value = ascii_text(first_present(rows, field))
+        value = english_unit(first_present(rows, field))
         if value:
             return value
-    return "unidade publicada pela fonte"
+    return "source-published unit"
 
 
 def wrap_svg_text(text: str, max_chars: int) -> list[str]:
@@ -297,6 +419,14 @@ def nice_ticks(max_value: float, count: int = 5) -> list[float]:
         ticks.append(current)
         current += step
     return ticks
+
+
+def visible_label_stride(point_count: int) -> int:
+    if point_count <= 24:
+        return 1
+    if point_count <= 36:
+        return 2
+    return 3
 
 
 def make_histogram_spec(rows: list[dict[str, str]], output_dir: Path) -> tuple[HistogramSpec | None, str, str]:
@@ -331,10 +461,10 @@ def make_histogram_spec(rows: list[dict[str, str]], output_dir: Path) -> tuple[H
 
     year = clean(rows[0].get("calendar_year"))
     source_table_id = clean(rows[0].get("source_table_id"))
-    scope = ascii_text(first_present(rows, "geographic_scope") or first_present(rows, "unidade_geografica"))
+    scope = english_scope(first_present(rows, "geographic_scope") or first_present(rows, "unidade_geografica"))
     tax_return_year = clean(first_present(rows, "tax_return_year") or first_present(rows, "ano_exercicio"))
     source_block = clean(first_present(rows, "source_block") or first_present(rows, "fonte_bloco"))
-    tipo_rendimento = ascii_text(first_present(rows, "tipo_rendimento") or first_present(rows, "tipo_rendimento_faixa"))
+    income_type = english_income_type(first_present(rows, "tipo_rendimento") or first_present(rows, "tipo_rendimento_faixa"))
     unit = infer_unit(rows, label_field)
     histogram_id = f"irpf_histogram_{year}_{slugify(source_table_id, 86)}"
     svg_path = output_dir / f"{histogram_id}.svg"
@@ -342,20 +472,20 @@ def make_histogram_spec(rows: list[dict[str, str]], output_dir: Path) -> tuple[H
     title_parts = [f"IRPF {year}"]
     if scope:
         title_parts.append(scope)
-    if tipo_rendimento:
-        title_parts.append(tipo_rendimento)
+    if income_type:
+        title_parts.append(income_type)
     title = " - ".join(title_parts)
     source = ascii_text(first_present(rows, "fonte"))
     subtitle = source
     if len(subtitle) > 170:
         subtitle = subtitle[:167].rstrip() + "..."
 
-    base_note = f"Eixo X: faixas de renda publicadas pela fonte ({unit}). Eixo Y: {frequency_label.lower()}."
-    if scope and scope.lower() != "brasil":
-        base_note += f" Serie regional: {scope}."
-    observation = ascii_text(first_present(rows, "observacao") or first_present(rows, "observacao_linha"))
+    base_note = f"X-axis: income brackets as published by the source ({unit}). Y-axis: {frequency_label.lower()}."
+    if scope and scope.lower() != "brazil":
+        base_note += f" Regional/local series: {scope}."
+    observation = english_observation_note(first_present(rows, "observacao") or first_present(rows, "observacao_linha"))
     if observation:
-        base_note += " " + observation
+        base_note += " Source note: " + observation
     if len(base_note) > 360:
         base_note = base_note[:357].rstrip() + "..."
 
@@ -371,7 +501,7 @@ def make_histogram_spec(rows: list[dict[str, str]], output_dir: Path) -> tuple[H
             frequency_field=frequency_field,
             frequency_label=frequency_label,
             bracket_label_field=label_field,
-            x_axis_label=f"Faixas de renda publicadas ({unit})",
+            x_axis_label=f"Published income brackets ({unit})",
             y_axis_label=frequency_label,
             title=title,
             subtitle=subtitle,
@@ -379,7 +509,7 @@ def make_histogram_spec(rows: list[dict[str, str]], output_dir: Path) -> tuple[H
             fonte=source,
             pagina_pdf=clean(first_present(rows, "pagina_pdf") or first_present(rows, "pagina_pdf_tabela")),
             pagina_impressa=clean(first_present(rows, "pagina_impressa") or first_present(rows, "pagina_impressa_tabela")),
-            quadro=clean(first_present(rows, "quadro") or first_present(rows, "tabela")),
+            quadro=english_table_label(first_present(rows, "quadro") or first_present(rows, "tabela")),
             points=points,
             svg_path=svg_path,
         ),
@@ -397,7 +527,7 @@ def svg_text(x: float, y: float, text: str, **attrs: str) -> str:
     return f'<text x="{x:.1f}" y="{y:.1f}" {attr_text}>{escape(ascii_text(text))}</text>'
 
 
-def write_svg(spec: HistogramSpec) -> None:
+def write_svg(spec: HistogramSpec, endnote_number: int) -> None:
     plot_width = SVG_WIDTH - PLOT_LEFT - PLOT_RIGHT
     plot_height = SVG_HEIGHT - PLOT_TOP - PLOT_BOTTOM
     max_value = max(point.value for point in spec.points)
@@ -406,32 +536,33 @@ def write_svg(spec: HistogramSpec) -> None:
     bar_gap = 5 if len(spec.points) <= 20 else 3
     band = plot_width / len(spec.points)
     bar_width = max(3, band - bar_gap)
+    label_stride = visible_label_stride(len(spec.points))
 
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{SVG_WIDTH}" height="{SVG_HEIGHT}" viewBox="0 0 {SVG_WIDTH} {SVG_HEIGHT}">',
         "<style>",
         "text{font-family:Arial,Helvetica,sans-serif;fill:#202124}",
-        ".title{font-size:42px;font-weight:700}",
-        ".subtitle{font-size:24px;fill:#4a4f55}",
-        ".axis{font-size:24px;fill:#30343a}",
-        ".tick{font-size:20px;fill:#4a4f55}",
-        ".note{font-size:20px;fill:#4a4f55}",
+        ".title{font-size:48px;font-weight:700}",
+        ".subtitle{font-size:30px;fill:#4a4f55}",
+        ".axis{font-size:34px;fill:#30343a}",
+        ".tick{font-size:30px;fill:#4a4f55}",
+        ".note{font-size:27px;fill:#4a4f55}",
         ".bar{fill:#2f6f9f}",
         ".bar:hover{fill:#c85a28}",
         ".grid{stroke:#d8dde3;stroke-width:1}",
         ".frame{stroke:#7f8790;stroke-width:1;fill:none}",
         "</style>",
         f'<rect x="0" y="0" width="{SVG_WIDTH}" height="{SVG_HEIGHT}" fill="#ffffff"/>',
-        svg_text(44, 58, spec.title, class_="title"),
+        svg_text(50, 66, spec.title, class_="title"),
     ]
 
-    for i, line in enumerate(wrap_svg_text(spec.subtitle, 116)[:2]):
-        parts.append(svg_text(44, 94 + i * 30, line, class_="subtitle"))
+    for i, line in enumerate(wrap_svg_text(spec.subtitle, 106)[:2]):
+        parts.append(svg_text(50, 110 + i * 38, line, class_="subtitle"))
 
     for tick in ticks:
         y = PLOT_TOP + plot_height - (tick / y_top) * plot_height if y_top else PLOT_TOP + plot_height
         parts.append(f'<line x1="{PLOT_LEFT}" y1="{y:.1f}" x2="{SVG_WIDTH - PLOT_RIGHT}" y2="{y:.1f}" class="grid"/>')
-        parts.append(svg_text(PLOT_LEFT - 16, y + 7, format_count(tick), class_="tick", text_anchor="end"))
+        parts.append(svg_text(PLOT_LEFT - 18, y + 10, format_count(tick), class_="tick", text_anchor="end"))
 
     parts.append(f'<rect x="{PLOT_LEFT}" y="{PLOT_TOP}" width="{plot_width}" height="{plot_height}" class="frame"/>')
 
@@ -443,20 +574,21 @@ def write_svg(spec: HistogramSpec) -> None:
             f'<rect class="bar" x="{x:.1f}" y="{y:.1f}" width="{bar_width:.1f}" height="{height:.1f}">'
             f"<title>{escape(point.full_label)}: {format_full_count(point.value)}</title></rect>"
         )
-        label_x = x + bar_width / 2
-        label_y = PLOT_TOP + plot_height + 30
-        parts.append(
-            f'<text class="tick" transform="translate({label_x:.1f},{label_y:.1f}) rotate(58)" '
-            f'text-anchor="start">{escape(point.label)}</text>'
-        )
+        if index % label_stride == 0 or index == len(spec.points) - 1:
+            label_x = x + bar_width / 2
+            label_y = PLOT_TOP + plot_height + 42
+            parts.append(
+                f'<text class="tick" transform="translate({label_x:.1f},{label_y:.1f}) rotate(58)" '
+                f'text-anchor="start">{escape(point.label)}</text>'
+            )
 
-    parts.append(svg_text(PLOT_LEFT + plot_width / 2, SVG_HEIGHT - 165, spec.x_axis_label, class_="axis", text_anchor="middle"))
+    parts.append(svg_text(PLOT_LEFT + plot_width / 2, SVG_HEIGHT - 245, spec.x_axis_label, class_="axis", text_anchor="middle"))
     parts.append(
-        f'<text class="axis" transform="translate(38,{PLOT_TOP + plot_height / 2:.1f}) rotate(-90)" '
+        f'<text class="axis" transform="translate(48,{PLOT_TOP + plot_height / 2:.1f}) rotate(-90)" '
         f'text-anchor="middle">{escape(ascii_text(spec.y_axis_label))}</text>'
     )
-    for i, line in enumerate(wrap_svg_text(spec.note, 120)[:3]):
-        parts.append(svg_text(44, SVG_HEIGHT - 108 + i * 26, line, class_="note"))
+    endnote_label = f"Endnote [{endnote_number}] is listed in the PDF endnotes and manifest."
+    parts.append(svg_text(50, SVG_HEIGHT - 138, endnote_label, class_="note"))
     parts.append("</svg>")
 
     spec.svg_path.parent.mkdir(parents=True, exist_ok=True)
@@ -471,10 +603,10 @@ def draw_wrapped_pdf_text(pdf: canvas.Canvas, x: float, y: float, text: str, max
 
 
 def draw_pdf_page(pdf: canvas.Canvas, spec: HistogramSpec, page_width: float, page_height: float) -> None:
-    left = 96
-    right = 150
-    top = 138
-    bottom = 270
+    left = 108
+    right = 168
+    top = 150
+    bottom = 340
     plot_width = page_width - left - right
     plot_height = page_height - top - bottom
     max_value = max(point.value for point in spec.points)
@@ -483,24 +615,25 @@ def draw_pdf_page(pdf: canvas.Canvas, spec: HistogramSpec, page_width: float, pa
     band = plot_width / len(spec.points)
     bar_gap = 3 if len(spec.points) > 22 else 5
     bar_width = max(2, band - bar_gap)
+    label_stride = visible_label_stride(len(spec.points))
 
     pdf.setFillColorRGB(0.12, 0.13, 0.15)
-    pdf.setFont("Helvetica-Bold", 24)
-    pdf.drawString(34, page_height - 48, ascii_text(spec.title)[:150])
-    pdf.setFont("Helvetica", 13.5)
-    y = page_height - 78
-    y = draw_wrapped_pdf_text(pdf, 34, y, spec.subtitle, 130, 16)
+    pdf.setFont("Helvetica-Bold", 27)
+    pdf.drawString(34, page_height - 50, ascii_text(spec.title)[:150])
+    pdf.setFont("Helvetica", 16)
+    y = page_height - 83
+    y = draw_wrapped_pdf_text(pdf, 34, y, spec.subtitle, 112, 19)
 
     frame_bottom = bottom
     frame_top = bottom + plot_height
     pdf.setStrokeColorRGB(0.84, 0.86, 0.89)
     pdf.setLineWidth(0.5)
-    pdf.setFont("Helvetica", 11)
+    pdf.setFont("Helvetica", 16)
     for tick in ticks:
         tick_y = frame_bottom + (tick / y_top) * plot_height if y_top else frame_bottom
         pdf.line(left, tick_y, page_width - right, tick_y)
         pdf.setFillColorRGB(0.29, 0.31, 0.34)
-        pdf.drawRightString(left - 10, tick_y - 4, format_count(tick))
+        pdf.drawRightString(left - 13, tick_y - 6, format_count(tick))
 
     pdf.setStrokeColorRGB(0.48, 0.52, 0.56)
     pdf.rect(left, frame_bottom, plot_width, plot_height, stroke=1, fill=0)
@@ -511,26 +644,156 @@ def draw_pdf_page(pdf: canvas.Canvas, spec: HistogramSpec, page_width: float, pa
         pdf.rect(x, frame_bottom, bar_width, height, stroke=0, fill=1)
 
     pdf.setFillColorRGB(0.18, 0.19, 0.21)
-    pdf.setFont("Helvetica", 9.5 if len(spec.points) > 24 else 11)
+    pdf.setFont("Helvetica", 14.5)
     for index, point in enumerate(spec.points):
+        if index % label_stride != 0 and index != len(spec.points) - 1:
+            continue
         x = left + index * band + bar_width / 2 + bar_gap / 2
         pdf.saveState()
-        pdf.translate(x, frame_bottom - 14)
+        pdf.translate(x, frame_bottom - 20)
         pdf.rotate(-55)
         pdf.drawString(0, 0, truncate_label(point.full_label, HISTOGRAM_LABEL_LIMIT))
         pdf.restoreState()
 
-    pdf.setFont("Helvetica", 14)
-    pdf.drawCentredString(left + plot_width / 2, 88, ascii_text(spec.x_axis_label))
+    pdf.setFont("Helvetica", 18)
+    pdf.drawCentredString(left + plot_width / 2, 122, ascii_text(spec.x_axis_label))
     pdf.saveState()
-    pdf.translate(30, frame_bottom + plot_height / 2)
+    pdf.translate(34, frame_bottom + plot_height / 2)
     pdf.rotate(90)
     pdf.drawCentredString(0, 0, ascii_text(spec.y_axis_label))
     pdf.restoreState()
 
     pdf.setFillColorRGB(0.29, 0.31, 0.34)
-    pdf.setFont("Helvetica", 10.5)
-    draw_wrapped_pdf_text(pdf, 34, 55, spec.note, 150, 12)
+    pdf.setFont("Helvetica", 14)
+    draw_wrapped_pdf_text(pdf, 34, 78, spec.note, 112, 16)
+
+
+def draw_histogram_panel(
+    pdf: canvas.Canvas,
+    spec: HistogramSpec,
+    endnote_number: int,
+    x: float,
+    y: float,
+    width: float,
+    height: float,
+) -> None:
+    title = f"{ascii_text(spec.title)} [{endnote_number}]"
+    source = ascii_text(spec.subtitle)
+    if len(source) > 98:
+        source = source[:95].rstrip() + "..."
+
+    title_y = y + height - 13
+    pdf.setFillColorRGB(0.12, 0.13, 0.15)
+    pdf.setFont("Helvetica-Bold", 8.8)
+    pdf.drawString(x, title_y, title[:86])
+    pdf.setFont("Helvetica", 5.6)
+    draw_wrapped_pdf_text(pdf, x, title_y - 9, source, 92, 6.4)
+
+    left = x + 38
+    right = x + width - 9
+    frame_bottom = y + 55
+    frame_top = y + height - 44
+    plot_width = right - left
+    plot_height = frame_top - frame_bottom
+
+    max_value = max(point.value for point in spec.points)
+    ticks = nice_ticks(max_value, count=4)
+    y_top = ticks[-1] if ticks else max_value
+    band = plot_width / len(spec.points)
+    bar_gap = 1.4 if len(spec.points) > 22 else 2.2
+    bar_width = max(1.0, band - bar_gap)
+    label_stride = max(visible_label_stride(len(spec.points)), math.ceil(len(spec.points) / 12))
+
+    pdf.setStrokeColorRGB(0.85, 0.87, 0.90)
+    pdf.setLineWidth(0.35)
+    pdf.setFont("Helvetica", 5.5)
+    for tick in ticks:
+        tick_y = frame_bottom + (tick / y_top) * plot_height if y_top else frame_bottom
+        pdf.line(left, tick_y, right, tick_y)
+        pdf.setFillColorRGB(0.29, 0.31, 0.34)
+        pdf.drawRightString(left - 4, tick_y - 2, format_count(tick))
+
+    pdf.setStrokeColorRGB(0.48, 0.52, 0.56)
+    pdf.rect(left, frame_bottom, plot_width, plot_height, stroke=1, fill=0)
+    pdf.setFillColorRGB(0.18, 0.44, 0.62)
+    for index, point in enumerate(spec.points):
+        bar_x = left + index * band + bar_gap / 2
+        bar_height = (point.value / y_top) * plot_height if y_top else 0
+        pdf.rect(bar_x, frame_bottom, bar_width, bar_height, stroke=0, fill=1)
+
+    pdf.setFillColorRGB(0.18, 0.19, 0.21)
+    pdf.setFont("Helvetica", 4.8)
+    for index, point in enumerate(spec.points):
+        if index % label_stride != 0 and index != len(spec.points) - 1:
+            continue
+        label_x = left + index * band + bar_width / 2 + bar_gap / 2
+        pdf.saveState()
+        pdf.translate(label_x, frame_bottom - 5)
+        pdf.rotate(-52)
+        pdf.drawString(0, 0, truncate_label(point.full_label, 16))
+        pdf.restoreState()
+
+    pdf.setFont("Helvetica", 6.4)
+    pdf.drawCentredString(left + plot_width / 2, y + 9, ascii_text(spec.x_axis_label)[:74])
+    pdf.saveState()
+    pdf.translate(x + 8, frame_bottom + plot_height / 2)
+    pdf.rotate(90)
+    pdf.drawCentredString(0, 0, ascii_text(spec.y_axis_label))
+    pdf.restoreState()
+
+
+def draw_endnote_pages(
+    pdf: canvas.Canvas,
+    specs: list[HistogramSpec],
+    page_width: float,
+    page_height: float,
+    title: str,
+) -> None:
+    margin_x = 42
+    margin_top = 54
+    column_gap = 32
+    column_width = (page_width - 2 * margin_x - column_gap) / 2
+    x_positions = [margin_x, margin_x + column_width + column_gap]
+    column = 0
+    y = page_height - margin_top
+
+    def start_page() -> None:
+        nonlocal column, y
+        pdf.setFillColorRGB(0.12, 0.13, 0.15)
+        pdf.setFont("Helvetica-Bold", 20)
+        pdf.drawString(margin_x, page_height - 32, title)
+        pdf.setFont("Helvetica", 8)
+        column = 0
+        y = page_height - margin_top
+
+    start_page()
+    for index, spec in enumerate(specs, start=1):
+        details = []
+        if spec.fonte:
+            details.append(f"Source: {spec.fonte}.")
+        if spec.quadro:
+            details.append(f"Table: {spec.quadro}.")
+        if spec.pagina_pdf:
+            details.append(f"PDF page: {spec.pagina_pdf}.")
+        if spec.pagina_impressa:
+            details.append(f"Printed page: {spec.pagina_impressa}.")
+        details.append(spec.note)
+        text = f"[{index}] {spec.title}. " + " ".join(details)
+        lines = textwrap.wrap(ascii_text(text), width=92, break_long_words=False)
+        needed = len(lines) * 9 + 7
+        if y - needed < 34:
+            if column == 0:
+                column = 1
+                y = page_height - margin_top
+            else:
+                pdf.showPage()
+                start_page()
+        x = x_positions[column]
+        pdf.setFont("Helvetica", 7.4)
+        for line in lines:
+            pdf.drawString(x, y, line)
+            y -= 9
+        y -= 7
 
 
 def write_pdf(pdf_path: Path, specs: list[HistogramSpec]) -> None:
@@ -538,9 +801,29 @@ def write_pdf(pdf_path: Path, specs: list[HistogramSpec]) -> None:
     page_size = landscape(A3)
     pdf = canvas.Canvas(str(pdf_path), pagesize=page_size)
     page_width, page_height = page_size
-    for spec in specs:
-        draw_pdf_page(pdf, spec, page_width, page_height)
+    margin_x = 28
+    margin_top = 48
+    margin_bottom = 26
+    gap_x = 18
+    gap_y = 18
+    panel_width = (page_width - 2 * margin_x - (PDF_GRID_COLUMNS - 1) * gap_x) / PDF_GRID_COLUMNS
+    panel_height = (page_height - margin_top - margin_bottom - (PDF_GRID_ROWS - 1) * gap_y) / PDF_GRID_ROWS
+    panels_per_page = PDF_GRID_COLUMNS * PDF_GRID_ROWS
+
+    for page_start in range(0, len(specs), panels_per_page):
+        pdf.setFillColorRGB(0.12, 0.13, 0.15)
+        pdf.setFont("Helvetica-Bold", 14)
+        pdf.drawString(margin_x, page_height - 25, "IRPF direct-frequency histograms")
+        page_specs = specs[page_start : page_start + panels_per_page]
+        for offset, spec in enumerate(page_specs):
+            row = offset // PDF_GRID_COLUMNS
+            col = offset % PDF_GRID_COLUMNS
+            x = margin_x + col * (panel_width + gap_x)
+            y = page_height - margin_top - (row + 1) * panel_height - row * gap_y
+            draw_histogram_panel(pdf, spec, page_start + offset + 1, x, y, panel_width, panel_height)
         pdf.showPage()
+
+    draw_endnote_pages(pdf, specs, page_width, page_height, "Histogram endnotes")
     pdf.save()
 
 
@@ -566,7 +849,8 @@ def build_histograms(
         spec, status, skip_note = make_histogram_spec(group_rows, output_dir)
         first = group_rows[0]
         if spec is not None:
-            write_svg(spec)
+            endnote_number = len(generated_specs) + 1
+            write_svg(spec, endnote_number)
             generated_specs.append(spec)
             manifest_rows.append(
                 {
@@ -584,12 +868,13 @@ def build_histograms(
                     "bracket_label_field": spec.bracket_label_field,
                     "x_axis_label": spec.x_axis_label,
                     "y_axis_label": spec.y_axis_label,
+                    "endnote_number": str(endnote_number),
                     "figure_svg": spec.svg_path.relative_to(ROOT).as_posix(),
                     "figure_pdf": output_pdf.relative_to(ROOT).as_posix(),
-                    "fonte": spec.fonte,
-                    "pagina_pdf": spec.pagina_pdf,
-                    "pagina_impressa": spec.pagina_impressa,
-                    "quadro": spec.quadro,
+                    "source_citation": spec.fonte,
+                    "pdf_page": spec.pagina_pdf,
+                    "printed_page": spec.pagina_impressa,
+                    "table_label": spec.quadro,
                     "note": spec.note,
                 }
             )
@@ -611,12 +896,13 @@ def build_histograms(
                     "bracket_label_field": "",
                     "x_axis_label": "",
                     "y_axis_label": "",
+                    "endnote_number": "",
                     "figure_svg": "",
                     "figure_pdf": "",
-                    "fonte": source,
-                    "pagina_pdf": clean(first_present(group_rows, "pagina_pdf")),
-                    "pagina_impressa": clean(first_present(group_rows, "pagina_impressa")),
-                    "quadro": clean(first_present(group_rows, "quadro")),
+                    "source_citation": source,
+                    "pdf_page": clean(first_present(group_rows, "pagina_pdf")),
+                    "printed_page": clean(first_present(group_rows, "pagina_impressa")),
+                    "table_label": english_table_label(first_present(group_rows, "quadro") or first_present(group_rows, "tabela")),
                     "note": skip_note,
                 }
             )

@@ -1,60 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
 <style>
 text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
-.title{font-size:42px;font-weight:700}
-.subtitle{font-size:24px;fill:#4a4f55}
-.axis{font-size:24px;fill:#30343a}
-.tick{font-size:20px;fill:#4a4f55}
-.note{font-size:20px;fill:#4a4f55}
+.title{font-size:48px;font-weight:700}
+.subtitle{font-size:30px;fill:#4a4f55}
+.axis{font-size:34px;fill:#30343a}
+.tick{font-size:30px;fill:#4a4f55}
+.note{font-size:27px;fill:#4a4f55}
 .bar{fill:#2f6f9f}
 .bar:hover{fill:#c85a28}
 .grid{stroke:#d8dde3;stroke-width:1}
 .frame{stroke:#7f8790;stroke-width:1;fill:none}
 </style>
-<rect x="0" y="0" width="1600" height="1120" fill="#ffffff"/>
-<text x="44.0" y="58.0" class="title">IRPF 1983 - Brasil - rendimento bruto total</text>
-<text x="44.0" y="94.0" class="subtitle">Brasil. Ministerio da Fazenda. Secretaria da Receita Federal. Coordenacao do Sistema de Informacoes Economico-</text>
-<text x="44.0" y="124.0" class="subtitle">Fiscais. Imposto de Renda Pessoa Fisica 1984. Brasilia: M...</text>
-<line x1="130" y1="690.0" x2="1380" y2="690.0" class="grid"/>
-<text x="114.0" y="697.0" class="tick" text-anchor="end">0</text>
-<line x1="130" y1="513.3" x2="1380" y2="513.3" class="grid"/>
-<text x="114.0" y="520.3" class="tick" text-anchor="end">500k</text>
-<line x1="130" y1="336.7" x2="1380" y2="336.7" class="grid"/>
-<text x="114.0" y="343.7" class="tick" text-anchor="end">1M</text>
-<line x1="130" y1="160.0" x2="1380" y2="160.0" class="grid"/>
-<text x="114.0" y="167.0" class="tick" text-anchor="end">1.5M</text>
-<rect x="130" y="160" width="1250" height="530" class="frame"/>
-<rect class="bar" x="132.5" y="524.5" width="84.3" height="165.5"><title>Ate 1.084.000: 468.430</title></rect>
-<text class="tick" transform="translate(174.6,720.0) rotate(58)" text-anchor="start">Ate 1.084.000</text>
-<rect class="bar" x="221.8" y="514.1" width="84.3" height="175.9"><title>1.084.001 a 1.536.000: 497.938</title></rect>
-<text class="tick" transform="translate(263.9,720.0) rotate(58)" text-anchor="start">1.084.001 a 1.536.000</text>
-<rect class="bar" x="311.1" y="371.9" width="84.3" height="318.1"><title>1.536.001 a 2.000.000: 900.326</title></rect>
-<text class="tick" transform="translate(353.2,720.0) rotate(58)" text-anchor="start">1.536.001 a 2.000.000</text>
-<rect class="bar" x="400.4" y="267.5" width="84.3" height="422.5"><title>2.000.001 a 2.616.000: 1.195.750</title></rect>
-<text class="tick" transform="translate(442.5,720.0) rotate(58)" text-anchor="start">2.000.001 a 2.616.000</text>
-<rect class="bar" x="489.6" y="288.8" width="84.3" height="401.2"><title>2.616.001 a 3.416.000: 1.135.427</title></rect>
-<text class="tick" transform="translate(531.8,720.0) rotate(58)" text-anchor="start">2.616.001 a 3.416.000</text>
-<rect class="bar" x="578.9" y="384.8" width="84.3" height="305.2"><title>3.416.001 a 4.500.000: 863.817</title></rect>
-<text class="tick" transform="translate(621.1,720.0) rotate(58)" text-anchor="start">3.416.001 a 4.500.000</text>
-<rect class="bar" x="668.2" y="478.4" width="84.3" height="211.6"><title>4.500.001 a 5.834.000: 598.749</title></rect>
-<text class="tick" transform="translate(710.4,720.0) rotate(58)" text-anchor="start">4.500.001 a 5.834.000</text>
-<rect class="bar" x="757.5" y="526.5" width="84.3" height="163.5"><title>5.834.001 a 7.664.000: 462.754</title></rect>
-<text class="tick" transform="translate(799.6,720.0) rotate(58)" text-anchor="start">5.834.001 a 7.664.000</text>
-<rect class="bar" x="846.8" y="579.8" width="84.3" height="110.2"><title>7.664.001 a 10.000.000: 311.967</title></rect>
-<text class="tick" transform="translate(888.9,720.0) rotate(58)" text-anchor="start">7.664.001 a 10.000.000</text>
-<rect class="bar" x="936.1" y="586.0" width="84.3" height="104.0"><title>10.000.001 a 15.822.000: 294.389</title></rect>
-<text class="tick" transform="translate(978.2,720.0) rotate(58)" text-anchor="start">10.000.001 a 15.822.000</text>
-<rect class="bar" x="1025.4" y="660.7" width="84.3" height="29.3"><title>15.822.001 a 23.314.000: 82.950</title></rect>
-<text class="tick" transform="translate(1067.5,720.0) rotate(58)" text-anchor="start">15.822.001 a 23.314.000</text>
-<rect class="bar" x="1114.6" y="681.0" width="84.3" height="9.0"><title>23.314.001 a 34.354.000: 25.478</title></rect>
-<text class="tick" transform="translate(1156.8,720.0) rotate(58)" text-anchor="start">23.314.001 a 34.354.000</text>
-<rect class="bar" x="1203.9" y="685.2" width="84.3" height="4.8"><title>34.354.001 a 103.062.000: 13.451</title></rect>
-<text class="tick" transform="translate(1246.1,720.0) rotate(58)" text-anchor="start">34.354.001 a 103.062.000</text>
-<rect class="bar" x="1293.2" y="689.6" width="84.3" height="0.4"><title>Acima de 103.062.000: 1.050</title></rect>
-<text class="tick" transform="translate(1335.4,720.0) rotate(58)" text-anchor="start">Acima de 103.062.000</text>
-<text x="755.0" y="955.0" class="axis" text-anchor="middle">Faixas de renda publicadas (Cr$ 1,00)</text>
-<text class="axis" transform="translate(38,425.0) rotate(-90)" text-anchor="middle">Declarantes</text>
-<text x="44.0" y="1012.0" class="note">Eixo X: faixas de renda publicadas pela fonte (Cr$ 1,00). Eixo Y: declarantes. A publicacao IRPF 1984 cobre ano-base</text>
-<text x="44.0" y="1038.0" class="note">1983/exercicio 1984. Ela traz quadros nacionais no fechamento das tabelas por Unidades Federadas e Regioes Fiscais, mas</text>
-<text x="44.0" y="1064.0" class="note">o Quadro 2 continua decompondo a renda liquida calculada apenas em tres blocos: negativa, de zero a Cr$ 1.084.000 e</text>
+<rect x="0" y="0" width="1800" height="1300" fill="#ffffff"/>
+<text x="50.0" y="66.0" class="title">IRPF 1983 - Brazil - Gross income</text>
+<text x="50.0" y="110.0" class="subtitle">Brasil. Ministerio da Fazenda. Secretaria da Receita Federal. Coordenacao do Sistema de Informacoes</text>
+<text x="50.0" y="148.0" class="subtitle">Economico-Fiscais. Imposto de Renda Pessoa Fisica 1984. Brasilia: M...</text>
+<line x1="150" y1="710.0" x2="1540" y2="710.0" class="grid"/>
+<text x="132.0" y="720.0" class="tick" text-anchor="end">0</text>
+<line x1="150" y1="533.3" x2="1540" y2="533.3" class="grid"/>
+<text x="132.0" y="543.3" class="tick" text-anchor="end">500k</text>
+<line x1="150" y1="356.7" x2="1540" y2="356.7" class="grid"/>
+<text x="132.0" y="366.7" class="tick" text-anchor="end">1M</text>
+<line x1="150" y1="180.0" x2="1540" y2="180.0" class="grid"/>
+<text x="132.0" y="190.0" class="tick" text-anchor="end">1.5M</text>
+<rect x="150" y="180" width="1390" height="530" class="frame"/>
+<rect class="bar" x="152.5" y="544.5" width="94.3" height="165.5"><title>Ate 1.084.000: 468.430</title></rect>
+<text class="tick" transform="translate(199.6,752.0) rotate(58)" text-anchor="start">Ate 1.084.000</text>
+<rect class="bar" x="251.8" y="534.1" width="94.3" height="175.9"><title>1.084.001 a 1.536.000: 497.938</title></rect>
+<text class="tick" transform="translate(298.9,752.0) rotate(58)" text-anchor="start">1.084.001 a 1.536.000</text>
+<rect class="bar" x="351.1" y="391.9" width="94.3" height="318.1"><title>1.536.001 a 2.000.000: 900.326</title></rect>
+<text class="tick" transform="translate(398.2,752.0) rotate(58)" text-anchor="start">1.536.001 a 2.000.000</text>
+<rect class="bar" x="450.4" y="287.5" width="94.3" height="422.5"><title>2.000.001 a 2.616.000: 1.195.750</title></rect>
+<text class="tick" transform="translate(497.5,752.0) rotate(58)" text-anchor="start">2.000.001 a 2.616.000</text>
+<rect class="bar" x="549.6" y="308.8" width="94.3" height="401.2"><title>2.616.001 a 3.416.000: 1.135.427</title></rect>
+<text class="tick" transform="translate(596.8,752.0) rotate(58)" text-anchor="start">2.616.001 a 3.416.000</text>
+<rect class="bar" x="648.9" y="404.8" width="94.3" height="305.2"><title>3.416.001 a 4.500.000: 863.817</title></rect>
+<text class="tick" transform="translate(696.1,752.0) rotate(58)" text-anchor="start">3.416.001 a 4.500.000</text>
+<rect class="bar" x="748.2" y="498.4" width="94.3" height="211.6"><title>4.500.001 a 5.834.000: 598.749</title></rect>
+<text class="tick" transform="translate(795.4,752.0) rotate(58)" text-anchor="start">4.500.001 a 5.834.000</text>
+<rect class="bar" x="847.5" y="546.5" width="94.3" height="163.5"><title>5.834.001 a 7.664.000: 462.754</title></rect>
+<text class="tick" transform="translate(894.6,752.0) rotate(58)" text-anchor="start">5.834.001 a 7.664.000</text>
+<rect class="bar" x="946.8" y="599.8" width="94.3" height="110.2"><title>7.664.001 a 10.000.000: 311.967</title></rect>
+<text class="tick" transform="translate(993.9,752.0) rotate(58)" text-anchor="start">7.664.001 a 10.000.000</text>
+<rect class="bar" x="1046.1" y="606.0" width="94.3" height="104.0"><title>10.000.001 a 15.822.000: 294.389</title></rect>
+<text class="tick" transform="translate(1093.2,752.0) rotate(58)" text-anchor="start">10.000.001 a 15.822.0...</text>
+<rect class="bar" x="1145.4" y="680.7" width="94.3" height="29.3"><title>15.822.001 a 23.314.000: 82.950</title></rect>
+<text class="tick" transform="translate(1192.5,752.0) rotate(58)" text-anchor="start">15.822.001 a 23.314.0...</text>
+<rect class="bar" x="1244.6" y="701.0" width="94.3" height="9.0"><title>23.314.001 a 34.354.000: 25.478</title></rect>
+<text class="tick" transform="translate(1291.8,752.0) rotate(58)" text-anchor="start">23.314.001 a 34.354.0...</text>
+<rect class="bar" x="1343.9" y="705.2" width="94.3" height="4.8"><title>34.354.001 a 103.062.000: 13.451</title></rect>
+<text class="tick" transform="translate(1391.1,752.0) rotate(58)" text-anchor="start">34.354.001 a 103.062....</text>
+<rect class="bar" x="1443.2" y="709.6" width="94.3" height="0.4"><title>Acima de 103.062.000: 1.050</title></rect>
+<text class="tick" transform="translate(1490.4,752.0) rotate(58)" text-anchor="start">Acima de 103.062.000</text>
+<text x="845.0" y="1055.0" class="axis" text-anchor="middle">Published income brackets (Cr$ 1,00)</text>
+<text class="axis" transform="translate(48,445.0) rotate(-90)" text-anchor="middle">Filers</text>
+<text x="50.0" y="1162.0" class="note">Endnote [50] is listed in the PDF endnotes and manifest.</text>
 </svg>

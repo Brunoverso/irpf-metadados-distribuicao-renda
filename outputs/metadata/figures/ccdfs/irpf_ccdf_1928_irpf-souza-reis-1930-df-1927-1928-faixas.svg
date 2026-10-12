@@ -12,7 +12,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
 .frame{stroke:#7f8790;stroke-width:1;fill:none}
 </style>
 <rect x="0" y="0" width="1800" height="1300" fill="#ffffff"/>
-<text x="50.0" y="66.0" class="title">CCDF IRPF 1928 - Distrito Federal - renda liquida</text>
+<text x="50.0" y="66.0" class="title">CCDF IRPF 1928 - Distrito Federal - Net income</text>
 <text x="50.0" y="110.0" class="subtitle">Souza Reis, F. T. de. O imposto de renda em seis annos de adaptacao no Brasil, 1924-1929. Rio de Janeiro,</text>
 <text x="50.0" y="148.0" class="subtitle">1930, p. 33, Quadro n. 12.</text>
 <line x1="270.2" y1="180" x2="270.2" y2="1060" class="grid"/>
@@ -78,9 +78,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
 <circle class="point" cx="1539.4" cy="820.4" r="7"><title>De 1.500:000$000 a 2.500:000$000: 6 (0.023%) &gt;= US$ 3.5M</title></circle>
 <circle class="point" cx="1665.1" cy="851.4" r="7"><title>De 2.500:000$000 a 3.000:000$000: 4 (0.015%) &gt;= US$ 5.8M</title></circle>
 <circle class="point" cx="1710.0" cy="904.3" r="7"><title>Acima de 3.000:000$000: 2 (0.008%) &gt;= US$ 6.9M</title></circle>
-<text x="945.0" y="1165.0" class="axis" text-anchor="middle">Limite inferior da faixa (US$ de 2026, escala log)</text>
-<text class="axis" transform="translate(56,620.0) rotate(-90)" text-anchor="middle">P(X &gt;= x), escala log</text>
-<text x="50.0" y="1218.0" class="note">CCDF: proporcao acumulada de declarantes/contribuintes com renda &gt;= limite inferior da faixa. Eixo X em US$ de</text>
-<text x="50.0" y="1252.0" class="note">2026; limites iguais a zero entram no total, mas nao no eixo log. Serie regional/local: Distrito Federal. CPI de</text>
-<text x="50.0" y="1286.0" class="note">2026 parcial.</text>
+<text x="945.0" y="1165.0" class="axis" text-anchor="middle">Lower bracket threshold (2026 USD, log scale)</text>
+<text class="axis" transform="translate(56,620.0) rotate(-90)" text-anchor="middle">P(X &gt;= x), log scale</text>
+<text x="50.0" y="1218.0" class="note">Endnote [2] is listed in the PDF endnotes and manifest.</text>
 </svg>

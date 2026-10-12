@@ -1,56 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
 <style>
 text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
-.title{font-size:42px;font-weight:700}
-.subtitle{font-size:24px;fill:#4a4f55}
-.axis{font-size:24px;fill:#30343a}
-.tick{font-size:20px;fill:#4a4f55}
-.note{font-size:20px;fill:#4a4f55}
+.title{font-size:48px;font-weight:700}
+.subtitle{font-size:30px;fill:#4a4f55}
+.axis{font-size:34px;fill:#30343a}
+.tick{font-size:30px;fill:#4a4f55}
+.note{font-size:27px;fill:#4a4f55}
 .bar{fill:#2f6f9f}
 .bar:hover{fill:#c85a28}
 .grid{stroke:#d8dde3;stroke-width:1}
 .frame{stroke:#7f8790;stroke-width:1;fill:none}
 </style>
-<rect x="0" y="0" width="1600" height="1120" fill="#ffffff"/>
-<text x="44.0" y="58.0" class="title">IRPF 2007 - Brasil - rendimento total mensal em salarios minimos</text>
-<text x="44.0" y="94.0" class="subtitle">Brasil. Ministerio da Fazenda. Secretaria da Receita Federal do Brasil. Grandes Numeros DIRPF 2008 - ano-calendario</text>
-<text x="44.0" y="124.0" class="subtitle">2007. Brasilia: Receita Federal, 2015.</text>
-<line x1="130" y1="690.0" x2="1380" y2="690.0" class="grid"/>
-<text x="114.0" y="697.0" class="tick" text-anchor="end">0</text>
-<line x1="130" y1="557.5" x2="1380" y2="557.5" class="grid"/>
-<text x="114.0" y="564.5" class="tick" text-anchor="end">2M</text>
-<line x1="130" y1="425.0" x2="1380" y2="425.0" class="grid"/>
-<text x="114.0" y="432.0" class="tick" text-anchor="end">4M</text>
-<line x1="130" y1="292.5" x2="1380" y2="292.5" class="grid"/>
-<text x="114.0" y="299.5" class="tick" text-anchor="end">6M</text>
-<line x1="130" y1="160.0" x2="1380" y2="160.0" class="grid"/>
-<text x="114.0" y="167.0" class="tick" text-anchor="end">8M</text>
-<rect x="130" y="160" width="1250" height="530" class="frame"/>
-<rect class="bar" x="132.5" y="512.7" width="108.6" height="177.3"><title>Ate 1/2: 2.675.969</title></rect>
-<text class="tick" transform="translate(186.8,720.0) rotate(58)" text-anchor="start">Ate 1/2</text>
-<rect class="bar" x="246.1" y="640.0" width="108.6" height="50.0"><title>De 1/2 a 1: 754.806</title></rect>
-<text class="tick" transform="translate(300.5,720.0) rotate(58)" text-anchor="start">De 1/2 a 1</text>
-<rect class="bar" x="359.8" y="598.1" width="108.6" height="91.9"><title>De 1 a 2: 1.387.296</title></rect>
-<text class="tick" transform="translate(414.1,720.0) rotate(58)" text-anchor="start">De 1 a 2</text>
-<rect class="bar" x="473.4" y="571.5" width="108.6" height="118.5"><title>De 2 a 3: 1.788.915</title></rect>
-<text class="tick" transform="translate(527.7,720.0) rotate(58)" text-anchor="start">De 2 a 3</text>
-<rect class="bar" x="587.0" y="218.5" width="108.6" height="471.5"><title>De 3 a 5: 7.116.435</title></rect>
-<text class="tick" transform="translate(641.4,720.0) rotate(58)" text-anchor="start">De 3 a 5</text>
-<rect class="bar" x="700.7" y="271.7" width="108.6" height="418.3"><title>De 5 a 10: 6.313.828</title></rect>
-<text class="tick" transform="translate(755.0,720.0) rotate(58)" text-anchor="start">De 5 a 10</text>
-<rect class="bar" x="814.3" y="486.7" width="108.6" height="203.3"><title>De 10 a 20: 3.069.370</title></rect>
-<text class="tick" transform="translate(868.6,720.0) rotate(58)" text-anchor="start">De 10 a 20</text>
-<rect class="bar" x="928.0" y="598.1" width="108.6" height="91.9"><title>De 20 a 40: 1.387.523</title></rect>
-<text class="tick" transform="translate(982.3,720.0) rotate(58)" text-anchor="start">De 20 a 40</text>
-<rect class="bar" x="1041.6" y="655.2" width="108.6" height="34.8"><title>De 40 a 80: 525.827</title></rect>
-<text class="tick" transform="translate(1095.9,720.0) rotate(58)" text-anchor="start">De 40 a 80</text>
-<rect class="bar" x="1155.2" y="680.8" width="108.6" height="9.2"><title>De 80 a 160: 138.203</title></rect>
-<text class="tick" transform="translate(1209.5,720.0) rotate(58)" text-anchor="start">De 80 a 160</text>
-<rect class="bar" x="1268.9" y="685.6" width="108.6" height="4.4"><title>Mais de 160: 66.596</title></rect>
-<text class="tick" transform="translate(1323.2,720.0) rotate(58)" text-anchor="start">Mais de 160</text>
-<text x="755.0" y="955.0" class="axis" text-anchor="middle">Faixas de renda publicadas (salarios minimos mensais)</text>
-<text class="axis" transform="translate(38,425.0) rotate(-90)" text-anchor="middle">Declarantes</text>
-<text x="44.0" y="1012.0" class="note">Eixo X: faixas de renda publicadas pela fonte (salarios minimos mensais). Eixo Y: declarantes. Fonte mapeada por Pedro</text>
-<text x="44.0" y="1038.0" class="note">Herculano para o ano-calendario 2007 como GNIRPF ano-calendario 2007 (BRASIL. MF. SRF, 2015), com abrangencia Brasil,</text>
-<text x="44.0" y="1064.0" class="note">ordenamento por RLIQ, RBT, RNT e RTOT e rendas reportadas RLIQ, RBT, RNT e RTOT. A tabela extraida aqui usa a Tabela 9</text>
+<rect x="0" y="0" width="1800" height="1300" fill="#ffffff"/>
+<text x="50.0" y="66.0" class="title">IRPF 2007 - Brazil - Total income</text>
+<text x="50.0" y="110.0" class="subtitle">Brasil. Ministerio da Fazenda. Secretaria da Receita Federal do Brasil. Grandes Numeros DIRPF 2008 - ano-</text>
+<text x="50.0" y="148.0" class="subtitle">calendario 2007. Brasilia: Receita Federal, 2015.</text>
+<line x1="150" y1="710.0" x2="1540" y2="710.0" class="grid"/>
+<text x="132.0" y="720.0" class="tick" text-anchor="end">0</text>
+<line x1="150" y1="577.5" x2="1540" y2="577.5" class="grid"/>
+<text x="132.0" y="587.5" class="tick" text-anchor="end">2M</text>
+<line x1="150" y1="445.0" x2="1540" y2="445.0" class="grid"/>
+<text x="132.0" y="455.0" class="tick" text-anchor="end">4M</text>
+<line x1="150" y1="312.5" x2="1540" y2="312.5" class="grid"/>
+<text x="132.0" y="322.5" class="tick" text-anchor="end">6M</text>
+<line x1="150" y1="180.0" x2="1540" y2="180.0" class="grid"/>
+<text x="132.0" y="190.0" class="tick" text-anchor="end">8M</text>
+<rect x="150" y="180" width="1390" height="530" class="frame"/>
+<rect class="bar" x="152.5" y="532.7" width="121.4" height="177.3"><title>Ate 1/2: 2.675.969</title></rect>
+<text class="tick" transform="translate(213.2,752.0) rotate(58)" text-anchor="start">Ate 1/2</text>
+<rect class="bar" x="278.9" y="660.0" width="121.4" height="50.0"><title>De 1/2 a 1: 754.806</title></rect>
+<text class="tick" transform="translate(339.5,752.0) rotate(58)" text-anchor="start">De 1/2 a 1</text>
+<rect class="bar" x="405.2" y="618.1" width="121.4" height="91.9"><title>De 1 a 2: 1.387.296</title></rect>
+<text class="tick" transform="translate(465.9,752.0) rotate(58)" text-anchor="start">De 1 a 2</text>
+<rect class="bar" x="531.6" y="591.5" width="121.4" height="118.5"><title>De 2 a 3: 1.788.915</title></rect>
+<text class="tick" transform="translate(592.3,752.0) rotate(58)" text-anchor="start">De 2 a 3</text>
+<rect class="bar" x="658.0" y="238.5" width="121.4" height="471.5"><title>De 3 a 5: 7.116.435</title></rect>
+<text class="tick" transform="translate(718.6,752.0) rotate(58)" text-anchor="start">De 3 a 5</text>
+<rect class="bar" x="784.3" y="291.7" width="121.4" height="418.3"><title>De 5 a 10: 6.313.828</title></rect>
+<text class="tick" transform="translate(845.0,752.0) rotate(58)" text-anchor="start">De 5 a 10</text>
+<rect class="bar" x="910.7" y="506.7" width="121.4" height="203.3"><title>De 10 a 20: 3.069.370</title></rect>
+<text class="tick" transform="translate(971.4,752.0) rotate(58)" text-anchor="start">De 10 a 20</text>
+<rect class="bar" x="1037.0" y="618.1" width="121.4" height="91.9"><title>De 20 a 40: 1.387.523</title></rect>
+<text class="tick" transform="translate(1097.7,752.0) rotate(58)" text-anchor="start">De 20 a 40</text>
+<rect class="bar" x="1163.4" y="675.2" width="121.4" height="34.8"><title>De 40 a 80: 525.827</title></rect>
+<text class="tick" transform="translate(1224.1,752.0) rotate(58)" text-anchor="start">De 40 a 80</text>
+<rect class="bar" x="1289.8" y="700.8" width="121.4" height="9.2"><title>De 80 a 160: 138.203</title></rect>
+<text class="tick" transform="translate(1350.5,752.0) rotate(58)" text-anchor="start">De 80 a 160</text>
+<rect class="bar" x="1416.1" y="705.6" width="121.4" height="4.4"><title>Mais de 160: 66.596</title></rect>
+<text class="tick" transform="translate(1476.8,752.0) rotate(58)" text-anchor="start">Mais de 160</text>
+<text x="845.0" y="1055.0" class="axis" text-anchor="middle">Published income brackets (monthly minimum wages)</text>
+<text class="axis" transform="translate(48,445.0) rotate(-90)" text-anchor="middle">Filers</text>
+<text x="50.0" y="1162.0" class="note">Endnote [62] is listed in the PDF endnotes and manifest.</text>
 </svg>

@@ -12,7 +12,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
 .frame{stroke:#7f8790;stroke-width:1;fill:none}
 </style>
 <rect x="0" y="0" width="1800" height="1300" fill="#ffffff"/>
-<text x="50.0" y="66.0" class="title">CCDF IRPF 1959 - Brasil - renda liquida</text>
+<text x="50.0" y="66.0" class="title">CCDF IRPF 1959 - Brazil - Net income</text>
 <text x="50.0" y="110.0" class="subtitle">IBGE, Anuario Estatistico do Brasil 1961, p. 423, Tabela 2a</text>
 <line x1="329.3" y1="180" x2="329.3" y2="1060" class="grid"/>
 <text x="329.3" y="1098.0" class="tick" text-anchor="middle">US$ 10k</text>
@@ -65,8 +65,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
 <circle class="point" cx="1279.3" cy="608.0" r="7"><title>De 1501 a 3000: 4.063 (1.1%) &gt;= US$ 113k</title></circle>
 <circle class="point" cx="1551.0" cy="766.9" r="7"><title>De 3001 a 4500: 770 (0.21%) &gt;= US$ 225k</title></circle>
 <circle class="point" cx="1710.0" cy="874.0" r="7"><title>Mais de 4501: 251 (0.070%) &gt;= US$ 338k</title></circle>
-<text x="945.0" y="1165.0" class="axis" text-anchor="middle">Limite inferior da faixa (US$ de 2026, escala log)</text>
-<text class="axis" transform="translate(56,620.0) rotate(-90)" text-anchor="middle">P(X &gt;= x), escala log</text>
-<text x="50.0" y="1218.0" class="note">CCDF: proporcao acumulada de declarantes/contribuintes com renda &gt;= limite inferior da faixa. Eixo X em US$ de</text>
-<text x="50.0" y="1252.0" class="note">2026; limites iguais a zero entram no total, mas nao no eixo log. CPI de 2026 parcial.</text>
+<text x="945.0" y="1165.0" class="axis" text-anchor="middle">Lower bracket threshold (2026 USD, log scale)</text>
+<text class="axis" transform="translate(56,620.0) rotate(-90)" text-anchor="middle">P(X &gt;= x), log scale</text>
+<text x="50.0" y="1218.0" class="note">Endnote [26] is listed in the PDF endnotes and manifest.</text>
 </svg>
