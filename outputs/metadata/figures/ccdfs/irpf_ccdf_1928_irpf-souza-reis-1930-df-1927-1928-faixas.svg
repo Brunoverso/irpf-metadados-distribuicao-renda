@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
+.title{font-size:48px;font-weight:700}
+.subtitle{font-size:30px;fill:#4a4f55}
+.axis{font-size:34px;fill:#30343a}
+.tick{font-size:28px;fill:#4a4f55}
+.note{font-size:27px;fill:#4a4f55}
+.line{fill:none;stroke:#2f6f9f;stroke-width:5;stroke-linejoin:round;stroke-linecap:round}
+.point{fill:#2f6f9f;stroke:#ffffff;stroke-width:2}
+.grid{stroke:#d8dde3;stroke-width:1}
+.frame{stroke:#7f8790;stroke-width:1;fill:none}
+</style>
+<rect x="0" y="0" width="1800" height="1300" fill="#ffffff"/>
+<text x="50.0" y="66.0" class="title">CCDF IRPF 1928 - Distrito Federal - renda liquida</text>
+<text x="50.0" y="110.0" class="subtitle">Souza Reis, F. T. de. O imposto de renda em seis annos de adaptacao no Brasil, 1924-1929. Rio de Janeiro,</text>
+<text x="50.0" y="148.0" class="subtitle">1930, p. 33, Quadro n. 12.</text>
+<line x1="270.2" y1="180" x2="270.2" y2="1060" class="grid"/>
+<text x="270.2" y="1098.0" class="tick" text-anchor="middle">US$ 20k</text>
+<line x1="495.8" y1="180" x2="495.8" y2="1060" class="grid"/>
+<text x="495.8" y="1098.0" class="tick" text-anchor="middle">US$ 50k</text>
+<line x1="666.4" y1="180" x2="666.4" y2="1060" class="grid"/>
+<text x="666.4" y="1098.0" class="tick" text-anchor="middle">US$ 100k</text>
+<line x1="837.1" y1="180" x2="837.1" y2="1060" class="grid"/>
+<text x="837.1" y="1098.0" class="tick" text-anchor="middle">US$ 200k</text>
+<line x1="1062.7" y1="180" x2="1062.7" y2="1060" class="grid"/>
+<text x="1062.7" y="1098.0" class="tick" text-anchor="middle">US$ 500k</text>
+<line x1="1233.3" y1="180" x2="1233.3" y2="1060" class="grid"/>
+<text x="1233.3" y="1098.0" class="tick" text-anchor="middle">US$ 1M</text>
+<line x1="1404.0" y1="180" x2="1404.0" y2="1060" class="grid"/>
+<text x="1404.0" y="1098.0" class="tick" text-anchor="middle">US$ 2M</text>
+<line x1="1629.6" y1="180" x2="1629.6" y2="1060" class="grid"/>
+<text x="1629.6" y="1098.0" class="tick" text-anchor="middle">US$ 5M</text>
+<line x1="180" y1="180.0" x2="1710" y2="180.0" class="grid"/>
+<text x="162.0" y="189.0" class="tick" text-anchor="end">100%</text>
+<line x1="180" y1="233.0" x2="1710" y2="233.0" class="grid"/>
+<text x="162.0" y="242.0" class="tick" text-anchor="end">50%</text>
+<line x1="180" y1="303.0" x2="1710" y2="303.0" class="grid"/>
+<text x="162.0" y="312.0" class="tick" text-anchor="end">20%</text>
+<line x1="180" y1="356.0" x2="1710" y2="356.0" class="grid"/>
+<text x="162.0" y="365.0" class="tick" text-anchor="end">10%</text>
+<line x1="180" y1="409.0" x2="1710" y2="409.0" class="grid"/>
+<text x="162.0" y="418.0" class="tick" text-anchor="end">5.0%</text>
+<line x1="180" y1="479.0" x2="1710" y2="479.0" class="grid"/>
+<text x="162.0" y="488.0" class="tick" text-anchor="end">2.0%</text>
+<line x1="180" y1="532.0" x2="1710" y2="532.0" class="grid"/>
+<text x="162.0" y="541.0" class="tick" text-anchor="end">1.0%</text>
+<line x1="180" y1="585.0" x2="1710" y2="585.0" class="grid"/>
+<text x="162.0" y="594.0" class="tick" text-anchor="end">0.50%</text>
+<line x1="180" y1="655.0" x2="1710" y2="655.0" class="grid"/>
+<text x="162.0" y="664.0" class="tick" text-anchor="end">0.20%</text>
+<line x1="180" y1="708.0" x2="1710" y2="708.0" class="grid"/>
+<text x="162.0" y="717.0" class="tick" text-anchor="end">0.10%</text>
+<line x1="180" y1="761.0" x2="1710" y2="761.0" class="grid"/>
+<text x="162.0" y="770.0" class="tick" text-anchor="end">0.050%</text>
+<line x1="180" y1="831.0" x2="1710" y2="831.0" class="grid"/>
+<text x="162.0" y="840.0" class="tick" text-anchor="end">0.020%</text>
+<line x1="180" y1="884.0" x2="1710" y2="884.0" class="grid"/>
+<text x="162.0" y="893.0" class="tick" text-anchor="end">0.010%</text>
+<rect x="180" y="180" width="1530" height="880" class="frame"/>
+<path d="M 180.0,237.5 L 576.2,351.8 L 746.9,417.7 L 846.7,459.6 L 917.5,491.7 L 972.5,521.1 L 1043.3,556.3 L 1098.2,581.8 L 1143.1,609.2 L 1213.9,643.1 L 1268.9,679.3 L 1313.8,705.4 L 1351.7,728.3 L 1384.6,732.3 L 1413.6,745.4 L 1439.5,761.3 L 1539.4,820.4 L 1665.1,851.4 L 1710.0,904.3" class="line"/>
+<circle class="point" cx="180.0" cy="237.5" r="7"><title>De 6:000$000 a 30:000$000: 12.302 (47%) &gt;= US$ 14k</title></circle>
+<circle class="point" cx="576.2" cy="351.8" r="7"><title>De 30:000$000 a 60:000$000: 2.759 (11%) &gt;= US$ 69k</title></circle>
+<circle class="point" cx="746.9" cy="417.7" r="7"><title>De 60:000$000 a 90:000$000: 1.165 (4.5%) &gt;= US$ 139k</title></circle>
+<circle class="point" cx="846.7" cy="459.6" r="7"><title>De 90:000$000 a 120:000$000: 673 (2.6%) &gt;= US$ 208k</title></circle>
+<circle class="point" cx="917.5" cy="491.7" r="7"><title>De 120:000$000 a 150:000$000: 442 (1.7%) &gt;= US$ 277k</title></circle>
+<circle class="point" cx="972.5" cy="521.1" r="7"><title>De 150:000$000 a 200:000$000: 301 (1.2%) &gt;= US$ 347k</title></circle>
+<circle class="point" cx="1043.3" cy="556.3" r="7"><title>De 200:000$000 a 250:000$000: 190 (0.73%) &gt;= US$ 462k</title></circle>
+<circle class="point" cx="1098.2" cy="581.8" r="7"><title>De 250:000$000 a 300:000$000: 136 (0.52%) &gt;= US$ 578k</title></circle>
+<circle class="point" cx="1143.1" cy="609.2" r="7"><title>De 300:000$000 a 400:000$000: 95 (0.36%) &gt;= US$ 693k</title></circle>
+<circle class="point" cx="1213.9" cy="643.1" r="7"><title>De 400:000$000 a 500:000$000: 61 (0.23%) &gt;= US$ 924k</title></circle>
+<circle class="point" cx="1268.9" cy="679.3" r="7"><title>De 500:000$000 a 600:000$000: 38 (0.15%) &gt;= US$ 1.2M</title></circle>
+<circle class="point" cx="1313.8" cy="705.4" r="7"><title>De 600:000$000 a 700:000$000: 27 (0.10%) &gt;= US$ 1.4M</title></circle>
+<circle class="point" cx="1351.7" cy="728.3" r="7"><title>De 700:000$000 a 800:000$000: 20 (0.077%) &gt;= US$ 1.6M</title></circle>
+<circle class="point" cx="1384.6" cy="732.3" r="7"><title>De 800:000$000 a 900:000$000: 19 (0.073%) &gt;= US$ 1.8M</title></circle>
+<circle class="point" cx="1413.6" cy="745.4" r="7"><title>De 900:000$000 a 1.000:000$000: 16 (0.061%) &gt;= US$ 2.1M</title></circle>
+<circle class="point" cx="1439.5" cy="761.3" r="7"><title>De 1.000:000$000 a 1.500:000$000: 13 (0.050%) &gt;= US$ 2.3M</title></circle>
+<circle class="point" cx="1539.4" cy="820.4" r="7"><title>De 1.500:000$000 a 2.500:000$000: 6 (0.023%) &gt;= US$ 3.5M</title></circle>
+<circle class="point" cx="1665.1" cy="851.4" r="7"><title>De 2.500:000$000 a 3.000:000$000: 4 (0.015%) &gt;= US$ 5.8M</title></circle>
+<circle class="point" cx="1710.0" cy="904.3" r="7"><title>Acima de 3.000:000$000: 2 (0.008%) &gt;= US$ 6.9M</title></circle>
+<text x="945.0" y="1165.0" class="axis" text-anchor="middle">Limite inferior da faixa (US$ de 2026, escala log)</text>
+<text class="axis" transform="translate(56,620.0) rotate(-90)" text-anchor="middle">P(X &gt;= x), escala log</text>
+<text x="50.0" y="1218.0" class="note">CCDF: proporcao acumulada de declarantes/contribuintes com renda &gt;= limite inferior da faixa. Eixo X em US$ de</text>
+<text x="50.0" y="1252.0" class="note">2026; limites iguais a zero entram no total, mas nao no eixo log. Serie regional/local: Distrito Federal. CPI de</text>
+<text x="50.0" y="1286.0" class="note">2026 parcial.</text>
+</svg>

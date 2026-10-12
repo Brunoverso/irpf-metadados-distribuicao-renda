@@ -48,6 +48,12 @@ Build histogram figures for direct-frequency bracket series:
 python scripts/build_irpf_histograms.py
 ```
 
+Build CCDF figures for the strict liquid-income compatible bracket series, using lower bracket thresholds converted to 2026 USD:
+
+```powershell
+python scripts/build_irpf_ccdfs.py
+```
+
 Build the raw PDF source manifest from the local research workspace:
 
 ```powershell

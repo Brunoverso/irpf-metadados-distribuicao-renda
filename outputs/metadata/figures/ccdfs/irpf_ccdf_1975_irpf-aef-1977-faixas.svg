@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
+.title{font-size:48px;font-weight:700}
+.subtitle{font-size:30px;fill:#4a4f55}
+.axis{font-size:34px;fill:#30343a}
+.tick{font-size:28px;fill:#4a4f55}
+.note{font-size:27px;fill:#4a4f55}
+.line{fill:none;stroke:#2f6f9f;stroke-width:5;stroke-linejoin:round;stroke-linecap:round}
+.point{fill:#2f6f9f;stroke:#ffffff;stroke-width:2}
+.grid{stroke:#d8dde3;stroke-width:1}
+.frame{stroke:#7f8790;stroke-width:1;fill:none}
+</style>
+<rect x="0" y="0" width="1800" height="1300" fill="#ffffff"/>
+<text x="50.0" y="66.0" class="title">CCDF IRPF 1975 - Brasil - renda liquida</text>
+<text x="50.0" y="110.0" class="subtitle">Brasil. Ministerio da Fazenda. Anuario Economico-Fiscal 1977. Brasilia: Ministerio da Fazenda, 1977.</text>
+<line x1="185.3" y1="180" x2="185.3" y2="1060" class="grid"/>
+<text x="185.3" y="1098.0" class="tick" text-anchor="middle">US$ 20k</text>
+<line x1="497.5" y1="180" x2="497.5" y2="1060" class="grid"/>
+<text x="497.5" y="1098.0" class="tick" text-anchor="middle">US$ 50k</text>
+<line x1="733.7" y1="180" x2="733.7" y2="1060" class="grid"/>
+<text x="733.7" y="1098.0" class="tick" text-anchor="middle">US$ 100k</text>
+<line x1="969.9" y1="180" x2="969.9" y2="1060" class="grid"/>
+<text x="969.9" y="1098.0" class="tick" text-anchor="middle">US$ 200k</text>
+<line x1="1282.1" y1="180" x2="1282.1" y2="1060" class="grid"/>
+<text x="1282.1" y="1098.0" class="tick" text-anchor="middle">US$ 500k</text>
+<line x1="1518.3" y1="180" x2="1518.3" y2="1060" class="grid"/>
+<text x="1518.3" y="1098.0" class="tick" text-anchor="middle">US$ 1M</text>
+<line x1="180" y1="180.0" x2="1710" y2="180.0" class="grid"/>
+<text x="162.0" y="189.0" class="tick" text-anchor="end">100%</text>
+<line x1="180" y1="444.9" x2="1710" y2="444.9" class="grid"/>
+<text x="162.0" y="453.9" class="tick" text-anchor="end">50%</text>
+<line x1="180" y1="795.1" x2="1710" y2="795.1" class="grid"/>
+<text x="162.0" y="804.1" class="tick" text-anchor="end">20%</text>
+<line x1="180" y1="1060.0" x2="1710" y2="1060.0" class="grid"/>
+<text x="162.0" y="1069.0" class="tick" text-anchor="end">10%</text>
+<rect x="180" y="180" width="1530" height="880" class="frame"/>
+<path d="M 180.0,180.0 L 295.6,235.6 L 419.4,284.9 L 549.9,323.1 L 677.6,348.4 L 806.5,364.3 L 934.5,372.6 L 1187.4,377.4 L 1710.0,378.2" class="line"/>
+<circle class="point" cx="180.0" cy="180.0" r="7"><title>26.001 a 36.500: 5.021.484 (100%) &gt;= US$ 20k</title></circle>
+<circle class="point" cx="295.6" cy="235.6" r="7"><title>36.501 a 52.500: 4.341.846 (86%) &gt;= US$ 28k</title></circle>
+<circle class="point" cx="419.4" cy="284.9" r="7"><title>52.501 a 77.000: 3.816.329 (76%) &gt;= US$ 40k</title></circle>
+<circle class="point" cx="549.9" cy="323.1" r="7"><title>77.001 a 112.000: 3.452.887 (69%) &gt;= US$ 58k</title></circle>
+<circle class="point" cx="677.6" cy="348.4" r="7"><title>112.001 a 163.500: 3.231.661 (64%) &gt;= US$ 85k</title></circle>
+<circle class="point" cx="806.5" cy="364.3" r="7"><title>163.501 a 238.000: 3.100.089 (62%) &gt;= US$ 124k</title></circle>
+<circle class="point" cx="934.5" cy="372.6" r="7"><title>238.001 a 500.000: 3.033.794 (60%) &gt;= US$ 180k</title></circle>
+<circle class="point" cx="1187.4" cy="377.4" r="7"><title>500.001 a 2.317.500: 2.995.770 (60%) &gt;= US$ 379k</title></circle>
+<circle class="point" cx="1710.0" cy="378.2" r="7"><title>Acima de 2.317.500: 2.989.191 (60%) &gt;= US$ 1.8M</title></circle>
+<text x="945.0" y="1165.0" class="axis" text-anchor="middle">Limite inferior da faixa (US$ de 2026, escala log)</text>
+<text class="axis" transform="translate(56,620.0) rotate(-90)" text-anchor="middle">P(X &gt;= x), escala log</text>
+<text x="50.0" y="1218.0" class="note">CCDF: proporcao acumulada de declarantes/contribuintes com renda &gt;= limite inferior da faixa. Eixo X em US$ de</text>
+<text x="50.0" y="1252.0" class="note">2026; limites iguais a zero entram no total, mas nao no eixo log. CPI de 2026 parcial.</text>
+</svg>
