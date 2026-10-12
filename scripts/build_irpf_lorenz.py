@@ -40,6 +40,7 @@ DEFAULT_INPUT = ROOT / "data" / "trusted" / "irpf_distribution_brackets_renda_li
 DEFAULT_OUTPUT_DIR = ROOT / "outputs" / "metadata" / "figures" / "lorenz"
 DEFAULT_MANIFEST = DEFAULT_OUTPUT_DIR / "irpf_lorenz_manifest.csv"
 DEFAULT_POINTS = DEFAULT_OUTPUT_DIR / "irpf_lorenz_points.csv"
+DEFAULT_INTERPOLATED_POINTS = DEFAULT_OUTPUT_DIR / "irpf_lorenz_interpolated_points.csv"
 DEFAULT_PDF = DEFAULT_OUTPUT_DIR / "irpf_distribution_lorenz_curves.pdf"
 
 SVG_WIDTH = 1800
@@ -50,6 +51,10 @@ PLOT_TOP = 180
 PLOT_BOTTOM = 190
 PDF_GRID_COLUMNS = 3
 PDF_GRID_ROWS = 2
+INTERPOLATION_METHOD = "shape_preserving_piecewise_cubic_pchip_style"
+INTERPOLATION_METHOD_LABEL = "shape-preserving piecewise cubic (PCHIP-style)"
+INTERPOLATION_SAMPLES_PER_INTERVAL = 24
+INTERPOLATION_TOLERANCE = 1e-9
 
 INCOME_FIELDS = [
     ("renda_liquida_total_cr_mil", "Net income total"),
@@ -75,15 +80,33 @@ MANIFEST_FIELDS = [
     "income_field",
     "income_label",
     "gini_grouped",
+    "interpolation_method",
+    "interpolated_point_count",
+    "interpolation_status",
     "endnote_number",
     "figure_svg",
     "figure_pdf",
     "points_csv",
+    "interpolated_points_csv",
     "source_citation",
     "pdf_page",
     "printed_page",
     "table_label",
     "note",
+]
+
+INTERPOLATED_POINT_FIELDS = [
+    "lorenz_id",
+    "calendar_year",
+    "tax_return_year",
+    "source_table_id",
+    "geographic_scope",
+    "source_block",
+    "interpolation_method",
+    "sample_order",
+    "segment_index",
+    "cumulative_population_share",
+    "cumulative_income_share",
 ]
 
 POINT_FIELDS = [
@@ -147,6 +170,8 @@ class LorenzSpec:
     pagina_impressa: str
     quadro: str
     points: list[LorenzPoint]
+    interpolated_points: list[tuple[int, int, float, float]]
+    interpolation_status: str
     svg_path: Path
 
 
@@ -187,6 +212,125 @@ def gini_from_lorenz(points: list[LorenzPoint]) -> float:
         previous_x = point.population_share
         previous_y = point.income_share
     return max(0.0, min(1.0, 1.0 - area_twice))
+
+
+def same_sign(left: float, right: float) -> bool:
+    return (left < 0 and right < 0) or (left > 0 and right > 0)
+
+
+def one_sided_pchip_slope(h0: float, h1: float, delta0: float, delta1: float) -> float:
+    slope = ((2 * h0 + h1) * delta0 - h0 * delta1) / (h0 + h1)
+    if not same_sign(slope, delta0):
+        return 0.0
+    if not same_sign(delta0, delta1) and abs(slope) > abs(3 * delta0):
+        return 3 * delta0
+    return slope
+
+
+def unique_lorenz_xy(points: list[LorenzPoint]) -> list[tuple[float, float]]:
+    xy: list[tuple[float, float]] = []
+    for point in points:
+        x_value = point.population_share
+        y_value = point.income_share
+        if xy and abs(x_value - xy[-1][0]) <= INTERPOLATION_TOLERANCE:
+            xy[-1] = (x_value, max(xy[-1][1], y_value))
+        else:
+            xy.append((x_value, y_value))
+    return xy
+
+
+def pchip_derivatives(x_values: list[float], y_values: list[float]) -> list[float]:
+    count = len(x_values)
+    if count == 2:
+        slope = (y_values[1] - y_values[0]) / (x_values[1] - x_values[0])
+        return [slope, slope]
+
+    h_values = [x_values[index + 1] - x_values[index] for index in range(count - 1)]
+    slopes = [
+        (y_values[index + 1] - y_values[index]) / h_values[index]
+        for index in range(count - 1)
+    ]
+    derivatives = [0.0] * count
+    derivatives[0] = one_sided_pchip_slope(h_values[0], h_values[1], slopes[0], slopes[1])
+    derivatives[-1] = one_sided_pchip_slope(h_values[-1], h_values[-2], slopes[-1], slopes[-2])
+
+    for index in range(1, count - 1):
+        previous = slopes[index - 1]
+        current = slopes[index]
+        if previous == 0 or current == 0 or not same_sign(previous, current):
+            derivatives[index] = 0.0
+        else:
+            w1 = 2 * h_values[index] + h_values[index - 1]
+            w2 = h_values[index] + 2 * h_values[index - 1]
+            derivatives[index] = (w1 + w2) / (w1 / previous + w2 / current)
+
+    return derivatives
+
+
+def shape_preserving_cubic_samples(
+    points: list[LorenzPoint],
+    samples_per_interval: int = INTERPOLATION_SAMPLES_PER_INTERVAL,
+) -> list[tuple[int, int, float, float]]:
+    xy = unique_lorenz_xy(points)
+    if len(xy) < 2:
+        return []
+    x_values = [item[0] for item in xy]
+    y_values = [item[1] for item in xy]
+    derivatives = pchip_derivatives(x_values, y_values)
+
+    samples: list[tuple[int, int, float, float]] = []
+    sample_order = 0
+    for segment_index in range(len(x_values) - 1):
+        left_x = x_values[segment_index]
+        right_x = x_values[segment_index + 1]
+        left_y = y_values[segment_index]
+        right_y = y_values[segment_index + 1]
+        left_derivative = derivatives[segment_index]
+        right_derivative = derivatives[segment_index + 1]
+        width = right_x - left_x
+        if width <= 0:
+            continue
+
+        for sample_index in range(samples_per_interval):
+            t = sample_index / samples_per_interval
+            h00 = 2 * t**3 - 3 * t**2 + 1
+            h10 = t**3 - 2 * t**2 + t
+            h01 = -2 * t**3 + 3 * t**2
+            h11 = t**3 - t**2
+            x_value = left_x + t * width
+            y_value = (
+                h00 * left_y
+                + h10 * width * left_derivative
+                + h01 * right_y
+                + h11 * width * right_derivative
+            )
+            samples.append((sample_order, segment_index, x_value, y_value))
+            sample_order += 1
+
+    samples.append((sample_order, len(x_values) - 2, x_values[-1], y_values[-1]))
+    return samples
+
+
+def interpolation_status(samples: list[tuple[int, int, float, float]]) -> str:
+    if not samples:
+        return "not_available"
+    below_zero = sum(1 for _order, _segment, _x, y_value in samples if y_value < -INTERPOLATION_TOLERANCE)
+    above_one = sum(1 for _order, _segment, _x, y_value in samples if y_value > 1 + INTERPOLATION_TOLERANCE)
+    above_equality = sum(
+        1 for _order, _segment, x_value, y_value in samples if y_value - x_value > INTERPOLATION_TOLERANCE
+    )
+    nonmonotonic = sum(
+        1
+        for index in range(1, len(samples))
+        if samples[index][3] + INTERPOLATION_TOLERANCE < samples[index - 1][3]
+    )
+    if below_zero or above_one or above_equality or nonmonotonic:
+        return (
+            "check_required:"
+            f"below_zero={below_zero},above_one={above_one},"
+            f"above_equality={above_equality},nonmonotonic={nonmonotonic}"
+        )
+    return "valid_lorenz_bounds"
 
 
 def make_lorenz_spec(rows: list[dict[str, str]], output_dir: Path) -> tuple[LorenzSpec | None, str, str]:
@@ -277,11 +421,15 @@ def make_lorenz_spec(rows: list[dict[str, str]], output_dir: Path) -> tuple[Lore
     source = ascii_text(first_present(rows, "fonte"))
     subtitle = source[:167].rstrip() + "..." if len(source) > 170 else source
     gini_grouped = gini_from_lorenz(points)
+    interpolated_points = shape_preserving_cubic_samples(points)
+    interpolation_diagnostic = interpolation_status(interpolated_points)
     note = (
-        "Lorenz curve built directly from the published grouped brackets: x is the cumulative share of "
-        f"{frequency_label.lower()}, and y is the cumulative share of net income from the source column "
-        f"{income_field}. Currency conversion is not used because income shares are invariant to a uniform "
-        "currency multiplier. The reported Gini is a grouped trapezoid approximation, not a microdata estimate."
+        "Lorenz curve built directly from the published grouped brackets. Markers show the cumulative points "
+        f"from the source table. The displayed line uses {INTERPOLATION_METHOD_LABEL} interpolation: "
+        f"x is the cumulative share of {frequency_label.lower()}, and y is the cumulative share of net income "
+        f"from the source column {income_field}. Currency conversion is not used because income shares are "
+        "invariant to a uniform currency multiplier. The reported Gini is a grouped trapezoid approximation, "
+        "not a microdata estimate."
     )
     if scope and scope.lower() != "brazil":
         note += f" Regional/local series: {scope}."
@@ -309,6 +457,8 @@ def make_lorenz_spec(rows: list[dict[str, str]], output_dir: Path) -> tuple[Lore
             pagina_impressa=clean(first_present(rows, "pagina_impressa") or first_present(rows, "pagina_impressa_tabela")),
             quadro=english_table_label(first_present(rows, "quadro") or first_present(rows, "tabela")),
             points=points,
+            interpolated_points=interpolated_points,
+            interpolation_status=interpolation_diagnostic,
             svg_path=svg_path,
         ),
         "generated",
@@ -327,7 +477,10 @@ def write_svg(spec: LorenzSpec, endnote_number: int) -> None:
     def y_pos(value: float) -> float:
         return linear_scale(value, 0.0, 1.0, frame_bottom, PLOT_TOP)
 
-    path_points = [f"{x_pos(point.population_share):.1f},{y_pos(point.income_share):.1f}" for point in spec.points]
+    path_points = [
+        f"{x_pos(population_share):.1f},{y_pos(income_share):.1f}"
+        for _sample_order, _segment_index, population_share, income_share in spec.interpolated_points
+    ]
     line_path = "M " + " L ".join(path_points)
     equality_path = (
         f"M {x_pos(0.0):.1f},{y_pos(0.0):.1f} "
@@ -376,7 +529,7 @@ def write_svg(spec: LorenzSpec, endnote_number: int) -> None:
             f'cy="{y_pos(point.income_share):.1f}" r="7"><title>{escape(title)}</title></circle>'
         )
 
-    parts.append(svg_text(PLOT_LEFT + plot_width - 10, PLOT_TOP + 38, f"Gini = {format_decimal(spec.gini_grouped)}", class_="axis", text_anchor="end"))
+    parts.append(svg_text(PLOT_LEFT + plot_width - 10, PLOT_TOP + 38, f"Grouped Gini = {format_decimal(spec.gini_grouped)}", class_="axis", text_anchor="end"))
     parts.append(svg_text(PLOT_LEFT + plot_width / 2, SVG_HEIGHT - 92, "Cumulative share of people", class_="axis", text_anchor="middle"))
     parts.append(
         f'<text class="axis" transform="translate(48,{PLOT_TOP + plot_height / 2:.1f}) rotate(-90)" '
@@ -447,8 +600,8 @@ def draw_lorenz_panel(
     pdf.setStrokeColorRGB(0.18, 0.44, 0.62)
     pdf.setLineWidth(1.2)
     previous: tuple[float, float] | None = None
-    for point in spec.points:
-        current = (x_pos(point.population_share), y_pos(point.income_share))
+    for _sample_order, _segment_index, population_share, income_share in spec.interpolated_points:
+        current = (x_pos(population_share), y_pos(income_share))
         if previous is not None:
             pdf.line(previous[0], previous[1], current[0], current[1])
         previous = current
@@ -467,7 +620,7 @@ def draw_lorenz_panel(
     pdf.restoreState()
 
     pdf.setFont("Helvetica", 8.2)
-    pdf.drawRightString(right, frame_top - 9, f"Gini = {format_decimal(spec.gini_grouped)}")
+    pdf.drawRightString(right, frame_top - 9, f"Grouped Gini = {format_decimal(spec.gini_grouped)}")
 
 
 def draw_endnote_pages(
@@ -585,11 +738,34 @@ def point_rows(specs: list[LorenzSpec]) -> list[dict[str, str]]:
     return rows
 
 
+def interpolated_point_rows(specs: list[LorenzSpec]) -> list[dict[str, str]]:
+    rows: list[dict[str, str]] = []
+    for spec in specs:
+        for sample_order, segment_index, population_share, income_share in spec.interpolated_points:
+            rows.append(
+                {
+                    "lorenz_id": spec.lorenz_id,
+                    "calendar_year": spec.calendar_year,
+                    "tax_return_year": spec.tax_return_year,
+                    "source_table_id": spec.source_table_id,
+                    "geographic_scope": spec.geographic_scope,
+                    "source_block": spec.source_block,
+                    "interpolation_method": INTERPOLATION_METHOD,
+                    "sample_order": str(sample_order),
+                    "segment_index": str(segment_index),
+                    "cumulative_population_share": f"{population_share:.12f}",
+                    "cumulative_income_share": f"{income_share:.12f}",
+                }
+            )
+    return rows
+
+
 def build_lorenz_curves(
     brackets_csv: Path = DEFAULT_INPUT,
     output_dir: Path = DEFAULT_OUTPUT_DIR,
     manifest_csv: Path = DEFAULT_MANIFEST,
     points_csv: Path = DEFAULT_POINTS,
+    interpolated_points_csv: Path = DEFAULT_INTERPOLATED_POINTS,
     output_pdf: Path = DEFAULT_PDF,
 ) -> dict[str, int]:
     bracket_rows = read_csv(brackets_csv)
@@ -631,10 +807,14 @@ def build_lorenz_curves(
                     "income_field": spec.income_field,
                     "income_label": spec.income_label,
                     "gini_grouped": f"{spec.gini_grouped:.12f}",
+                    "interpolation_method": INTERPOLATION_METHOD,
+                    "interpolated_point_count": str(len(spec.interpolated_points)),
+                    "interpolation_status": spec.interpolation_status,
                     "endnote_number": str(endnote_number),
                     "figure_svg": spec.svg_path.relative_to(ROOT).as_posix(),
                     "figure_pdf": output_pdf.relative_to(ROOT).as_posix(),
                     "points_csv": points_csv.relative_to(ROOT).as_posix(),
+                    "interpolated_points_csv": interpolated_points_csv.relative_to(ROOT).as_posix(),
                     "source_citation": spec.fonte,
                     "pdf_page": spec.pagina_pdf,
                     "printed_page": spec.pagina_impressa,
@@ -659,10 +839,14 @@ def build_lorenz_curves(
                     "income_field": "",
                     "income_label": "",
                     "gini_grouped": "",
+                    "interpolation_method": "",
+                    "interpolated_point_count": "",
+                    "interpolation_status": "",
                     "endnote_number": "",
                     "figure_svg": "",
                     "figure_pdf": "",
                     "points_csv": "",
+                    "interpolated_points_csv": "",
                     "source_citation": ascii_text(first_present(group_rows, "fonte")),
                     "pdf_page": clean(first_present(group_rows, "pagina_pdf")),
                     "printed_page": clean(first_present(group_rows, "pagina_impressa")),
@@ -673,12 +857,14 @@ def build_lorenz_curves(
 
     write_csv(manifest_csv, MANIFEST_FIELDS, manifest_rows)
     write_csv(points_csv, POINT_FIELDS, point_rows(generated_specs))
+    write_csv(interpolated_points_csv, INTERPOLATED_POINT_FIELDS, interpolated_point_rows(generated_specs))
     write_pdf(output_pdf, generated_specs)
     return {
         "source_groups": len(grouped),
         "lorenz_curves_generated": len(generated_specs),
         "manifest_rows": len(manifest_rows),
         "point_rows": sum(len(spec.points) for spec in generated_specs),
+        "interpolated_point_rows": sum(len(spec.interpolated_points) for spec in generated_specs),
     }
 
 
@@ -690,6 +876,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT_DIR)
     parser.add_argument("--manifest", type=Path, default=DEFAULT_MANIFEST)
     parser.add_argument("--points", type=Path, default=DEFAULT_POINTS)
+    parser.add_argument("--interpolated-points", type=Path, default=DEFAULT_INTERPOLATED_POINTS)
     parser.add_argument("--pdf", type=Path, default=DEFAULT_PDF)
     return parser.parse_args()
 
@@ -701,6 +888,7 @@ def main() -> None:
         output_dir=args.output_dir,
         manifest_csv=args.manifest,
         points_csv=args.points,
+        interpolated_points_csv=args.interpolated_points,
         output_pdf=args.pdf,
     )
     for key, value in stats.items():

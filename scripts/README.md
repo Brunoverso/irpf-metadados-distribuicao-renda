@@ -54,7 +54,7 @@ Build CCDF figures for the strict liquid-income compatible bracket series, using
 python scripts/build_irpf_ccdfs.py
 ```
 
-Build Lorenz curves for the strict liquid-income compatible bracket series:
+Build Lorenz curves for the strict liquid-income compatible bracket series, using shape-preserving piecewise cubic interpolation through the published cumulative points:
 
 ```powershell
 python scripts/build_irpf_lorenz.py
