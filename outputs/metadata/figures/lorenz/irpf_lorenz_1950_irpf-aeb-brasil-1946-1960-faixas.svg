@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
+.title{font-size:48px;font-weight:700}
+.subtitle{font-size:30px;fill:#4a4f55}
+.axis{font-size:34px;fill:#30343a}
+.tick{font-size:30px;fill:#4a4f55}
+.note{font-size:27px;fill:#4a4f55}
+.line{fill:none;stroke:#2f6f9f;stroke-width:6;stroke-linejoin:round;stroke-linecap:round}
+.equality{fill:none;stroke:#7f8790;stroke-width:4;stroke-dasharray:18 14}
+.point{fill:#2f6f9f;stroke:#ffffff;stroke-width:2}
+.grid{stroke:#d8dde3;stroke-width:1}
+.frame{stroke:#7f8790;stroke-width:1;fill:none}
+</style>
+<rect x="0" y="0" width="1800" height="1300" fill="#ffffff"/>
+<text x="50.0" y="66.0" class="title">Lorenz curve IRPF 1950 - Brazil - Net income</text>
+<text x="50.0" y="110.0" class="subtitle">IBGE, Anuario Estatistico do Brasil 1952, p. 515, Tabela d</text>
+<line x1="150.0" y1="180" x2="150.0" y2="1110" class="grid"/>
+<line x1="150" y1="1110.0" x2="1710" y2="1110.0" class="grid"/>
+<text x="150.0" y="1152.0" class="tick" text-anchor="middle">0%</text>
+<text x="132.0" y="1120.0" class="tick" text-anchor="end">0%</text>
+<line x1="540.0" y1="180" x2="540.0" y2="1110" class="grid"/>
+<line x1="150" y1="877.5" x2="1710" y2="877.5" class="grid"/>
+<text x="540.0" y="1152.0" class="tick" text-anchor="middle">25%</text>
+<text x="132.0" y="887.5" class="tick" text-anchor="end">25%</text>
+<line x1="930.0" y1="180" x2="930.0" y2="1110" class="grid"/>
+<line x1="150" y1="645.0" x2="1710" y2="645.0" class="grid"/>
+<text x="930.0" y="1152.0" class="tick" text-anchor="middle">50%</text>
+<text x="132.0" y="655.0" class="tick" text-anchor="end">50%</text>
+<line x1="1320.0" y1="180" x2="1320.0" y2="1110" class="grid"/>
+<line x1="150" y1="412.5" x2="1710" y2="412.5" class="grid"/>
+<text x="1320.0" y="1152.0" class="tick" text-anchor="middle">75%</text>
+<text x="132.0" y="422.5" class="tick" text-anchor="end">75%</text>
+<line x1="1710.0" y1="180" x2="1710.0" y2="1110" class="grid"/>
+<line x1="150" y1="180.0" x2="1710" y2="180.0" class="grid"/>
+<text x="1710.0" y="1152.0" class="tick" text-anchor="middle">100%</text>
+<text x="132.0" y="190.0" class="tick" text-anchor="end">100%</text>
+<rect x="150" y="180" width="1560" height="930" class="frame"/>
+<path d="M 150.0,1110.0 L 1710.0,180.0" class="equality"><title>Line of equality</title></path>
+<path d="M 150.0,1110.0 L 417.9,1058.9 L 1105.3,859.3 L 1345.5,734.4 L 1466.3,646.4 L 1533.2,583.8 L 1594.9,507.9 L 1651.5,410.9 L 1675.2,353.0 L 1687.6,314.0 L 1695.1,285.2 L 1699.4,266.1 L 1705.6,229.2 L 1709.3,195.8 L 1709.7,189.2 L 1710.0,180.0" class="line"/>
+<circle class="point" cx="150.0" cy="1110.0" r="7"><title>Origin: cumulative people = 0.00%; cumulative income = 0.00%</title></circle>
+<circle class="point" cx="417.9" cy="1058.9" r="7"><title>De mais de 24 a 30: cumulative people = 17.18%; cumulative income = 5.49%</title></circle>
+<circle class="point" cx="1105.3" cy="859.3" r="7"><title>De mais de 30 a 60: cumulative people = 61.24%; cumulative income = 26.95%</title></circle>
+<circle class="point" cx="1345.5" cy="734.4" r="7"><title>De mais de 60 a 90: cumulative people = 76.63%; cumulative income = 40.38%</title></circle>
+<circle class="point" cx="1466.3" cy="646.4" r="7"><title>De mais de 90 a 120: cumulative people = 84.38%; cumulative income = 49.85%</title></circle>
+<circle class="point" cx="1533.2" cy="583.8" r="7"><title>De mais de 120 a 150: cumulative people = 88.67%; cumulative income = 56.58%</title></circle>
+<circle class="point" cx="1594.9" cy="507.9" r="7"><title>De mais de 150 a 200: cumulative people = 92.62%; cumulative income = 64.75%</title></circle>
+<circle class="point" cx="1651.5" cy="410.9" r="7"><title>De mais de 200 a 300: cumulative people = 96.25%; cumulative income = 75.17%</title></circle>
+<circle class="point" cx="1675.2" cy="353.0" r="7"><title>De mais de 300 a 400: cumulative people = 97.77%; cumulative income = 81.39%</title></circle>
+<circle class="point" cx="1687.6" cy="314.0" r="7"><title>De mais de 400 a 500: cumulative people = 98.56%; cumulative income = 85.59%</title></circle>
+<circle class="point" cx="1695.1" cy="285.2" r="7"><title>De mais de 500 a 600: cumulative people = 99.05%; cumulative income = 88.69%</title></circle>
+<circle class="point" cx="1699.4" cy="266.1" r="7"><title>De mais de 600 a 700: cumulative people = 99.32%; cumulative income = 90.74%</title></circle>
+<circle class="point" cx="1705.6" cy="229.2" r="7"><title>De mais de 700 a 1000: cumulative people = 99.72%; cumulative income = 94.71%</title></circle>
+<circle class="point" cx="1709.3" cy="195.8" r="7"><title>De mais de 1000 a 2000: cumulative people = 99.96%; cumulative income = 98.30%</title></circle>
+<circle class="point" cx="1709.7" cy="189.2" r="7"><title>De mais de 2000 a 3000: cumulative people = 99.98%; cumulative income = 99.01%</title></circle>
+<circle class="point" cx="1710.0" cy="180.0" r="7"><title>Mais de 3000: cumulative people = 100.00%; cumulative income = 100.00%</title></circle>
+<text x="1700.0" y="218.0" class="axis" text-anchor="end">Gini = 0.466</text>
+<text x="930.0" y="1208.0" class="axis" text-anchor="middle">Cumulative share of people</text>
+<text class="axis" transform="translate(48,645.0) rotate(-90)" text-anchor="middle">Cumulative share of income</text>
+<text x="50.0" y="1256.0" class="note">Endnote [18] is listed in the PDF endnotes and manifest.</text>
+</svg>

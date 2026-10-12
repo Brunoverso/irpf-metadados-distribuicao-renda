@@ -3,6 +3,7 @@ from __future__ import annotations
 from build_adjusted_usd_tables import build_adjusted_usd_tables
 from build_data_package import build_data_package
 from build_irpf_ccdfs import build_ccdfs
+from build_irpf_lorenz import build_lorenz_curves
 from filter_income_concept_compatibility import (
     DEFAULT_COMPATIBLE,
     DEFAULT_EXCLUDED,
@@ -19,6 +20,7 @@ def main() -> None:
     build_filters(DEFAULT_METADATA, DEFAULT_COMPATIBLE, DEFAULT_EXCLUDED)
     build_histograms()
     build_ccdfs()
+    build_lorenz_curves()
     build_metadata_reference_table()
 
 

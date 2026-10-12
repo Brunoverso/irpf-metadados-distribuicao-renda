@@ -11,5 +11,11 @@ This folder is reserved for generated figures associated with the source-metadat
 - `ccdfs/irpf_ccdf_manifest.csv`: manifest documenting every compatible source group considered for CCDF generation.
 - `ccdfs/irpf_ccdf_points_usd_2025.csv`: point-level CCDF data with lower bracket thresholds converted to 2025 USD, plotted-threshold values for zero lower bounds, and natural-log plot coordinates.
 - `ccdfs/irpf_ccdf_*.svg`: individual SVG CCDF assets.
+- `lorenz/irpf_distribution_lorenz_curves.pdf`: multi-panel PDF collecting Lorenz curves for the strict liquid-income compatible subset, with numbered endnotes on separate pages.
+- `lorenz/irpf_lorenz_manifest.csv`: manifest documenting every compatible source group considered for Lorenz-curve generation.
+- `lorenz/irpf_lorenz_points.csv`: point-level Lorenz data with cumulative population and income shares.
+- `lorenz/irpf_lorenz_*.svg`: individual SVG Lorenz-curve assets.
 
 The histogram script renders only bracket tables with one direct frequency column, such as people, taxpayers, filers, declarations, or declarants. Auxiliary tables that split several measures across columns, and cumulative "above threshold" tables, are listed in the manifest but not rendered as ordinary histograms.
+
+The Lorenz-curve script renders only compatible net-income bracket tables that contain both a direct frequency column and a net-income total column in the same table. Currency conversion is not used for Lorenz curves because cumulative income shares are invariant to a uniform currency multiplier.
