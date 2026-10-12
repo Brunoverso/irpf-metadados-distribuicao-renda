@@ -4,9 +4,9 @@ This folder stores annual conversion factors derived from the raw macro series.
 
 ## Files
 
-- `usd_2026_conversion_factors.csv`: one row per year, joining the selected BCB exchange-rate input with annual-average U.S. CPI. The file reports the exchange-rate source, timing, reported unit, CPI series, conversion method, and CPI multiplier used to express nominal dollars in target-year dollars.
+- `usd_2025_conversion_factors.csv`: one row per year, joining the selected BCB exchange-rate input with annual-average U.S. CPI. The file reports the exchange-rate source, timing, reported unit, CPI series, conversion method, and CPI multiplier used to express nominal dollars in target-year dollars.
 
-The current target year is 2026. Because 2026 is not complete yet, the CPI target average uses the available months only and is marked as `partial`.
+The current target year is 2025, matching the requested comparison endpoint for the macro conversion. In the current FRED downloads, October 2025 is blank for both `CPIAUCSL` and `CPIAUCNS`; the conversion factors therefore mark the 2025 CPI target average as `partial` until the source CSV contains all 12 monthly observations.
 
 Current method hierarchy:
 

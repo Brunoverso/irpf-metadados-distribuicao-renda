@@ -17,12 +17,12 @@ from reportlab.pdfgen import canvas
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_BRACKETS = ROOT / "data" / "trusted" / "irpf_distribution_brackets_renda_liquida_compatible.csv"
 DEFAULT_VALUES = (
-    ROOT / "data" / "trusted" / "irpf_distribution_bracket_values_usd_2026_renda_liquida_compatible.csv"
+    ROOT / "data" / "trusted" / "irpf_distribution_bracket_values_usd_2025_renda_liquida_compatible.csv"
 )
 DEFAULT_OUTPUT_DIR = ROOT / "outputs" / "metadata" / "figures" / "ccdfs"
 DEFAULT_MANIFEST = DEFAULT_OUTPUT_DIR / "irpf_ccdf_manifest.csv"
-DEFAULT_POINTS = DEFAULT_OUTPUT_DIR / "irpf_ccdf_points_usd_2026.csv"
-DEFAULT_PDF = DEFAULT_OUTPUT_DIR / "irpf_distribution_ccdfs_ln_usd_2026_zero_floor.pdf"
+DEFAULT_POINTS = DEFAULT_OUTPUT_DIR / "irpf_ccdf_points_usd_2025.csv"
+DEFAULT_PDF = DEFAULT_OUTPUT_DIR / "irpf_distribution_ccdfs_ln_usd_2025_zero_floor.pdf"
 
 SVG_WIDTH = 1800
 SVG_HEIGHT = 1300
@@ -105,10 +105,10 @@ POINT_FIELDS = [
     "bracket_label",
     "lower_limit_field",
     "lower_limit_original",
-    "lower_limit_usd_2026",
-    "ln_lower_limit_usd_2026",
-    "plot_lower_limit_usd_2026",
-    "ln_plot_lower_limit_usd_2026",
+    "lower_limit_usd_2025",
+    "ln_lower_limit_usd_2025",
+    "plot_lower_limit_usd_2025",
+    "ln_plot_lower_limit_usd_2025",
     "plot_lower_limit_rule",
     "frequency_field",
     "frequency_count",
@@ -128,8 +128,8 @@ class CCDFPoint:
     bracket_label: str
     lower_limit_field: str
     lower_limit_original: str
-    lower_limit_usd_2026: float | None
-    plot_lower_limit_usd_2026: float | None
+    lower_limit_usd_2025: float | None
+    plot_lower_limit_usd_2025: float | None
     plot_lower_limit_rule: str
     frequency_count: float
     cumulative_count: float
@@ -167,7 +167,7 @@ def clean(value: str | None) -> str:
 
 
 def ascii_text(value: str | None) -> str:
-    value = clean(value).replace("ï¿½", "")
+    value = clean(value).replace("\ufffd", "")
     value = unicodedata.normalize("NFKD", value)
     value = value.encode("ascii", "ignore").decode("ascii")
     return re.sub(r"\s+", " ", value).strip()
@@ -340,7 +340,7 @@ def value_lookup(
         field = clean(row.get("field_name"))
         if field not in LOWER_LIMIT_FIELDS:
             continue
-        usd_value = number_or_none(row.get("field_value_usd_2026"))
+        usd_value = number_or_none(row.get("field_value_usd_2025"))
         if usd_value is None:
             continue
         lookup.setdefault(row_key(row), {})[field] = (
@@ -505,8 +505,8 @@ def make_ccdf_spec(
                 bracket_label=ascii_text(label),
                 lower_limit_field=lower_field,
                 lower_limit_original=original,
-                lower_limit_usd_2026=usd_value,
-                plot_lower_limit_usd_2026=usd_value if usd_value is not None and usd_value > 0 else None,
+                lower_limit_usd_2025=usd_value,
+                plot_lower_limit_usd_2025=usd_value if usd_value is not None and usd_value > 0 else None,
                 plot_lower_limit_rule="source threshold" if usd_value is not None and usd_value > 0 else "",
                 frequency_count=count,
                 cumulative_count=cumulative_count,
@@ -518,15 +518,15 @@ def make_ccdf_spec(
         )
 
     positive_limits = [
-        point.lower_limit_usd_2026
+        point.lower_limit_usd_2025
         for point in points
-        if point.lower_limit_usd_2026 is not None and point.lower_limit_usd_2026 > 0
+        if point.lower_limit_usd_2025 is not None and point.lower_limit_usd_2025 > 0
     ]
     if positive_limits:
         pseudo_limit = min(positive_limits) * ZERO_LOWER_LIMIT_PLOT_FRACTION
         for point in points:
-            if point.lower_limit_usd_2026 == 0 and point.ccdf_share > 0:
-                point.plot_lower_limit_usd_2026 = pseudo_limit
+            if point.lower_limit_usd_2025 == 0 and point.ccdf_share > 0:
+                point.plot_lower_limit_usd_2025 = pseudo_limit
                 point.plot_lower_limit_rule = (
                     f"zero threshold plotted at {ZERO_LOWER_LIMIT_PLOT_FRACTION:g} "
                     "of the series minimum positive threshold"
@@ -535,7 +535,7 @@ def make_ccdf_spec(
 
     plotted_points = [point for point in points if point.included_in_log_plot]
     if len(plotted_points) < 3:
-        return None, "skipped_no_positive_usd_thresholds", "Fewer than three positive USD 2026 thresholds were available."
+        return None, "skipped_no_positive_usd_thresholds", "Fewer than three positive USD 2025 thresholds were available."
 
     year = clean(rows[0].get("calendar_year"))
     source_table_id = clean(rows[0].get("source_table_id"))
@@ -554,10 +554,10 @@ def make_ccdf_spec(
     subtitle = source[:167].rstrip() + "..." if len(source) > 170 else source
     note = (
         "CCDF: cumulative share of filers, taxpayers, or notified individuals with income greater than or equal "
-        "to the lower bracket threshold. Plotted in natural-log coordinates: x = ln(plotted lower threshold in 2026 USD) "
+        "to the lower bracket threshold. Plotted in natural-log coordinates: x = ln(plotted lower threshold in 2025 USD) "
         "and y = ln(P(X >= x))."
     )
-    if any(point.lower_limit_usd_2026 == 0 and point.ccdf_share == 1 for point in points):
+    if any(point.lower_limit_usd_2025 == 0 and point.ccdf_share == 1 for point in points):
         note += (
             " When the first published bracket starts at zero, the conceptual 100% CCDF point is plotted at "
             f"{ZERO_LOWER_LIMIT_PLOT_FRACTION:g} of the series minimum positive threshold; the source threshold "
@@ -567,7 +567,7 @@ def make_ccdf_spec(
         note += f" Regional/local series: {scope}."
     statuses = sorted({point.conversion_status for point in plotted_points if point.conversion_status})
     if any("partial" in status for status in statuses):
-        note += " 2026 CPI is partial."
+        note += " Target-year CPI is partial."
     if len(note) > 560:
         note = note[:557].rstrip() + "..."
 
@@ -597,8 +597,8 @@ def make_ccdf_spec(
 
 
 def plot_bounds(points: list[CCDFPoint]) -> tuple[float, float, float, float]:
-    plotted = [point for point in points if point.included_in_log_plot and point.plot_lower_limit_usd_2026]
-    ln_x_values = [math.log(point.plot_lower_limit_usd_2026) for point in plotted if point.plot_lower_limit_usd_2026]
+    plotted = [point for point in points if point.included_in_log_plot and point.plot_lower_limit_usd_2025]
+    ln_x_values = [math.log(point.plot_lower_limit_usd_2025) for point in plotted if point.plot_lower_limit_usd_2025]
     ln_y_values = [math.log(point.ccdf_share) for point in plotted if point.ccdf_share > 0]
     min_x = math.floor(min(ln_x_values))
     max_x = math.ceil(max(ln_x_values))
@@ -612,7 +612,7 @@ def write_svg(spec: CCDFSpec, endnote_number: int) -> None:
     plot_height = SVG_HEIGHT - PLOT_TOP - PLOT_BOTTOM
     min_x, max_x, min_y, max_y = plot_bounds(spec.points)
     frame_bottom = PLOT_TOP + plot_height
-    plotted = [point for point in spec.points if point.included_in_log_plot and point.plot_lower_limit_usd_2026]
+    plotted = [point for point in spec.points if point.included_in_log_plot and point.plot_lower_limit_usd_2025]
 
     def x_pos(value: float) -> float:
         return linear_scale(math.log(value), min_x, max_x, PLOT_LEFT, PLOT_LEFT + plot_width)
@@ -621,9 +621,9 @@ def write_svg(spec: CCDFSpec, endnote_number: int) -> None:
         return linear_scale(math.log(value), min_y, max_y, frame_bottom, PLOT_TOP)
 
     path_points = [
-        f"{x_pos(point.plot_lower_limit_usd_2026):.1f},{y_pos(point.ccdf_share):.1f}"
+        f"{x_pos(point.plot_lower_limit_usd_2025):.1f},{y_pos(point.ccdf_share):.1f}"
         for point in plotted
-        if point.plot_lower_limit_usd_2026 is not None
+        if point.plot_lower_limit_usd_2025 is not None
     ]
     line_path = "M " + " L ".join(path_points)
 
@@ -660,17 +660,17 @@ def write_svg(spec: CCDFSpec, endnote_number: int) -> None:
     parts.append(f'<rect x="{PLOT_LEFT}" y="{PLOT_TOP}" width="{plot_width}" height="{plot_height}" class="frame"/>')
     parts.append(f'<path d="{line_path}" class="line"/>')
     for point in plotted:
-        if point.plot_lower_limit_usd_2026 is None:
+        if point.plot_lower_limit_usd_2025 is None:
             continue
-        x = x_pos(point.plot_lower_limit_usd_2026)
+        x = x_pos(point.plot_lower_limit_usd_2025)
         y = y_pos(point.ccdf_share)
-        ln_x = math.log(point.plot_lower_limit_usd_2026)
+        ln_x = math.log(point.plot_lower_limit_usd_2025)
         ln_y = math.log(point.ccdf_share)
-        source_lower = "source lower threshold = 0; " if point.lower_limit_usd_2026 == 0 else ""
+        source_lower = "source lower threshold = 0; " if point.lower_limit_usd_2025 == 0 else ""
         title = (
             f"{point.bracket_label}: {format_full_count(point.cumulative_count)} "
-            f"({format_share(point.ccdf_share)}) >= {format_usd(point.lower_limit_usd_2026 or 0)}; "
-            f"{source_lower}plotted x = {format_usd(point.plot_lower_limit_usd_2026)}; "
+            f"({format_share(point.ccdf_share)}) >= {format_usd(point.lower_limit_usd_2025 or 0)}; "
+            f"{source_lower}plotted x = {format_usd(point.plot_lower_limit_usd_2025)}; "
             f"ln x = {ln_x:.4f}; ln P = {ln_y:.4f}"
         )
         parts.append(f'<circle class="point" cx="{x:.1f}" cy="{y:.1f}" r="7"><title>{escape(title)}</title></circle>')
@@ -679,7 +679,7 @@ def write_svg(spec: CCDFSpec, endnote_number: int) -> None:
         svg_text(
             PLOT_LEFT + plot_width / 2,
             SVG_HEIGHT - 135,
-            "ln(plotted lower bracket threshold in 2026 USD)",
+            "ln(plotted lower bracket threshold in 2025 USD)",
             class_="axis",
             text_anchor="middle",
         )
@@ -713,7 +713,7 @@ def draw_pdf_page(pdf: canvas.Canvas, spec: CCDFSpec, page_width: float, page_he
     frame_bottom = bottom
     frame_top = bottom + plot_height
     min_x, max_x, min_y, max_y = plot_bounds(spec.points)
-    plotted = [point for point in spec.points if point.included_in_log_plot and point.plot_lower_limit_usd_2026]
+    plotted = [point for point in spec.points if point.included_in_log_plot and point.plot_lower_limit_usd_2025]
 
     def x_pos(value: float) -> float:
         return linear_scale(math.log(value), min_x, max_x, left, left + plot_width)
@@ -749,22 +749,22 @@ def draw_pdf_page(pdf: canvas.Canvas, spec: CCDFSpec, page_width: float, page_he
     pdf.setLineWidth(2.2)
     previous: tuple[float, float] | None = None
     for point in plotted:
-        if point.plot_lower_limit_usd_2026 is None:
+        if point.plot_lower_limit_usd_2025 is None:
             continue
-        current = (x_pos(point.plot_lower_limit_usd_2026), y_pos(point.ccdf_share))
+        current = (x_pos(point.plot_lower_limit_usd_2025), y_pos(point.ccdf_share))
         if previous is not None:
             pdf.line(previous[0], previous[1], current[0], current[1])
         previous = current
 
     pdf.setFillColorRGB(0.18, 0.44, 0.62)
     for point in plotted:
-        if point.plot_lower_limit_usd_2026 is None:
+        if point.plot_lower_limit_usd_2025 is None:
             continue
-        pdf.circle(x_pos(point.plot_lower_limit_usd_2026), y_pos(point.ccdf_share), 3.2, stroke=0, fill=1)
+        pdf.circle(x_pos(point.plot_lower_limit_usd_2025), y_pos(point.ccdf_share), 3.2, stroke=0, fill=1)
 
     pdf.setFillColorRGB(0.18, 0.19, 0.21)
     pdf.setFont("Helvetica", 18)
-    pdf.drawCentredString(left + plot_width / 2, 62, "ln(plotted lower bracket threshold in 2026 USD)")
+    pdf.drawCentredString(left + plot_width / 2, 62, "ln(plotted lower bracket threshold in 2025 USD)")
     pdf.saveState()
     pdf.translate(34, frame_bottom + plot_height / 2)
     pdf.rotate(90)
@@ -814,7 +814,7 @@ def draw_ccdf_panel(
     plot_width = right - left
     plot_height = frame_top - frame_bottom
     min_x, max_x, min_y, max_y = plot_bounds(spec.points)
-    plotted = [point for point in spec.points if point.included_in_log_plot and point.plot_lower_limit_usd_2026]
+    plotted = [point for point in spec.points if point.included_in_log_plot and point.plot_lower_limit_usd_2025]
 
     def x_pos(value: float) -> float:
         return linear_scale(math.log(value), min_x, max_x, left, right)
@@ -843,21 +843,21 @@ def draw_ccdf_panel(
     pdf.setLineWidth(1.05)
     previous: tuple[float, float] | None = None
     for point in plotted:
-        if point.plot_lower_limit_usd_2026 is None:
+        if point.plot_lower_limit_usd_2025 is None:
             continue
-        current = (x_pos(point.plot_lower_limit_usd_2026), y_pos(point.ccdf_share))
+        current = (x_pos(point.plot_lower_limit_usd_2025), y_pos(point.ccdf_share))
         if previous is not None:
             pdf.line(previous[0], previous[1], current[0], current[1])
         previous = current
 
     pdf.setFillColorRGB(0.18, 0.44, 0.62)
     for point in plotted:
-        if point.plot_lower_limit_usd_2026 is not None:
-            pdf.circle(x_pos(point.plot_lower_limit_usd_2026), y_pos(point.ccdf_share), 1.7, stroke=0, fill=1)
+        if point.plot_lower_limit_usd_2025 is not None:
+            pdf.circle(x_pos(point.plot_lower_limit_usd_2025), y_pos(point.ccdf_share), 1.7, stroke=0, fill=1)
 
     pdf.setFillColorRGB(0.18, 0.19, 0.21)
     pdf.setFont("Helvetica", 6.4)
-    pdf.drawCentredString(left + plot_width / 2, y + 9, "ln(plotted lower threshold, 2026 USD)")
+    pdf.drawCentredString(left + plot_width / 2, y + 9, "ln(plotted lower threshold, 2025 USD)")
     pdf.saveState()
     pdf.translate(x + 8, frame_bottom + plot_height / 2)
     pdf.rotate(90)
@@ -954,8 +954,8 @@ def point_rows(specs: list[CCDFSpec]) -> list[dict[str, str]]:
     rows: list[dict[str, str]] = []
     for spec in specs:
         for point in spec.points:
-            ln_lower = ln_or_none(point.lower_limit_usd_2026)
-            ln_plot_lower = ln_or_none(point.plot_lower_limit_usd_2026)
+            ln_lower = ln_or_none(point.lower_limit_usd_2025)
+            ln_plot_lower = ln_or_none(point.plot_lower_limit_usd_2025)
             ln_share = ln_or_none(point.ccdf_share)
             rows.append(
                 {
@@ -970,12 +970,12 @@ def point_rows(specs: list[CCDFSpec]) -> list[dict[str, str]]:
                     "bracket_label": point.bracket_label,
                     "lower_limit_field": point.lower_limit_field,
                     "lower_limit_original": point.lower_limit_original,
-                    "lower_limit_usd_2026": "" if point.lower_limit_usd_2026 is None else f"{point.lower_limit_usd_2026:.6f}",
-                    "ln_lower_limit_usd_2026": "" if ln_lower is None else f"{ln_lower:.12f}",
-                    "plot_lower_limit_usd_2026": (
-                        "" if point.plot_lower_limit_usd_2026 is None else f"{point.plot_lower_limit_usd_2026:.6f}"
+                    "lower_limit_usd_2025": "" if point.lower_limit_usd_2025 is None else f"{point.lower_limit_usd_2025:.6f}",
+                    "ln_lower_limit_usd_2025": "" if ln_lower is None else f"{ln_lower:.12f}",
+                    "plot_lower_limit_usd_2025": (
+                        "" if point.plot_lower_limit_usd_2025 is None else f"{point.plot_lower_limit_usd_2025:.6f}"
                     ),
-                    "ln_plot_lower_limit_usd_2026": "" if ln_plot_lower is None else f"{ln_plot_lower:.12f}",
+                    "ln_plot_lower_limit_usd_2025": "" if ln_plot_lower is None else f"{ln_plot_lower:.12f}",
                     "plot_lower_limit_rule": point.plot_lower_limit_rule,
                     "frequency_field": spec.frequency_field,
                     "frequency_count": f"{point.frequency_count:.6f}",
@@ -1039,7 +1039,7 @@ def build_ccdfs(
                     "plotted_point_count": str(plotted_count),
                     "frequency_field": spec.frequency_field,
                     "frequency_label": spec.frequency_label,
-                    "threshold_unit": "US$ 2026",
+                    "threshold_unit": "US$ 2025",
                     "endnote_number": str(endnote_number),
                     "figure_svg": spec.svg_path.relative_to(ROOT).as_posix(),
                     "figure_pdf": output_pdf.relative_to(ROOT).as_posix(),
@@ -1066,7 +1066,7 @@ def build_ccdfs(
                     "plotted_point_count": "",
                     "frequency_field": "",
                     "frequency_label": "",
-                    "threshold_unit": "US$ 2026",
+                    "threshold_unit": "US$ 2025",
                     "endnote_number": "",
                     "figure_svg": "",
                     "figure_pdf": "",

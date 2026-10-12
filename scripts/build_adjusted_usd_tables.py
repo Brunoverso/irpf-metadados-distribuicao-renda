@@ -17,7 +17,7 @@ getcontext().prec = 40
 
 ROOT = Path(__file__).resolve().parents[1]
 
-DEFAULT_TARGET_YEAR = 2026
+DEFAULT_TARGET_YEAR = 2025
 DEFAULT_EXCHANGE_AVERAGE_SERIES_ID = 3694
 DEFAULT_EXCHANGE_END_PERIOD_SERIES_ID = 3692
 DEFAULT_HISTORICAL_EXCHANGE_SERIES_ID = 3690
@@ -38,11 +38,11 @@ DEFAULT_EXCHANGE_END_PERIOD_CSV = DEFAULT_RAW_MACRO_DIR / "bcb_sgs_3692_usd_exch
 DEFAULT_HISTORICAL_EXCHANGE_CSV = DEFAULT_RAW_MACRO_DIR / "bcb_sgs_3690_usd_exchange_mil_reis_end_period_annual.csv"
 DEFAULT_CPIAUCSL_CSV = DEFAULT_RAW_MACRO_DIR / "fred_cpiaucsl_monthly.csv"
 DEFAULT_CPIAUCNS_CSV = DEFAULT_RAW_MACRO_DIR / "fred_cpiaucns_monthly.csv"
-DEFAULT_FACTORS_CSV = DEFAULT_REFINED_MACRO_DIR / "usd_2026_conversion_factors.csv"
+DEFAULT_FACTORS_CSV = DEFAULT_REFINED_MACRO_DIR / "usd_2025_conversion_factors.csv"
 DEFAULT_BRACKETS_INPUT = DEFAULT_TRUSTED_DIR / "irpf_distribution_brackets_all_sources.csv"
 DEFAULT_TOTALS_INPUT = DEFAULT_TRUSTED_DIR / "irpf_distribution_totals_all_sources.csv"
-DEFAULT_BRACKETS_OUTPUT = DEFAULT_TRUSTED_DIR / "irpf_distribution_bracket_values_usd_2026.csv"
-DEFAULT_TOTALS_OUTPUT = DEFAULT_TRUSTED_DIR / "irpf_distribution_total_values_usd_2026.csv"
+DEFAULT_BRACKETS_OUTPUT = DEFAULT_TRUSTED_DIR / "irpf_distribution_bracket_values_usd_2025.csv"
+DEFAULT_TOTALS_OUTPUT = DEFAULT_TRUSTED_DIR / "irpf_distribution_total_values_usd_2025.csv"
 
 META_FIELDS = [
     "source_table_id",
@@ -94,7 +94,7 @@ OUTPUT_FIELDS = [
     "cpi_target_status",
     "usd_inflation_factor_to_target_year",
     "field_value_usd_nominal",
-    "field_value_usd_2026",
+    "field_value_usd_2025",
     "conversion_method",
     "conversion_status",
     "conversion_note",
@@ -509,7 +509,7 @@ def factor_conversion_note(row: dict[str, str]) -> str:
     if "missing_cpi_target_year" in status:
         notes.append("No U.S. CPI annual average is available for the target year.")
     if "partial_cpi_target_year" in status:
-        notes.append("Target-year CPI uses the months available so far.")
+        notes.append("Target-year CPI average uses the monthly observations available in the CPI input file.")
     if method and "missing_exchange_rate" in status and not method.startswith("missing_exchange"):
         notes.append(f"Candidate method would be {method} if an exchange rate were available.")
     return " ".join(notes)
@@ -748,7 +748,7 @@ def convert_table_to_long(
 
             domestic_value = numeric_value * multiplier
             usd_nominal = domestic_value / exchange if exchange else None
-            usd_2026 = usd_nominal * inflation_factor if usd_nominal is not None and inflation_factor else None
+            usd_2025 = usd_nominal * inflation_factor if usd_nominal is not None and inflation_factor else None
 
             status_parts = []
             if exchange is None:
@@ -763,7 +763,7 @@ def convert_table_to_long(
                 status_parts.append("ok")
             if usd_nominal is not None:
                 stats["nominal_usd_values"] += 1
-            if usd_2026 is not None:
+            if usd_2025 is not None:
                 stats["target_year_usd_values"] += 1
             stats["monetary_values"] += 1
             stats["status:" + " | ".join(status_parts)] += 1
@@ -799,7 +799,7 @@ def convert_table_to_long(
                         factor.get("usd_inflation_factor_to_target_year")
                     ),
                     "field_value_usd_nominal": decimal_to_csv(usd_nominal),
-                    "field_value_usd_2026": decimal_to_csv(usd_2026),
+                    "field_value_usd_2025": decimal_to_csv(usd_2025),
                     "conversion_method": clean(factor.get("conversion_method")),
                     "conversion_status": " | ".join(status_parts),
                     "conversion_note": clean(factor.get("conversion_note")),

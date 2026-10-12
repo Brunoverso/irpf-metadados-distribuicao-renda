@@ -22,7 +22,7 @@ Build the refined and trusted data package from extracted IRPF CSV tables:
 python scripts/build_data_package.py
 ```
 
-Build monetary-value tables converted to nominal USD and 2026 USD:
+Build monetary-value tables converted to nominal USD and 2025 USD:
 
 ```powershell
 python scripts/build_adjusted_usd_tables.py
@@ -48,7 +48,7 @@ Build histogram figures for direct-frequency bracket series:
 python scripts/build_irpf_histograms.py
 ```
 
-Build CCDF figures for the strict liquid-income compatible bracket series, using lower bracket thresholds converted to 2026 USD:
+Build CCDF figures for the strict liquid-income compatible bracket series, using lower bracket thresholds converted to 2025 USD:
 
 ```powershell
 python scripts/build_irpf_ccdfs.py
