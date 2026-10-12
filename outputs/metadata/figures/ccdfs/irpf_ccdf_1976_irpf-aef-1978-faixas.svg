@@ -14,38 +14,36 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
 <rect x="0" y="0" width="1800" height="1300" fill="#ffffff"/>
 <text x="50.0" y="66.0" class="title">CCDF IRPF 1976 - Brazil - Net income</text>
 <text x="50.0" y="110.0" class="subtitle">Brasil. Ministerio da Fazenda. Anuario Economico-Fiscal 1978. Brasilia: Ministerio da Fazenda, 1978.</text>
-<line x1="195.0" y1="180" x2="195.0" y2="1060" class="grid"/>
-<text x="195.0" y="1098.0" class="tick" text-anchor="middle">US$ 20k</text>
-<line x1="507.3" y1="180" x2="507.3" y2="1060" class="grid"/>
-<text x="507.3" y="1098.0" class="tick" text-anchor="middle">US$ 50k</text>
-<line x1="743.5" y1="180" x2="743.5" y2="1060" class="grid"/>
-<text x="743.5" y="1098.0" class="tick" text-anchor="middle">US$ 100k</text>
-<line x1="979.6" y1="180" x2="979.6" y2="1060" class="grid"/>
-<text x="979.6" y="1098.0" class="tick" text-anchor="middle">US$ 200k</text>
-<line x1="1291.9" y1="180" x2="1291.9" y2="1060" class="grid"/>
-<text x="1291.9" y="1098.0" class="tick" text-anchor="middle">US$ 500k</text>
-<line x1="1528.1" y1="180" x2="1528.1" y2="1060" class="grid"/>
-<text x="1528.1" y="1098.0" class="tick" text-anchor="middle">US$ 1M</text>
-<line x1="180" y1="180.0" x2="1710" y2="180.0" class="grid"/>
-<text x="162.0" y="189.0" class="tick" text-anchor="end">100%</text>
-<line x1="180" y1="444.9" x2="1710" y2="444.9" class="grid"/>
-<text x="162.0" y="453.9" class="tick" text-anchor="end">50%</text>
-<line x1="180" y1="795.1" x2="1710" y2="795.1" class="grid"/>
-<text x="162.0" y="804.1" class="tick" text-anchor="end">20%</text>
+<line x1="180.0" y1="180" x2="180.0" y2="1060" class="grid"/>
+<text x="180.0" y="1098.0" class="tick" text-anchor="middle">9</text>
+<line x1="435.0" y1="180" x2="435.0" y2="1060" class="grid"/>
+<text x="435.0" y="1098.0" class="tick" text-anchor="middle">10</text>
+<line x1="690.0" y1="180" x2="690.0" y2="1060" class="grid"/>
+<text x="690.0" y="1098.0" class="tick" text-anchor="middle">11</text>
+<line x1="945.0" y1="180" x2="945.0" y2="1060" class="grid"/>
+<text x="945.0" y="1098.0" class="tick" text-anchor="middle">12</text>
+<line x1="1200.0" y1="180" x2="1200.0" y2="1060" class="grid"/>
+<text x="1200.0" y="1098.0" class="tick" text-anchor="middle">13</text>
+<line x1="1455.0" y1="180" x2="1455.0" y2="1060" class="grid"/>
+<text x="1455.0" y="1098.0" class="tick" text-anchor="middle">14</text>
+<line x1="1710.0" y1="180" x2="1710.0" y2="1060" class="grid"/>
+<text x="1710.0" y="1098.0" class="tick" text-anchor="middle">15</text>
 <line x1="180" y1="1060.0" x2="1710" y2="1060.0" class="grid"/>
-<text x="162.0" y="1069.0" class="tick" text-anchor="end">10%</text>
+<text x="162.0" y="1069.0" class="tick" text-anchor="end">-1</text>
+<line x1="180" y1="180.0" x2="1710" y2="180.0" class="grid"/>
+<text x="162.0" y="189.0" class="tick" text-anchor="end">0</text>
 <rect x="180" y="180" width="1530" height="880" class="frame"/>
-<path d="M 180.0,180.0 L 295.8,230.1 L 419.6,275.5 L 550.1,312.8 L 677.6,337.6 L 806.5,353.3 L 934.5,362.1 L 1187.4,367.5 L 1710.0,368.4" class="line"/>
-<circle class="point" cx="180.0" cy="180.0" r="7"><title>35.101 a 49.300: 5.503.061 (100%) &gt;= US$ 19k</title></circle>
-<circle class="point" cx="295.8" cy="230.1" r="7"><title>49.301 a 70.900: 4.826.983 (88%) &gt;= US$ 27k</title></circle>
-<circle class="point" cx="419.6" cy="275.5" r="7"><title>70.901 a 104.000: 4.286.726 (78%) &gt;= US$ 39k</title></circle>
-<circle class="point" cx="550.1" cy="312.8" r="7"><title>104.001 a 151.200: 3.887.251 (71%) &gt;= US$ 57k</title></circle>
-<circle class="point" cx="677.6" cy="337.6" r="7"><title>151.201 a 220.700: 3.643.830 (66%) &gt;= US$ 82k</title></circle>
-<circle class="point" cx="806.5" cy="353.3" r="7"><title>220.701 a 321.300: 3.497.214 (64%) &gt;= US$ 120k</title></circle>
-<circle class="point" cx="934.5" cy="362.1" r="7"><title>321.301 a 675.000: 3.417.141 (62%) &gt;= US$ 175k</title></circle>
-<circle class="point" cx="1187.4" cy="367.5" r="7"><title>675.001 a 3.128.500: 3.369.242 (61%) &gt;= US$ 368k</title></circle>
-<circle class="point" cx="1710.0" cy="368.4" r="7"><title>Acima de 3.128.500: 3.361.484 (61%) &gt;= US$ 1.7M</title></circle>
-<text x="945.0" y="1165.0" class="axis" text-anchor="middle">Lower bracket threshold (2026 USD, log scale)</text>
-<text class="axis" transform="translate(56,620.0) rotate(-90)" text-anchor="middle">P(X &gt;= x), log scale</text>
+<path d="M 399.1,180.0 L 485.8,295.4 L 578.4,399.8 L 676.1,485.9 L 771.5,542.8 L 868.0,578.9 L 963.7,599.3 L 1153.0,611.7 L 1544.1,613.8" class="line"/>
+<circle class="point" cx="399.1" cy="180.0" r="7"><title>35.101 a 49.300: 5.503.061 (100%) &gt;= US$ 19k; ln x = 9.8594; ln P = 0.0000</title></circle>
+<circle class="point" cx="485.8" cy="295.4" r="7"><title>49.301 a 70.900: 4.826.983 (88%) &gt;= US$ 27k; ln x = 10.1991; ln P = -0.1311</title></circle>
+<circle class="point" cx="578.4" cy="399.8" r="7"><title>70.901 a 104.000: 4.286.726 (78%) &gt;= US$ 39k; ln x = 10.5624; ln P = -0.2498</title></circle>
+<circle class="point" cx="676.1" cy="485.9" r="7"><title>104.001 a 151.200: 3.887.251 (71%) &gt;= US$ 57k; ln x = 10.9455; ln P = -0.3476</title></circle>
+<circle class="point" cx="771.5" cy="542.8" r="7"><title>151.201 a 220.700: 3.643.830 (66%) &gt;= US$ 82k; ln x = 11.3197; ln P = -0.4123</title></circle>
+<circle class="point" cx="868.0" cy="578.9" r="7"><title>220.701 a 321.300: 3.497.214 (64%) &gt;= US$ 120k; ln x = 11.6979; ln P = -0.4533</title></circle>
+<circle class="point" cx="963.7" cy="599.3" r="7"><title>321.301 a 675.000: 3.417.141 (62%) &gt;= US$ 175k; ln x = 12.0735; ln P = -0.4765</title></circle>
+<circle class="point" cx="1153.0" cy="611.7" r="7"><title>675.001 a 3.128.500: 3.369.242 (61%) &gt;= US$ 368k; ln x = 12.8158; ln P = -0.4906</title></circle>
+<circle class="point" cx="1544.1" cy="613.8" r="7"><title>Acima de 3.128.500: 3.361.484 (61%) &gt;= US$ 1.7M; ln x = 14.3494; ln P = -0.4929</title></circle>
+<text x="945.0" y="1165.0" class="axis" text-anchor="middle">ln(lower bracket threshold in 2026 USD)</text>
+<text class="axis" transform="translate(56,620.0) rotate(-90)" text-anchor="middle">ln P(X &gt;= x)</text>
 <text x="50.0" y="1218.0" class="note">Endnote [40] is listed in the PDF endnotes and manifest.</text>
 </svg>

@@ -105,11 +105,13 @@ POINT_FIELDS = [
     "lower_limit_field",
     "lower_limit_original",
     "lower_limit_usd_2026",
+    "ln_lower_limit_usd_2026",
     "frequency_field",
     "frequency_count",
     "cumulative_count_ge_lower",
     "total_count",
     "ccdf_share",
+    "ln_ccdf_share",
     "included_in_log_plot",
     "conversion_status",
 ]
@@ -403,29 +405,38 @@ def wrap_svg_text(text: str, max_chars: int) -> list[str]:
     return textwrap.wrap(ascii_text(text), width=max_chars, break_long_words=False) or [""]
 
 
-def log_ticks(min_value: float, max_value: float) -> list[float]:
-    if min_value <= 0 or max_value <= 0:
+def format_ln(value: float) -> str:
+    if abs(value) < 0.0005:
+        return "0"
+    if value == int(value):
+        return str(int(value))
+    return f"{value:.1f}"
+
+
+def ln_or_none(value: float | None) -> float | None:
+    if value is None or value <= 0:
+        return None
+    return math.log(value)
+
+
+def ln_ticks(min_value: float, max_value: float, max_count: int) -> list[float]:
+    if min_value == max_value:
+        return [min_value]
+    start = math.floor(min_value)
+    end = math.ceil(max_value)
+    if end < start:
         return []
-    start = math.floor(math.log10(min_value))
-    end = math.ceil(math.log10(max_value))
-    ticks: list[float] = []
-    for power in range(start, end + 1):
-        for factor in (1, 2, 5):
-            value = factor * (10**power)
-            if min_value <= value <= max_value:
-                ticks.append(float(value))
+    step = max(1, math.ceil((end - start) / max_count))
+    ticks = [float(value) for value in range(start, end + 1, step)]
+    if float(end) not in ticks:
+        ticks.append(float(end))
     return ticks
 
 
-def y_ticks(min_share: float) -> list[float]:
-    candidates = [1, 0.5, 0.2, 0.1, 0.05, 0.02, 0.01, 0.005, 0.002, 0.001, 0.0005, 0.0002, 0.0001]
-    return [value for value in candidates if value >= min_share]
-
-
-def log_scale(value: float, min_value: float, max_value: float, start: float, end: float) -> float:
+def linear_scale(value: float, min_value: float, max_value: float, start: float, end: float) -> float:
     if min_value == max_value:
         return (start + end) / 2
-    ratio = (math.log10(value) - math.log10(min_value)) / (math.log10(max_value) - math.log10(min_value))
+    ratio = (value - min_value) / (max_value - min_value)
     return start + ratio * (end - start)
 
 
@@ -519,16 +530,19 @@ def make_ccdf_spec(
     subtitle = source[:167].rstrip() + "..." if len(source) > 170 else source
     note = (
         "CCDF: cumulative share of filers, taxpayers, or notified individuals with income greater than or equal "
-        "to the lower bracket threshold. X-axis in 2026 USD; zero thresholds enter the denominator but are omitted "
-        "from the log axis."
+        "to the lower bracket threshold. Plotted in natural-log coordinates: x = ln(lower threshold in 2026 USD) "
+        "and y = ln(P(X >= x)). Zero lower thresholds enter the denominator but are omitted from the plotted line "
+        "because ln(0) is undefined."
     )
+    if any(point.lower_limit_usd_2026 == 0 and point.ccdf_share == 1 for point in points):
+        note += " When the first published bracket starts at zero, the conceptual 100% CCDF point is therefore not drawn."
     if scope and scope.lower() != "brazil":
         note += f" Regional/local series: {scope}."
     statuses = sorted({point.conversion_status for point in plotted_points if point.conversion_status})
     if any("partial" in status for status in statuses):
         note += " 2026 CPI is partial."
-    if len(note) > 390:
-        note = note[:387].rstrip() + "..."
+    if len(note) > 560:
+        note = note[:557].rstrip() + "..."
 
     return (
         CCDFSpec(
@@ -555,27 +569,29 @@ def make_ccdf_spec(
     )
 
 
-def plot_bounds(points: list[CCDFPoint]) -> tuple[float, float, float]:
+def plot_bounds(points: list[CCDFPoint]) -> tuple[float, float, float, float]:
     plotted = [point for point in points if point.included_in_log_plot and point.lower_limit_usd_2026]
-    min_x = min(point.lower_limit_usd_2026 for point in plotted if point.lower_limit_usd_2026)
-    max_x = max(point.lower_limit_usd_2026 for point in plotted if point.lower_limit_usd_2026)
-    min_y = min(point.ccdf_share for point in plotted if point.ccdf_share > 0)
-    floor_y = 10 ** math.floor(math.log10(min_y))
-    return min_x, max_x, floor_y
+    ln_x_values = [math.log(point.lower_limit_usd_2026) for point in plotted if point.lower_limit_usd_2026]
+    ln_y_values = [math.log(point.ccdf_share) for point in plotted if point.ccdf_share > 0]
+    min_x = math.floor(min(ln_x_values))
+    max_x = math.ceil(max(ln_x_values))
+    min_y = math.floor(min(ln_y_values))
+    max_y = 0.0
+    return float(min_x), float(max_x), float(min_y), max_y
 
 
 def write_svg(spec: CCDFSpec, endnote_number: int) -> None:
     plot_width = SVG_WIDTH - PLOT_LEFT - PLOT_RIGHT
     plot_height = SVG_HEIGHT - PLOT_TOP - PLOT_BOTTOM
-    min_x, max_x, min_y = plot_bounds(spec.points)
+    min_x, max_x, min_y, max_y = plot_bounds(spec.points)
     frame_bottom = PLOT_TOP + plot_height
     plotted = [point for point in spec.points if point.included_in_log_plot and point.lower_limit_usd_2026]
 
     def x_pos(value: float) -> float:
-        return log_scale(value, min_x, max_x, PLOT_LEFT, PLOT_LEFT + plot_width)
+        return linear_scale(math.log(value), min_x, max_x, PLOT_LEFT, PLOT_LEFT + plot_width)
 
     def y_pos(value: float) -> float:
-        return log_scale(value, min_y, 1, frame_bottom, PLOT_TOP)
+        return linear_scale(math.log(value), min_y, max_y, frame_bottom, PLOT_TOP)
 
     path_points = [
         f"{x_pos(point.lower_limit_usd_2026):.1f},{y_pos(point.ccdf_share):.1f}"
@@ -604,15 +620,15 @@ def write_svg(spec: CCDFSpec, endnote_number: int) -> None:
     for i, line in enumerate(wrap_svg_text(spec.subtitle, 106)[:2]):
         parts.append(svg_text(50, 110 + i * 38, line, class_="subtitle"))
 
-    for tick in log_ticks(min_x, max_x):
-        x = x_pos(tick)
+    for tick in ln_ticks(min_x, max_x, 8):
+        x = linear_scale(tick, min_x, max_x, PLOT_LEFT, PLOT_LEFT + plot_width)
         parts.append(f'<line x1="{x:.1f}" y1="{PLOT_TOP}" x2="{x:.1f}" y2="{frame_bottom}" class="grid"/>')
-        parts.append(svg_text(x, frame_bottom + 38, format_usd(tick), class_="tick", text_anchor="middle"))
+        parts.append(svg_text(x, frame_bottom + 38, format_ln(tick), class_="tick", text_anchor="middle"))
 
-    for tick in y_ticks(min_y):
-        y = y_pos(tick)
+    for tick in ln_ticks(min_y, max_y, 8):
+        y = linear_scale(tick, min_y, max_y, frame_bottom, PLOT_TOP)
         parts.append(f'<line x1="{PLOT_LEFT}" y1="{y:.1f}" x2="{PLOT_LEFT + plot_width}" y2="{y:.1f}" class="grid"/>')
-        parts.append(svg_text(PLOT_LEFT - 18, y + 9, format_share(tick), class_="tick", text_anchor="end"))
+        parts.append(svg_text(PLOT_LEFT - 18, y + 9, format_ln(tick), class_="tick", text_anchor="end"))
 
     parts.append(f'<rect x="{PLOT_LEFT}" y="{PLOT_TOP}" width="{plot_width}" height="{plot_height}" class="frame"/>')
     parts.append(f'<path d="{line_path}" class="line"/>')
@@ -621,9 +637,12 @@ def write_svg(spec: CCDFSpec, endnote_number: int) -> None:
             continue
         x = x_pos(point.lower_limit_usd_2026)
         y = y_pos(point.ccdf_share)
+        ln_x = math.log(point.lower_limit_usd_2026)
+        ln_y = math.log(point.ccdf_share)
         title = (
             f"{point.bracket_label}: {format_full_count(point.cumulative_count)} "
-            f"({format_share(point.ccdf_share)}) >= {format_usd(point.lower_limit_usd_2026)}"
+            f"({format_share(point.ccdf_share)}) >= {format_usd(point.lower_limit_usd_2026)}; "
+            f"ln x = {ln_x:.4f}; ln P = {ln_y:.4f}"
         )
         parts.append(f'<circle class="point" cx="{x:.1f}" cy="{y:.1f}" r="7"><title>{escape(title)}</title></circle>')
 
@@ -631,14 +650,14 @@ def write_svg(spec: CCDFSpec, endnote_number: int) -> None:
         svg_text(
             PLOT_LEFT + plot_width / 2,
             SVG_HEIGHT - 135,
-            "Lower bracket threshold (2026 USD, log scale)",
+            "ln(lower bracket threshold in 2026 USD)",
             class_="axis",
             text_anchor="middle",
         )
     )
     parts.append(
         f'<text class="axis" transform="translate(56,{PLOT_TOP + plot_height / 2:.1f}) rotate(-90)" '
-        f'text-anchor="middle">{escape("P(X >= x), log scale")}</text>'
+        f'text-anchor="middle">{escape("ln P(X >= x)")}</text>'
     )
     endnote_label = f"Endnote [{endnote_number}] is listed in the PDF endnotes and manifest."
     parts.append(svg_text(50, SVG_HEIGHT - 82, endnote_label, class_="note"))
@@ -664,14 +683,14 @@ def draw_pdf_page(pdf: canvas.Canvas, spec: CCDFSpec, page_width: float, page_he
     plot_height = page_height - top - bottom
     frame_bottom = bottom
     frame_top = bottom + plot_height
-    min_x, max_x, min_y = plot_bounds(spec.points)
+    min_x, max_x, min_y, max_y = plot_bounds(spec.points)
     plotted = [point for point in spec.points if point.included_in_log_plot and point.lower_limit_usd_2026]
 
     def x_pos(value: float) -> float:
-        return log_scale(value, min_x, max_x, left, left + plot_width)
+        return linear_scale(math.log(value), min_x, max_x, left, left + plot_width)
 
     def y_pos(value: float) -> float:
-        return log_scale(value, min_y, 1, frame_bottom, frame_top)
+        return linear_scale(math.log(value), min_y, max_y, frame_bottom, frame_top)
 
     pdf.setFillColorRGB(0.12, 0.13, 0.15)
     pdf.setFont("Helvetica-Bold", 27)
@@ -683,16 +702,16 @@ def draw_pdf_page(pdf: canvas.Canvas, spec: CCDFSpec, page_width: float, page_he
     pdf.setStrokeColorRGB(0.84, 0.86, 0.89)
     pdf.setLineWidth(0.5)
     pdf.setFont("Helvetica", 14)
-    for tick in log_ticks(min_x, max_x):
-        x = x_pos(tick)
+    for tick in ln_ticks(min_x, max_x, 8):
+        x = linear_scale(tick, min_x, max_x, left, left + plot_width)
         pdf.line(x, frame_bottom, x, frame_top)
         pdf.setFillColorRGB(0.29, 0.31, 0.34)
-        pdf.drawCentredString(x, frame_bottom - 23, format_usd(tick))
-    for tick in y_ticks(min_y):
-        tick_y = y_pos(tick)
+        pdf.drawCentredString(x, frame_bottom - 23, format_ln(tick))
+    for tick in ln_ticks(min_y, max_y, 8):
+        tick_y = linear_scale(tick, min_y, max_y, frame_bottom, frame_top)
         pdf.line(left, tick_y, left + plot_width, tick_y)
         pdf.setFillColorRGB(0.29, 0.31, 0.34)
-        pdf.drawRightString(left - 13, tick_y - 5, format_share(tick))
+        pdf.drawRightString(left - 13, tick_y - 5, format_ln(tick))
 
     pdf.setStrokeColorRGB(0.48, 0.52, 0.56)
     pdf.rect(left, frame_bottom, plot_width, plot_height, stroke=1, fill=0)
@@ -716,11 +735,11 @@ def draw_pdf_page(pdf: canvas.Canvas, spec: CCDFSpec, page_width: float, page_he
 
     pdf.setFillColorRGB(0.18, 0.19, 0.21)
     pdf.setFont("Helvetica", 18)
-    pdf.drawCentredString(left + plot_width / 2, 62, "Lower bracket threshold (2026 USD, log scale)")
+    pdf.drawCentredString(left + plot_width / 2, 62, "ln(lower bracket threshold in 2026 USD)")
     pdf.saveState()
     pdf.translate(34, frame_bottom + plot_height / 2)
     pdf.rotate(90)
-    pdf.drawCentredString(0, 0, "P(X >= x), log scale")
+    pdf.drawCentredString(0, 0, "ln P(X >= x)")
     pdf.restoreState()
 
     pdf.setFillColorRGB(0.29, 0.31, 0.34)
@@ -765,28 +784,28 @@ def draw_ccdf_panel(
     frame_top = y + height - 44
     plot_width = right - left
     plot_height = frame_top - frame_bottom
-    min_x, max_x, min_y = plot_bounds(spec.points)
+    min_x, max_x, min_y, max_y = plot_bounds(spec.points)
     plotted = [point for point in spec.points if point.included_in_log_plot and point.lower_limit_usd_2026]
 
     def x_pos(value: float) -> float:
-        return log_scale(value, min_x, max_x, left, right)
+        return linear_scale(math.log(value), min_x, max_x, left, right)
 
     def y_pos(value: float) -> float:
-        return log_scale(value, min_y, 1, frame_bottom, frame_top)
+        return linear_scale(math.log(value), min_y, max_y, frame_bottom, frame_top)
 
     pdf.setStrokeColorRGB(0.85, 0.87, 0.90)
     pdf.setLineWidth(0.35)
     pdf.setFont("Helvetica", 5.5)
-    for tick in limited_ticks(log_ticks(min_x, max_x), 5):
-        tick_x = x_pos(tick)
+    for tick in limited_ticks(ln_ticks(min_x, max_x, 6), 5):
+        tick_x = linear_scale(tick, min_x, max_x, left, right)
         pdf.line(tick_x, frame_bottom, tick_x, frame_top)
         pdf.setFillColorRGB(0.29, 0.31, 0.34)
-        pdf.drawCentredString(tick_x, frame_bottom - 8, format_usd(tick))
-    for tick in limited_ticks(y_ticks(min_y), 6):
-        tick_y = y_pos(tick)
+        pdf.drawCentredString(tick_x, frame_bottom - 8, format_ln(tick))
+    for tick in limited_ticks(ln_ticks(min_y, max_y, 6), 6):
+        tick_y = linear_scale(tick, min_y, max_y, frame_bottom, frame_top)
         pdf.line(left, tick_y, right, tick_y)
         pdf.setFillColorRGB(0.29, 0.31, 0.34)
-        pdf.drawRightString(left - 4, tick_y - 2, format_share(tick))
+        pdf.drawRightString(left - 4, tick_y - 2, format_ln(tick))
 
     pdf.setStrokeColorRGB(0.48, 0.52, 0.56)
     pdf.rect(left, frame_bottom, plot_width, plot_height, stroke=1, fill=0)
@@ -809,11 +828,11 @@ def draw_ccdf_panel(
 
     pdf.setFillColorRGB(0.18, 0.19, 0.21)
     pdf.setFont("Helvetica", 6.4)
-    pdf.drawCentredString(left + plot_width / 2, y + 9, "Lower threshold, 2026 USD (log)")
+    pdf.drawCentredString(left + plot_width / 2, y + 9, "ln(lower threshold, 2026 USD)")
     pdf.saveState()
     pdf.translate(x + 8, frame_bottom + plot_height / 2)
     pdf.rotate(90)
-    pdf.drawCentredString(0, 0, "P(X >= x), log")
+    pdf.drawCentredString(0, 0, "ln P(X >= x)")
     pdf.restoreState()
 
 
@@ -906,6 +925,8 @@ def point_rows(specs: list[CCDFSpec]) -> list[dict[str, str]]:
     rows: list[dict[str, str]] = []
     for spec in specs:
         for point in spec.points:
+            ln_lower = ln_or_none(point.lower_limit_usd_2026)
+            ln_share = ln_or_none(point.ccdf_share)
             rows.append(
                 {
                     "ccdf_id": spec.ccdf_id,
@@ -920,11 +941,13 @@ def point_rows(specs: list[CCDFSpec]) -> list[dict[str, str]]:
                     "lower_limit_field": point.lower_limit_field,
                     "lower_limit_original": point.lower_limit_original,
                     "lower_limit_usd_2026": "" if point.lower_limit_usd_2026 is None else f"{point.lower_limit_usd_2026:.6f}",
+                    "ln_lower_limit_usd_2026": "" if ln_lower is None else f"{ln_lower:.12f}",
                     "frequency_field": spec.frequency_field,
                     "frequency_count": f"{point.frequency_count:.6f}",
                     "cumulative_count_ge_lower": f"{point.cumulative_count:.6f}",
                     "total_count": f"{point.total_count:.6f}",
                     "ccdf_share": f"{point.ccdf_share:.12f}",
+                    "ln_ccdf_share": "" if ln_share is None else f"{ln_share:.12f}",
                     "included_in_log_plot": "1" if point.included_in_log_plot else "0",
                     "conversion_status": point.conversion_status,
                 }
