@@ -60,6 +60,12 @@ Build Lorenz curves for the strict liquid-income compatible bracket series, usin
 python scripts/build_irpf_lorenz.py
 ```
 
+Build grouped Gini estimates and the Gini time-series figure from the generated Lorenz curves:
+
+```powershell
+python scripts/build_irpf_gini_series.py
+```
+
 Build the raw PDF source manifest from the local research workspace:
 
 ```powershell
