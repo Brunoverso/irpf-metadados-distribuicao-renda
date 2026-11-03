@@ -19,7 +19,7 @@ The research is developed in the context of econophysics and income-distribution
 
 The primary empirical objects are grouped IRPF distributions transcribed from official statistical yearbooks, fiscal yearbooks, statistical bulletins, tax-administration reports, and modern *Grandes Numeros do IRPF* publications. Original tables are heterogeneous: calendar and tax-return years differ, currencies change, monetary units vary, geographic coverage is not always national, and the ordering variable may be net, gross, taxable, or total income.
 
-The repository therefore preserves both the published values and their provenance. Monetary conversions to nominal U.S. dollars and 2025 U.S. dollars are stored as derived tables; the original transcriptions remain unchanged. Strict net-income-compatible subsets are published separately from all-available-income-concept analyses.
+The repository therefore preserves both the published values and their provenance. Monetary conversions to nominal U.S. dollars and 2024 U.S. dollars are stored as derived tables; the original transcriptions remain unchanged. Strict net-income-compatible subsets are published separately from all-available-income-concept analyses.
 
 ## Scientific pipeline
 

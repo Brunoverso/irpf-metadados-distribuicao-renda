@@ -3,7 +3,7 @@
 This directory contains the source and monetary metadata used throughout the pipeline.
 
 - `irpf_distribution_source_metadata_yearly.csv`: one row per calendar year from 1927 through 2024, including project coverage, Souza Table 4 coverage, geographic scope, income concept, bibliographic reference, public link, local source, page, table, and methodological notes.
-- `usd_2025_conversion_factors.csv`: annual exchange-rate and U.S. CPI factors, method identifiers, source series, target-year multiplier, and data-availability status.
+- `usd_2024_conversion_factors.csv`: annual exchange-rate and U.S. CPI factors, method identifiers, source series, target-year multiplier, and data-availability status.
 
 The yearly source inventory is the documentary source of truth. It distinguishes national data, regional data, alternative income concepts, and unresolved gaps. Stage 00 validates this inventory and generates the compact metadata reference table.
 

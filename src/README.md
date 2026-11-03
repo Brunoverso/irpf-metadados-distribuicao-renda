@@ -15,7 +15,7 @@ The `src` directory contains the canonical scientific workflow. Its stage organi
 
 ## Statistical analysis
 
-The analysis operates on grouped distributions. Histograms preserve published bracket frequencies. CCDFs use published lower bracket thresholds converted to 2025 U.S. dollars when conversion inputs are available. Lorenz coordinates are built from cumulative population and income shares; plots use square frames with identical axis scales.
+The analysis operates on grouped distributions. Histograms preserve published bracket frequencies. CCDFs use published lower bracket thresholds converted to 2024 U.S. dollars when conversion inputs are available. Lorenz coordinates are built from cumulative population and income shares; plots use square frames with identical axis scales.
 
 Inequality outputs include the Gini coefficient, Zanardi asymmetry index, Kolkata index, Pietra index, and area under the Lorenz curve. Primary estimates use straight segments between published cumulative Lorenz points. Shape-preserving cubic interpolation is retained as a sensitivity representation where applicable; it does not replace the published points.
 

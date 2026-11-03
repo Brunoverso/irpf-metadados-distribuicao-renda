@@ -10,7 +10,7 @@ This directory contains the analysis-ready tables generated from the refined tra
 
 ## Monetary conversions
 
-- `irpf_distribution_bracket_values_usd_2025.csv` and `irpf_distribution_total_values_usd_2025.csv` preserve nominal source values and add nominal U.S. dollar and 2025 U.S. dollar equivalents.
+- `irpf_distribution_bracket_values_usd_2024.csv` and `irpf_distribution_total_values_usd_2024.csv` preserve nominal source values and add nominal U.S. dollar and 2024 U.S. dollar equivalents.
 - Every converted row records its exchange-rate source, CPI source, method, target year, and conversion status.
 - Rows lacking a defensible exchange-rate input remain present and are marked as unavailable rather than imputed.
 

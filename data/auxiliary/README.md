@@ -1,6 +1,6 @@
 # Auxiliary series
 
-This directory stores external macroeconomic inputs used to convert source monetary values into nominal U.S. dollars and 2025 U.S. dollars.
+This directory stores external macroeconomic inputs used to convert source monetary values into nominal U.S. dollars and 2024 U.S. dollars.
 
 - `bcb_sgs_3694_usd_exchange_annual.csv`: Banco Central do Brasil annual period-average U.S. dollar selling rate.
 - `bcb_sgs_3692_usd_exchange_end_period_annual.csv`: annual end-of-period rate retained as a documented fallback.

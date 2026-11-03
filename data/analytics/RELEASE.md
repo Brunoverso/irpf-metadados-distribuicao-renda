@@ -1,5 +1,9 @@
 # Archival release
 
+## Version 0.1.1 correction
+
+Version 0.1.1 corrects the common purchasing-power year used by the monetary conversion workflow from 2025 to 2024. Original source transcriptions are unchanged. The corrected release regenerates conversion factors, derived monetary tables, compatible subsets, CCDF coordinates, figures, manifests, publication assets, and checksums in 2024 U.S. dollars.
+
 ## Planned Zenodo package
 
 The versioned research-data release should contain:

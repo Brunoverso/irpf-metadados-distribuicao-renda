@@ -25,4 +25,4 @@ The strict liquid-income-compatible subset is intentionally narrower than the al
 
 ## Auxiliary series
 
-The conversion workflow uses Banco Central do Brasil exchange-rate series and U.S. Consumer Price Index series distributed by FRED. Conversion factors express monetary values in nominal U.S. dollars and in 2025 U.S. dollars. The 2025 target matches the endpoint chosen for this research; no 2026 inflation update is applied.
+The conversion workflow uses Banco Central do Brasil exchange-rate series and U.S. Consumer Price Index series distributed by FRED. Conversion factors express monetary values in nominal U.S. dollars and in 2024 U.S. dollars. The 2024 target is the common purchasing-power year adopted for this research.

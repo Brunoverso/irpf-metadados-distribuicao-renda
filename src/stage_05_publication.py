@@ -13,7 +13,7 @@ TABLES_PAPER = ROOT / "assets" / "tables_paper"
 
 FIGURES = {
     FIGURES_ANALYSIS / "histograms" / "irpf_distribution_histograms_grid.pdf": "figure_01_histograms.pdf",
-    FIGURES_ANALYSIS / "ccdfs" / "irpf_distribution_ccdfs_ln_usd_2025_zero_floor.pdf": "figure_02_ccdfs.pdf",
+    FIGURES_ANALYSIS / "ccdfs" / "irpf_distribution_ccdfs_ln_usd_2024_zero_floor.pdf": "figure_02_ccdfs.pdf",
     FIGURES_ANALYSIS / "lorenz" / "irpf_distribution_lorenz_curves.pdf": "figure_03_lorenz_curves.pdf",
     FIGURES_ANALYSIS / "gini" / "irpf_gini_all_available_income_concepts.pdf": "figure_04_gini_series.pdf",
     FIGURES_ANALYSIS / "inequality" / "irpf_inequality_indices_all_available_income_concepts_one_page.pdf": "figure_05_inequality_indices.pdf",

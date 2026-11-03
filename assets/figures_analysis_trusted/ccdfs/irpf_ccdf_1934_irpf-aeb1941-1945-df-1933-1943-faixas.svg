@@ -42,20 +42,20 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
 <line x1="180" y1="180.0" x2="1710" y2="180.0" class="grid"/>
 <text x="162.0" y="189.0" class="tick" text-anchor="end">0</text>
 <rect x="180" y="180" width="1530" height="880" class="frame"/>
-<path d="M 211.2,180.0 L 406.6,263.8 L 561.7,328.8 L 826.8,454.5 L 981.9,537.5 L 1092.0,594.5 L 1177.3,644.8 L 1287.4,715.8 L 1372.7,764.9 L 1442.4,801.4 L 1552.5,862.3 L 1637.8,951.8" class="line"/>
-<circle class="point" cx="211.2" cy="180.0" r="7"><title>De mais de 12 a 20: 12.059 (100%) &gt;= US$ 24k; plotted x = US$ 24k; ln x = 10.0816; ln P = 0.0000</title></circle>
-<circle class="point" cx="406.6" cy="263.8" r="7"><title>De mais de 20 a 30: 6.193 (51%) &gt;= US$ 40k; plotted x = US$ 40k; ln x = 10.5925; ln P = -0.6664</title></circle>
-<circle class="point" cx="561.7" cy="328.8" r="7"><title>De mais de 30 a 60: 3.692 (31%) &gt;= US$ 60k; plotted x = US$ 60k; ln x = 10.9979; ln P = -1.1836</title></circle>
-<circle class="point" cx="826.8" cy="454.5" r="7"><title>De mais de 60 a 90: 1.358 (11%) &gt;= US$ 120k; plotted x = US$ 120k; ln x = 11.6911; ln P = -2.1838</title></circle>
-<circle class="point" cx="981.9" cy="537.5" r="7"><title>De mais de 90 a 120: 702 (5.8%) &gt;= US$ 179k; plotted x = US$ 179k; ln x = 12.0965; ln P = -2.8436</title></circle>
-<circle class="point" cx="1092.0" cy="594.5" r="7"><title>De mais de 120 a 150: 446 (3.7%) &gt;= US$ 239k; plotted x = US$ 239k; ln x = 12.3842; ln P = -3.2972</title></circle>
-<circle class="point" cx="1177.3" cy="644.8" r="7"><title>De mais de 150 a 200: 299 (2.5%) &gt;= US$ 299k; plotted x = US$ 299k; ln x = 12.6074; ln P = -3.6971</title></circle>
-<circle class="point" cx="1287.4" cy="715.8" r="7"><title>De mais de 200 a 250: 170 (1.4%) &gt;= US$ 398k; plotted x = US$ 398k; ln x = 12.8951; ln P = -4.2618</title></circle>
-<circle class="point" cx="1372.7" cy="764.9" r="7"><title>De mais de 250 a 300: 115 (0.95%) &gt;= US$ 498k; plotted x = US$ 498k; ln x = 13.1182; ln P = -4.6526</title></circle>
-<circle class="point" cx="1442.4" cy="801.4" r="7"><title>De mais de 300 a 400: 86 (0.71%) &gt;= US$ 598k; plotted x = US$ 598k; ln x = 13.3005; ln P = -4.9432</title></circle>
-<circle class="point" cx="1552.5" cy="862.3" r="7"><title>De mais de 400 a 500: 53 (0.44%) &gt;= US$ 797k; plotted x = US$ 797k; ln x = 13.5882; ln P = -5.4273</title></circle>
-<circle class="point" cx="1637.8" cy="951.8" r="7"><title>Mais de 500: 26 (0.22%) &gt;= US$ 996k; plotted x = US$ 996k; ln x = 13.8113; ln P = -6.1395</title></circle>
-<text x="945.0" y="1165.0" class="axis" text-anchor="middle">ln(plotted lower bracket threshold in 2025 USD)</text>
+<path d="M 201.3,180.0 L 396.7,263.8 L 551.8,328.8 L 816.9,454.5 L 972.0,537.5 L 1082.0,594.5 L 1167.4,644.8 L 1277.4,715.8 L 1362.8,764.9 L 1432.5,801.4 L 1542.6,862.3 L 1627.9,951.8" class="line"/>
+<circle class="point" cx="201.3" cy="180.0" r="7"><title>De mais de 12 a 20: 12.059 (100%) &gt;= US$ 23k; plotted x = US$ 23k; ln x = 10.0557; ln P = 0.0000</title></circle>
+<circle class="point" cx="396.7" cy="263.8" r="7"><title>De mais de 20 a 30: 6.193 (51%) &gt;= US$ 39k; plotted x = US$ 39k; ln x = 10.5665; ln P = -0.6664</title></circle>
+<circle class="point" cx="551.8" cy="328.8" r="7"><title>De mais de 30 a 60: 3.692 (31%) &gt;= US$ 58k; plotted x = US$ 58k; ln x = 10.9720; ln P = -1.1836</title></circle>
+<circle class="point" cx="816.9" cy="454.5" r="7"><title>De mais de 60 a 90: 1.358 (11%) &gt;= US$ 116k; plotted x = US$ 116k; ln x = 11.6651; ln P = -2.1838</title></circle>
+<circle class="point" cx="972.0" cy="537.5" r="7"><title>De mais de 90 a 120: 702 (5.8%) &gt;= US$ 175k; plotted x = US$ 175k; ln x = 12.0706; ln P = -2.8436</title></circle>
+<circle class="point" cx="1082.0" cy="594.5" r="7"><title>De mais de 120 a 150: 446 (3.7%) &gt;= US$ 233k; plotted x = US$ 233k; ln x = 12.3583; ln P = -3.2972</title></circle>
+<circle class="point" cx="1167.4" cy="644.8" r="7"><title>De mais de 150 a 200: 299 (2.5%) &gt;= US$ 291k; plotted x = US$ 291k; ln x = 12.5814; ln P = -3.6971</title></circle>
+<circle class="point" cx="1277.4" cy="715.8" r="7"><title>De mais de 200 a 250: 170 (1.4%) &gt;= US$ 388k; plotted x = US$ 388k; ln x = 12.8691; ln P = -4.2618</title></circle>
+<circle class="point" cx="1362.8" cy="764.9" r="7"><title>De mais de 250 a 300: 115 (0.95%) &gt;= US$ 485k; plotted x = US$ 485k; ln x = 13.0922; ln P = -4.6526</title></circle>
+<circle class="point" cx="1432.5" cy="801.4" r="7"><title>De mais de 300 a 400: 86 (0.71%) &gt;= US$ 582k; plotted x = US$ 582k; ln x = 13.2745; ln P = -4.9432</title></circle>
+<circle class="point" cx="1542.6" cy="862.3" r="7"><title>De mais de 400 a 500: 53 (0.44%) &gt;= US$ 776k; plotted x = US$ 776k; ln x = 13.5622; ln P = -5.4273</title></circle>
+<circle class="point" cx="1627.9" cy="951.8" r="7"><title>Mais de 500: 26 (0.22%) &gt;= US$ 970k; plotted x = US$ 970k; ln x = 13.7854; ln P = -6.1395</title></circle>
+<text x="945.0" y="1165.0" class="axis" text-anchor="middle">ln(plotted lower bracket threshold in 2024 USD)</text>
 <text class="axis" transform="translate(56,620.0) rotate(-90)" text-anchor="middle">ln P(X &gt;= x)</text>
 <text x="50.0" y="1218.0" class="note">Endnote [4] is listed in the PDF endnotes and manifest.</text>
 </svg>

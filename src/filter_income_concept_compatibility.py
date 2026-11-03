@@ -12,8 +12,8 @@ DEFAULT_COMPATIBLE = ROOT / "data" / "trusted" / "irpf_distribution_renda_liquid
 DEFAULT_EXCLUDED = ROOT / "data" / "trusted" / "irpf_distribution_renda_liquida_excluded_years.csv"
 DEFAULT_BRACKETS = ROOT / "data" / "trusted" / "irpf_distribution_brackets_all_sources.csv"
 DEFAULT_TOTALS = ROOT / "data" / "trusted" / "irpf_distribution_totals_all_sources.csv"
-DEFAULT_BRACKET_VALUES = ROOT / "data" / "trusted" / "irpf_distribution_bracket_values_usd_2025.csv"
-DEFAULT_TOTAL_VALUES = ROOT / "data" / "trusted" / "irpf_distribution_total_values_usd_2025.csv"
+DEFAULT_BRACKET_VALUES = ROOT / "data" / "trusted" / "irpf_distribution_bracket_values_usd_2024.csv"
+DEFAULT_TOTAL_VALUES = ROOT / "data" / "trusted" / "irpf_distribution_total_values_usd_2024.csv"
 DEFAULT_COMPATIBLE_BRACKETS = (
     ROOT / "data" / "trusted" / "irpf_distribution_brackets_renda_liquida_compatible.csv"
 )
@@ -21,10 +21,10 @@ DEFAULT_COMPATIBLE_TOTALS = (
     ROOT / "data" / "trusted" / "irpf_distribution_totals_renda_liquida_compatible.csv"
 )
 DEFAULT_COMPATIBLE_BRACKET_VALUES = (
-    ROOT / "data" / "trusted" / "irpf_distribution_bracket_values_usd_2025_renda_liquida_compatible.csv"
+    ROOT / "data" / "trusted" / "irpf_distribution_bracket_values_usd_2024_renda_liquida_compatible.csv"
 )
 DEFAULT_COMPATIBLE_TOTAL_VALUES = (
-    ROOT / "data" / "trusted" / "irpf_distribution_total_values_usd_2025_renda_liquida_compatible.csv"
+    ROOT / "data" / "trusted" / "irpf_distribution_total_values_usd_2024_renda_liquida_compatible.csv"
 )
 
 COMPATIBLE_FIELDS = [
