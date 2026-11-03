@@ -49,17 +49,25 @@ def write_schema(dataset_name: str, frame: pd.DataFrame, source: Path, output: P
                 "n_unique": int(series.nunique(dropna=False)),
             }
         )
-    pd.DataFrame(rows).to_csv(output, index=False)
+    pd.DataFrame(rows).to_csv(output, index=False, lineterminator="\n")
 
 
 def build_dataset_metadata(records: list[dict[str, object]]) -> None:
-    pd.DataFrame(records).to_csv(ANALYTICS_DIR / "irpf_datasets_metadata.csv", index=False)
+    pd.DataFrame(records).to_csv(
+        ANALYTICS_DIR / "irpf_datasets_metadata.csv",
+        index=False,
+        lineterminator="\n",
+    )
 
 
 def build_annual_metadata() -> None:
     source = METADATA_DIR / "irpf_distribution_source_metadata_yearly.csv"
     frame = read_semicolon_csv(source)
-    frame.to_csv(ANALYTICS_DIR / "irpf_annual_metadata.csv", index=False)
+    frame.to_csv(
+        ANALYTICS_DIR / "irpf_annual_metadata.csv",
+        index=False,
+        lineterminator="\n",
+    )
 
 
 def main() -> None:
