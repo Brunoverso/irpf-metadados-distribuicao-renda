@@ -12,7 +12,7 @@ The research is developed in the context of econophysics and income-distribution
 
 | Researcher | Affiliation | Contact | ORCID |
 | --- | --- | --- | --- |
-| Bruno Freitas Lima | Graduate Program in Applied Physics, Federal University of Rio de Janeiro, Rio de Janeiro, Brazil | Institutional email pending | Pending |
+| Bruno Freitas Lima | Graduate Program in Applied Physics, Federal University of Rio de Janeiro, Rio de Janeiro, Brazil | Institutional email pending | [0009-0003-4053-0807](https://orcid.org/0009-0003-4053-0807) |
 | Marcelo Byrro Ribeiro | Physics Institute, Federal University of Rio de Janeiro, Rio de Janeiro, Brazil | [mbr@if.ufrj.br](mailto:mbr@if.ufrj.br) | [0000-0002-6919-2624](https://orcid.org/0000-0002-6919-2624) |
 
 ## Scientific scope
@@ -82,6 +82,6 @@ Graduate Program in Applied Physics
 Federal University of Rio de Janeiro, Brazil
 
 - **Email:** institutional address pending
-- **ORCID:** pending
+- **ORCID:** [0009-0003-4053-0807](https://orcid.org/0009-0003-4053-0807)
 - **Lattes:** pending
 - **GitHub:** [Brunoverso](https://github.com/Brunoverso)
