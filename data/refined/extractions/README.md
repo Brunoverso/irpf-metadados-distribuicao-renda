@@ -7,5 +7,5 @@ The files preserve the source-specific columns produced during transcription, va
 Regenerate this folder from the local research workspace with:
 
 ```powershell
-python scripts/build_data_package.py
+python src/build_data_package.py
 ```

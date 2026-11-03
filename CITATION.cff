@@ -1,11 +1,23 @@
 cff-version: 1.2.0
-message: "If you use this repository, please cite it. A DOI-based citation will be added after the Zenodo release."
-title: "Historical IRPF Distribution Source Metadata for Brazil"
+message: "If you use this dataset or its software workflow, please cite this repository. A DOI will be added after the Zenodo release."
+title: "Historical Brazilian Personal Income Tax Distribution Research"
 type: dataset
 authors:
-  - family-names: Lima
-    given-names: Bruno Freitas
-    affiliation: "Federal University of Rio de Janeiro (UFRJ), Graduate Program in Applied Physics"
+  - family-names: "Lima"
+    given-names: "Bruno Freitas"
+    affiliation: "Graduate Program in Applied Physics, Federal University of Rio de Janeiro"
+  - family-names: "Ribeiro"
+    given-names: "Marcelo Byrro"
+    affiliation: "Physics Institute, Federal University of Rio de Janeiro"
+    orcid: "https://orcid.org/0000-0002-6919-2624"
 repository-code: "https://github.com/Brunoverso/irpf-metadados-distribuicao-renda"
 version: "0.1.0"
-date-released: "2026-09-24"
+date-released: "2026-11-03"
+license: MIT
+keywords:
+  - "Brazil"
+  - "income distribution"
+  - "personal income tax"
+  - "IRPF"
+  - "econophysics"
+  - "historical statistics"

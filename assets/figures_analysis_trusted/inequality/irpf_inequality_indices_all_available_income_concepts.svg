@@ -1,0 +1,1262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1600" viewBox="0 0 2400 1600">
+<style>
+.title{font:700 45px Arial,sans-serif;fill:#25292e}
+.subtitle{font:28px Arial,sans-serif;fill:#4b5158}
+.panel-title{font:700 25px Arial,sans-serif;fill:#25292e}
+.axis{font:21px Arial,sans-serif;fill:#30343a}
+.tick{font:17px Arial,sans-serif;fill:#4a4f55}
+.small{font:18px Arial,sans-serif;fill:#4a4f55}
+.legend-title{font:700 27px Arial,sans-serif;fill:#25292e}
+.grid-major{stroke:#cbd2da;stroke-width:1;stroke-dasharray:4 5}
+.grid-minor{stroke:#e7eaee;stroke-width:0.7;stroke-dasharray:2 7}
+.frame{stroke:#7f8790;stroke-width:1.2;fill:none}
+</style>
+<rect x="0" y="0" width="2400" height="1600" fill="#ffffff"/>
+<text x="70.0" y="70.0" class="title">IRPF inequality indices - all available income concepts</text>
+<text x="70.0" y="118.0" class="subtitle">Grouped estimates from published brackets. Income-concept changes are methodological breaks.</text>
+<text x="78.0" y="221.0" class="panel-title">Gini coefficient [1]</text>
+<line x1="158.0" y1="248.0" x2="158.0" y2="742.0" class="grid-major"/>
+<text x="156.0" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 156.0 770.0)">1925</text>
+<line x1="163.9" y1="248.0" x2="163.9" y2="742.0" class="grid-minor"/>
+<line x1="169.8" y1="248.0" x2="169.8" y2="742.0" class="grid-minor"/>
+<line x1="175.7" y1="248.0" x2="175.7" y2="742.0" class="grid-minor"/>
+<line x1="181.7" y1="248.0" x2="181.7" y2="742.0" class="grid-minor"/>
+<line x1="187.6" y1="248.0" x2="187.6" y2="742.0" class="grid-major"/>
+<text x="185.6" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 185.6 770.0)">1930</text>
+<line x1="193.5" y1="248.0" x2="193.5" y2="742.0" class="grid-minor"/>
+<line x1="199.4" y1="248.0" x2="199.4" y2="742.0" class="grid-minor"/>
+<line x1="205.3" y1="248.0" x2="205.3" y2="742.0" class="grid-minor"/>
+<line x1="211.2" y1="248.0" x2="211.2" y2="742.0" class="grid-minor"/>
+<line x1="217.1" y1="248.0" x2="217.1" y2="742.0" class="grid-major"/>
+<text x="215.1" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 215.1 770.0)">1935</text>
+<line x1="223.1" y1="248.0" x2="223.1" y2="742.0" class="grid-minor"/>
+<line x1="229.0" y1="248.0" x2="229.0" y2="742.0" class="grid-minor"/>
+<line x1="234.9" y1="248.0" x2="234.9" y2="742.0" class="grid-minor"/>
+<line x1="240.8" y1="248.0" x2="240.8" y2="742.0" class="grid-minor"/>
+<line x1="246.7" y1="248.0" x2="246.7" y2="742.0" class="grid-major"/>
+<text x="244.7" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 244.7 770.0)">1940</text>
+<line x1="252.6" y1="248.0" x2="252.6" y2="742.0" class="grid-minor"/>
+<line x1="258.5" y1="248.0" x2="258.5" y2="742.0" class="grid-minor"/>
+<line x1="264.5" y1="248.0" x2="264.5" y2="742.0" class="grid-minor"/>
+<line x1="270.4" y1="248.0" x2="270.4" y2="742.0" class="grid-minor"/>
+<line x1="276.3" y1="248.0" x2="276.3" y2="742.0" class="grid-major"/>
+<text x="274.3" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 274.3 770.0)">1945</text>
+<line x1="282.2" y1="248.0" x2="282.2" y2="742.0" class="grid-minor"/>
+<line x1="288.1" y1="248.0" x2="288.1" y2="742.0" class="grid-minor"/>
+<line x1="294.0" y1="248.0" x2="294.0" y2="742.0" class="grid-minor"/>
+<line x1="299.9" y1="248.0" x2="299.9" y2="742.0" class="grid-minor"/>
+<line x1="305.9" y1="248.0" x2="305.9" y2="742.0" class="grid-major"/>
+<text x="303.9" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 303.9 770.0)">1950</text>
+<line x1="311.8" y1="248.0" x2="311.8" y2="742.0" class="grid-minor"/>
+<line x1="317.7" y1="248.0" x2="317.7" y2="742.0" class="grid-minor"/>
+<line x1="323.6" y1="248.0" x2="323.6" y2="742.0" class="grid-minor"/>
+<line x1="329.5" y1="248.0" x2="329.5" y2="742.0" class="grid-minor"/>
+<line x1="335.4" y1="248.0" x2="335.4" y2="742.0" class="grid-major"/>
+<text x="333.4" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 333.4 770.0)">1955</text>
+<line x1="341.3" y1="248.0" x2="341.3" y2="742.0" class="grid-minor"/>
+<line x1="347.3" y1="248.0" x2="347.3" y2="742.0" class="grid-minor"/>
+<line x1="353.2" y1="248.0" x2="353.2" y2="742.0" class="grid-minor"/>
+<line x1="359.1" y1="248.0" x2="359.1" y2="742.0" class="grid-minor"/>
+<line x1="365.0" y1="248.0" x2="365.0" y2="742.0" class="grid-major"/>
+<text x="363.0" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 363.0 770.0)">1960</text>
+<line x1="370.9" y1="248.0" x2="370.9" y2="742.0" class="grid-minor"/>
+<line x1="376.8" y1="248.0" x2="376.8" y2="742.0" class="grid-minor"/>
+<line x1="382.7" y1="248.0" x2="382.7" y2="742.0" class="grid-minor"/>
+<line x1="388.7" y1="248.0" x2="388.7" y2="742.0" class="grid-minor"/>
+<line x1="394.6" y1="248.0" x2="394.6" y2="742.0" class="grid-major"/>
+<text x="392.6" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 392.6 770.0)">1965</text>
+<line x1="400.5" y1="248.0" x2="400.5" y2="742.0" class="grid-minor"/>
+<line x1="406.4" y1="248.0" x2="406.4" y2="742.0" class="grid-minor"/>
+<line x1="412.3" y1="248.0" x2="412.3" y2="742.0" class="grid-minor"/>
+<line x1="418.2" y1="248.0" x2="418.2" y2="742.0" class="grid-minor"/>
+<line x1="424.1" y1="248.0" x2="424.1" y2="742.0" class="grid-major"/>
+<text x="422.1" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 422.1 770.0)">1970</text>
+<line x1="430.1" y1="248.0" x2="430.1" y2="742.0" class="grid-minor"/>
+<line x1="436.0" y1="248.0" x2="436.0" y2="742.0" class="grid-minor"/>
+<line x1="441.9" y1="248.0" x2="441.9" y2="742.0" class="grid-minor"/>
+<line x1="447.8" y1="248.0" x2="447.8" y2="742.0" class="grid-minor"/>
+<line x1="453.7" y1="248.0" x2="453.7" y2="742.0" class="grid-major"/>
+<text x="451.7" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 451.7 770.0)">1975</text>
+<line x1="459.6" y1="248.0" x2="459.6" y2="742.0" class="grid-minor"/>
+<line x1="465.5" y1="248.0" x2="465.5" y2="742.0" class="grid-minor"/>
+<line x1="471.5" y1="248.0" x2="471.5" y2="742.0" class="grid-minor"/>
+<line x1="477.4" y1="248.0" x2="477.4" y2="742.0" class="grid-minor"/>
+<line x1="483.3" y1="248.0" x2="483.3" y2="742.0" class="grid-major"/>
+<text x="481.3" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 481.3 770.0)">1980</text>
+<line x1="489.2" y1="248.0" x2="489.2" y2="742.0" class="grid-minor"/>
+<line x1="495.1" y1="248.0" x2="495.1" y2="742.0" class="grid-minor"/>
+<line x1="501.0" y1="248.0" x2="501.0" y2="742.0" class="grid-minor"/>
+<line x1="506.9" y1="248.0" x2="506.9" y2="742.0" class="grid-minor"/>
+<line x1="512.9" y1="248.0" x2="512.9" y2="742.0" class="grid-major"/>
+<text x="510.9" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 510.9 770.0)">1985</text>
+<line x1="518.8" y1="248.0" x2="518.8" y2="742.0" class="grid-minor"/>
+<line x1="524.7" y1="248.0" x2="524.7" y2="742.0" class="grid-minor"/>
+<line x1="530.6" y1="248.0" x2="530.6" y2="742.0" class="grid-minor"/>
+<line x1="536.5" y1="248.0" x2="536.5" y2="742.0" class="grid-minor"/>
+<line x1="542.4" y1="248.0" x2="542.4" y2="742.0" class="grid-major"/>
+<text x="540.4" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 540.4 770.0)">1990</text>
+<line x1="548.3" y1="248.0" x2="548.3" y2="742.0" class="grid-minor"/>
+<line x1="554.3" y1="248.0" x2="554.3" y2="742.0" class="grid-minor"/>
+<line x1="560.2" y1="248.0" x2="560.2" y2="742.0" class="grid-minor"/>
+<line x1="566.1" y1="248.0" x2="566.1" y2="742.0" class="grid-minor"/>
+<line x1="572.0" y1="248.0" x2="572.0" y2="742.0" class="grid-major"/>
+<text x="570.0" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 570.0 770.0)">1995</text>
+<line x1="577.9" y1="248.0" x2="577.9" y2="742.0" class="grid-minor"/>
+<line x1="583.8" y1="248.0" x2="583.8" y2="742.0" class="grid-minor"/>
+<line x1="589.7" y1="248.0" x2="589.7" y2="742.0" class="grid-minor"/>
+<line x1="595.7" y1="248.0" x2="595.7" y2="742.0" class="grid-minor"/>
+<line x1="601.6" y1="248.0" x2="601.6" y2="742.0" class="grid-major"/>
+<text x="599.6" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 599.6 770.0)">2000</text>
+<line x1="607.5" y1="248.0" x2="607.5" y2="742.0" class="grid-minor"/>
+<line x1="613.4" y1="248.0" x2="613.4" y2="742.0" class="grid-minor"/>
+<line x1="619.3" y1="248.0" x2="619.3" y2="742.0" class="grid-minor"/>
+<line x1="625.2" y1="248.0" x2="625.2" y2="742.0" class="grid-minor"/>
+<line x1="631.1" y1="248.0" x2="631.1" y2="742.0" class="grid-major"/>
+<text x="629.1" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 629.1 770.0)">2005</text>
+<line x1="637.1" y1="248.0" x2="637.1" y2="742.0" class="grid-minor"/>
+<line x1="643.0" y1="248.0" x2="643.0" y2="742.0" class="grid-minor"/>
+<line x1="648.9" y1="248.0" x2="648.9" y2="742.0" class="grid-minor"/>
+<line x1="654.8" y1="248.0" x2="654.8" y2="742.0" class="grid-minor"/>
+<line x1="660.7" y1="248.0" x2="660.7" y2="742.0" class="grid-major"/>
+<text x="658.7" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 658.7 770.0)">2010</text>
+<line x1="666.6" y1="248.0" x2="666.6" y2="742.0" class="grid-minor"/>
+<line x1="672.5" y1="248.0" x2="672.5" y2="742.0" class="grid-minor"/>
+<line x1="678.5" y1="248.0" x2="678.5" y2="742.0" class="grid-minor"/>
+<line x1="684.4" y1="248.0" x2="684.4" y2="742.0" class="grid-minor"/>
+<line x1="690.3" y1="248.0" x2="690.3" y2="742.0" class="grid-major"/>
+<text x="688.3" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 688.3 770.0)">2015</text>
+<line x1="696.2" y1="248.0" x2="696.2" y2="742.0" class="grid-minor"/>
+<line x1="702.1" y1="248.0" x2="702.1" y2="742.0" class="grid-minor"/>
+<line x1="708.0" y1="248.0" x2="708.0" y2="742.0" class="grid-minor"/>
+<line x1="713.9" y1="248.0" x2="713.9" y2="742.0" class="grid-minor"/>
+<line x1="719.9" y1="248.0" x2="719.9" y2="742.0" class="grid-major"/>
+<text x="717.9" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 717.9 770.0)">2020</text>
+<line x1="725.8" y1="248.0" x2="725.8" y2="742.0" class="grid-minor"/>
+<line x1="731.7" y1="248.0" x2="731.7" y2="742.0" class="grid-minor"/>
+<line x1="737.6" y1="248.0" x2="737.6" y2="742.0" class="grid-minor"/>
+<line x1="743.5" y1="248.0" x2="743.5" y2="742.0" class="grid-minor"/>
+<line x1="749.4" y1="248.0" x2="749.4" y2="742.0" class="grid-major"/>
+<text x="747.4" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 747.4 770.0)">2025</text>
+<line x1="755.3" y1="248.0" x2="755.3" y2="742.0" class="grid-minor"/>
+<line x1="761.3" y1="248.0" x2="761.3" y2="742.0" class="grid-minor"/>
+<line x1="767.2" y1="248.0" x2="767.2" y2="742.0" class="grid-minor"/>
+<line x1="773.1" y1="248.0" x2="773.1" y2="742.0" class="grid-minor"/>
+<line x1="779.0" y1="248.0" x2="779.0" y2="742.0" class="grid-major"/>
+<text x="777.0" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 777.0 770.0)">2030</text>
+<line x1="158.0" y1="742.0" x2="779.0" y2="742.0" class="grid-major"/>
+<text x="148.0" y="748.0" class="tick" text-anchor="end">0.300</text>
+<line x1="158.0" y1="687.1" x2="779.0" y2="687.1" class="grid-major"/>
+<text x="148.0" y="693.1" class="tick" text-anchor="end">0.350</text>
+<line x1="158.0" y1="632.2" x2="779.0" y2="632.2" class="grid-major"/>
+<text x="148.0" y="638.2" class="tick" text-anchor="end">0.400</text>
+<line x1="158.0" y1="577.3" x2="779.0" y2="577.3" class="grid-major"/>
+<text x="148.0" y="583.3" class="tick" text-anchor="end">0.450</text>
+<line x1="158.0" y1="522.4" x2="779.0" y2="522.4" class="grid-major"/>
+<text x="148.0" y="528.4" class="tick" text-anchor="end">0.500</text>
+<line x1="158.0" y1="467.6" x2="779.0" y2="467.6" class="grid-major"/>
+<text x="148.0" y="473.6" class="tick" text-anchor="end">0.550</text>
+<line x1="158.0" y1="412.7" x2="779.0" y2="412.7" class="grid-major"/>
+<text x="148.0" y="418.7" class="tick" text-anchor="end">0.600</text>
+<line x1="158.0" y1="357.8" x2="779.0" y2="357.8" class="grid-major"/>
+<text x="148.0" y="363.8" class="tick" text-anchor="end">0.650</text>
+<line x1="158.0" y1="302.9" x2="779.0" y2="302.9" class="grid-major"/>
+<text x="148.0" y="308.9" class="tick" text-anchor="end">0.700</text>
+<line x1="158.0" y1="248.0" x2="779.0" y2="248.0" class="grid-major"/>
+<text x="148.0" y="254.0" class="tick" text-anchor="end">0.750</text>
+<line x1="158.0" y1="714.6" x2="779.0" y2="714.6" class="grid-minor"/>
+<line x1="158.0" y1="659.7" x2="779.0" y2="659.7" class="grid-minor"/>
+<line x1="158.0" y1="604.8" x2="779.0" y2="604.8" class="grid-minor"/>
+<line x1="158.0" y1="549.9" x2="779.0" y2="549.9" class="grid-minor"/>
+<line x1="158.0" y1="495.0" x2="779.0" y2="495.0" class="grid-minor"/>
+<line x1="158.0" y1="440.1" x2="779.0" y2="440.1" class="grid-minor"/>
+<line x1="158.0" y1="385.2" x2="779.0" y2="385.2" class="grid-minor"/>
+<line x1="158.0" y1="330.3" x2="779.0" y2="330.3" class="grid-minor"/>
+<line x1="158.0" y1="275.4" x2="779.0" y2="275.4" class="grid-minor"/>
+<rect x="158.0" y="248.0" width="621.0" height="494.0" class="frame"/>
+<path d="M 441.9,293.0 M 471.5,584.1 L 477.4,587.5 L 483.3,594.9 L 489.2,606.0 L 495.1,609.7 L 501.0,615.1 L 506.9,615.4 L 512.9,602.8 L 518.8,606.7 L 524.7,596.4 L 530.6,598.7" fill="none" stroke="#bf5928" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 10"/>
+<rect x="437.4" y="288.5" width="9.0" height="9.0" fill="#bf5928"><title>1973 | Brazil | Gross income | gini = 0.709011</title></rect>
+<rect x="467.0" y="579.6" width="9.0" height="9.0" fill="#bf5928"><title>1978 | Brazil | Gross income | gini = 0.443804</title></rect>
+<rect x="472.9" y="583.0" width="9.0" height="9.0" fill="#bf5928"><title>1979 | Brazil | Gross income | gini = 0.440705</title></rect>
+<rect x="478.8" y="590.4" width="9.0" height="9.0" fill="#bf5928"><title>1980 | Brazil | Gross income | gini = 0.433971</title></rect>
+<rect x="484.7" y="601.5" width="9.0" height="9.0" fill="#bf5928"><title>1981 | Brazil | Gross income | gini = 0.423906</title></rect>
+<rect x="490.6" y="605.2" width="9.0" height="9.0" fill="#bf5928"><title>1982 | Brazil | Gross income | gini = 0.420479</title></rect>
+<rect x="496.5" y="610.6" width="9.0" height="9.0" fill="#bf5928"><title>1983 | Brazil | Gross income | gini = 0.415629</title></rect>
+<rect x="502.4" y="610.9" width="9.0" height="9.0" fill="#bf5928"><title>1984 | Brazil | Gross income | gini = 0.415293</title></rect>
+<rect x="508.4" y="598.3" width="9.0" height="9.0" fill="#bf5928"><title>1985 | Brazil | Gross income | gini = 0.426772</title></rect>
+<rect x="514.3" y="602.2" width="9.0" height="9.0" fill="#bf5928"><title>1986 | Brazil | Gross income | gini = 0.423261</title></rect>
+<rect x="520.2" y="591.9" width="9.0" height="9.0" fill="#bf5928"><title>1987 | Brazil | Gross income | gini = 0.432643</title></rect>
+<rect x="526.1" y="594.2" width="9.0" height="9.0" fill="#bf5928"><title>1988 | Brazil | Gross income | gini = 0.430575</title></rect>
+<path d="M 282.2,539.3 L 288.1,557.9 L 294.0,565.7 L 299.9,575.5 L 305.9,559.3 L 311.8,546.4 L 317.7,559.2 L 323.6,531.7 L 329.5,559.2 L 335.4,571.7 L 341.3,610.7 L 347.3,611.5 L 353.2,633.6 L 359.1,632.4 L 365.0,686.6" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 382.7,692.9 L 388.7,617.7 L 394.6,540.3" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 406.4,515.6 L 412.3,374.7 L 418.2,383.0 L 424.1,400.3 L 430.1,353.6 L 436.0,354.3" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 447.8,285.7 L 453.7,492.2 L 459.6,506.5 L 465.5,510.2" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="282.2" cy="539.3" r="4.5" fill="#2f6f9f"><title>1946 | Brazil | Declared net income | gini = 0.484620</title></circle>
+<circle cx="288.1" cy="557.9" r="4.5" fill="#2f6f9f"><title>1947 | Brazil | Declared net income | gini = 0.467670</title></circle>
+<circle cx="294.0" cy="565.7" r="4.5" fill="#2f6f9f"><title>1948 | Brazil | Declared net income | gini = 0.460575</title></circle>
+<circle cx="299.9" cy="575.5" r="4.5" fill="#2f6f9f"><title>1949 | Brazil | Declared net income | gini = 0.451656</title></circle>
+<circle cx="305.9" cy="559.3" r="4.5" fill="#2f6f9f"><title>1950 | Brazil | Declared net income | gini = 0.466436</title></circle>
+<circle cx="311.8" cy="546.4" r="4.5" fill="#2f6f9f"><title>1951 | Brazil | Declared net income | gini = 0.478179</title></circle>
+<circle cx="317.7" cy="559.2" r="4.5" fill="#2f6f9f"><title>1952 | Brazil | Declared net income | gini = 0.466529</title></circle>
+<circle cx="323.6" cy="531.7" r="4.5" fill="#2f6f9f"><title>1953 | Brazil | Declared net income | gini = 0.491545</title></circle>
+<circle cx="329.5" cy="559.2" r="4.5" fill="#2f6f9f"><title>1954 | Brazil | Declared net income | gini = 0.466487</title></circle>
+<circle cx="335.4" cy="571.7" r="4.5" fill="#2f6f9f"><title>1955 | Brazil | Declared net income | gini = 0.455086</title></circle>
+<circle cx="341.3" cy="610.7" r="4.5" fill="#2f6f9f"><title>1956 | Brazil | Declared net income | gini = 0.419561</title></circle>
+<circle cx="347.3" cy="611.5" r="4.5" fill="#2f6f9f"><title>1957 | Brazil | Declared net income | gini = 0.418871</title></circle>
+<circle cx="353.2" cy="633.6" r="4.5" fill="#2f6f9f"><title>1958 | Brazil | Declared net income | gini = 0.398763</title></circle>
+<circle cx="359.1" cy="632.4" r="4.5" fill="#2f6f9f"><title>1959 | Brazil | Declared net income | gini = 0.399874</title></circle>
+<circle cx="365.0" cy="686.6" r="4.5" fill="#2f6f9f"><title>1960 | Brazil | Net income | gini = 0.350475</title></circle>
+<circle cx="382.7" cy="692.9" r="4.5" fill="#2f6f9f"><title>1963 | Brazil | Net income | gini = 0.344689</title></circle>
+<circle cx="388.7" cy="617.7" r="4.5" fill="#2f6f9f"><title>1964 | Brazil | Net income | gini = 0.413228</title></circle>
+<circle cx="394.6" cy="540.3" r="4.5" fill="#2f6f9f"><title>1965 | Brazil | Net income | gini = 0.483762</title></circle>
+<circle cx="406.4" cy="515.6" r="4.5" fill="#2f6f9f"><title>1967 | Brazil | Net income | gini = 0.506250</title></circle>
+<circle cx="412.3" cy="374.7" r="4.5" fill="#2f6f9f"><title>1968 | Brazil | Net income | gini = 0.634570</title></circle>
+<circle cx="418.2" cy="383.0" r="4.5" fill="#2f6f9f"><title>1969 | Brazil | Net income | gini = 0.626984</title></circle>
+<circle cx="424.1" cy="400.3" r="4.5" fill="#2f6f9f"><title>1970 | Brazil | Net income | gini = 0.611273</title></circle>
+<circle cx="430.1" cy="353.6" r="4.5" fill="#2f6f9f"><title>1971 | Brazil | Net income | gini = 0.653808</title></circle>
+<circle cx="436.0" cy="354.3" r="4.5" fill="#2f6f9f"><title>1972 | Brazil | Net income | gini = 0.653187</title></circle>
+<circle cx="447.8" cy="285.7" r="4.5" fill="#2f6f9f"><title>1974 | Brazil | Net income | gini = 0.715638</title></circle>
+<circle cx="453.7" cy="492.2" r="4.5" fill="#2f6f9f"><title>1975 | Brazil | Net income | gini = 0.527516</title></circle>
+<circle cx="459.6" cy="506.5" r="4.5" fill="#2f6f9f"><title>1976 | Brazil | Net income | gini = 0.514480</title></circle>
+<circle cx="465.5" cy="510.2" r="4.5" fill="#2f6f9f"><title>1977 | Brazil | Net income | gini = 0.511142</title></circle>
+<path d="M 577.9,547.6 L 583.8,547.5 L 589.7,543.4" fill="none" stroke="#735fac" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 8 3 8"/>
+<path d="M 601.6,501.9 M 613.4,514.5" fill="none" stroke="#735fac" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 8 3 8"/>
+<polygon points="577.9,543.1 582.4,547.6 577.9,552.1 573.4,547.6" fill="#735fac"><title>1996 | Brazil | Taxable income | gini = 0.477090</title></polygon>
+<polygon points="583.8,543.0 588.3,547.5 583.8,552.0 579.3,547.5" fill="#735fac"><title>1997 | Brazil | Taxable income | gini = 0.477149</title></polygon>
+<polygon points="589.7,538.9 594.2,543.4 589.7,547.9 585.2,543.4" fill="#735fac"><title>1998 | Brazil | Taxable income | gini = 0.480877</title></polygon>
+<polygon points="601.6,497.4 606.1,501.9 601.6,506.4 597.1,501.9" fill="#735fac"><title>2000 | Brazil | Taxable income | gini = 0.518678</title></polygon>
+<polygon points="613.4,510.0 617.9,514.5 613.4,519.0 608.9,514.5" fill="#735fac"><title>2002 | Brazil | Gross taxable income | gini = 0.507270</title></polygon>
+<path d="M 637.1,433.4 L 643.0,401.3 L 648.9,395.1 L 654.8,424.5 L 660.7,426.4 L 666.6,421.3 L 672.5,437.2 L 678.5,445.5 L 684.4,436.6 L 690.3,430.3 L 696.2,435.6 L 702.1,435.1 L 708.0,437.4 L 713.9,431.0 L 719.9,423.7 L 725.8,393.0 L 731.7,408.3 L 737.6,389.8 L 743.5,400.3" fill="none" stroke="#397f47" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"/>
+<polygon points="637.1,428.9 641.6,437.9 632.6,437.9" fill="#397f47"><title>2006 | Brazil | Total income | gini = 0.581132</title></polygon>
+<polygon points="643.0,396.8 647.5,405.8 638.5,405.8" fill="#397f47"><title>2007 | Brazil | Total income | gini = 0.610379</title></polygon>
+<polygon points="648.9,390.6 653.4,399.6 644.4,399.6" fill="#397f47"><title>2008 | Brazil | Total income | gini = 0.616041</title></polygon>
+<polygon points="654.8,420.0 659.3,429.0 650.3,429.0" fill="#397f47"><title>2009 | Brazil | Total income | gini = 0.589261</title></polygon>
+<polygon points="660.7,421.9 665.2,430.9 656.2,430.9" fill="#397f47"><title>2010 | Brazil | Total income | gini = 0.587528</title></polygon>
+<polygon points="666.6,416.8 671.1,425.8 662.1,425.8" fill="#397f47"><title>2011 | Brazil | Total income | gini = 0.592135</title></polygon>
+<polygon points="672.5,432.7 677.0,441.7 668.0,441.7" fill="#397f47"><title>2012 | Brazil | Total income | gini = 0.577626</title></polygon>
+<polygon points="678.5,441.0 683.0,450.0 674.0,450.0" fill="#397f47"><title>2013 | Brazil | Total income | gini = 0.570103</title></polygon>
+<polygon points="684.4,432.1 688.9,441.1 679.9,441.1" fill="#397f47"><title>2014 | Brazil | Total income | gini = 0.578212</title></polygon>
+<polygon points="690.3,425.8 694.8,434.8 685.8,434.8" fill="#397f47"><title>2015 | Brazil | Total income | gini = 0.583979</title></polygon>
+<polygon points="696.2,431.1 700.7,440.1 691.7,440.1" fill="#397f47"><title>2016 | Brazil | Total income | gini = 0.579120</title></polygon>
+<polygon points="702.1,430.6 706.6,439.6 697.6,439.6" fill="#397f47"><title>2017 | Brazil | Total income | gini = 0.579594</title></polygon>
+<polygon points="708.0,432.9 712.5,441.9 703.5,441.9" fill="#397f47"><title>2018 | Brazil | Total income | gini = 0.577449</title></polygon>
+<polygon points="713.9,426.5 718.4,435.5 709.4,435.5" fill="#397f47"><title>2019 | Brazil | Total income | gini = 0.583277</title></polygon>
+<polygon points="719.9,419.2 724.4,428.2 715.4,428.2" fill="#397f47"><title>2020 | Brazil | Total income | gini = 0.589924</title></polygon>
+<polygon points="725.8,388.5 730.3,397.5 721.3,397.5" fill="#397f47"><title>2021 | Brazil | Total income | gini = 0.617880</title></polygon>
+<polygon points="731.7,403.8 736.2,412.8 727.2,412.8" fill="#397f47"><title>2022 | Brazil | Total income | gini = 0.603980</title></polygon>
+<polygon points="737.6,385.3 742.1,394.3 733.1,394.3" fill="#397f47"><title>2023 | Brazil | Total income | gini = 0.620831</title></polygon>
+<polygon points="743.5,395.8 748.0,404.8 739.0,404.8" fill="#397f47"><title>2024 | Brazil | Total income | gini = 0.611310</title></polygon>
+<path d="M 169.8,300.9 L 175.7,304.6" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 205.3,573.7 L 211.2,571.3 L 217.1,550.1 L 223.1,585.5 L 229.0,536.1 L 234.9,579.4 L 240.8,564.6 L 246.7,537.3 L 252.6,461.2 L 258.5,407.6 L 264.5,421.4" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="169.8" cy="300.9" r="4.5" fill="#2f6f9f"><title>1927 | Distrito Federal | Net income | gini = 0.701825</title></circle>
+<circle cx="175.7" cy="304.6" r="4.5" fill="#2f6f9f"><title>1928 | Distrito Federal | Net income | gini = 0.698469</title></circle>
+<circle cx="205.3" cy="573.7" r="4.5" fill="#2f6f9f"><title>1933 | Distrito Federal | Net income total | gini = 0.453306</title></circle>
+<circle cx="211.2" cy="571.3" r="4.5" fill="#2f6f9f"><title>1934 | Distrito Federal | Net income total | gini = 0.455509</title></circle>
+<circle cx="217.1" cy="550.1" r="4.5" fill="#2f6f9f"><title>1935 | Distrito Federal | Net income total | gini = 0.474842</title></circle>
+<circle cx="223.1" cy="585.5" r="4.5" fill="#2f6f9f"><title>1936 | Distrito Federal | Net income total | gini = 0.442584</title></circle>
+<circle cx="229.0" cy="536.1" r="4.5" fill="#2f6f9f"><title>1937 | Distrito Federal | Net income total | gini = 0.487567</title></circle>
+<circle cx="234.9" cy="579.4" r="4.5" fill="#2f6f9f"><title>1938 | Distrito Federal | Net income total | gini = 0.448078</title></circle>
+<circle cx="240.8" cy="564.6" r="4.5" fill="#2f6f9f"><title>1939 | Distrito Federal | Net income total | gini = 0.461641</title></circle>
+<circle cx="246.7" cy="537.3" r="4.5" fill="#2f6f9f"><title>1940 | Distrito Federal | Net income total | gini = 0.486486</title></circle>
+<circle cx="252.6" cy="461.2" r="4.5" fill="#2f6f9f"><title>1941 | Distrito Federal | Net income total | gini = 0.555789</title></circle>
+<circle cx="258.5" cy="407.6" r="4.5" fill="#2f6f9f"><title>1942 | Distrito Federal | Net income total | gini = 0.604572</title></circle>
+<circle cx="264.5" cy="421.4" r="4.5" fill="#2f6f9f"><title>1943 | Distrito Federal | Net income total | gini = 0.592010</title></circle>
+<circle cx="400.5" cy="543.7" r="4.5" fill="#2f6f9f"><title>1966 | Guanabara | Net income | gini = 0.480645</title></circle>
+<text x="468.5" y="816.0" class="axis" text-anchor="middle">Calendar year</text>
+<text x="849.0" y="221.0" class="panel-title">Zanardi asymmetry index [2]</text>
+<line x1="929.0" y1="248.0" x2="929.0" y2="742.0" class="grid-major"/>
+<text x="927.0" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 927.0 770.0)">1925</text>
+<line x1="934.9" y1="248.0" x2="934.9" y2="742.0" class="grid-minor"/>
+<line x1="940.8" y1="248.0" x2="940.8" y2="742.0" class="grid-minor"/>
+<line x1="946.7" y1="248.0" x2="946.7" y2="742.0" class="grid-minor"/>
+<line x1="952.7" y1="248.0" x2="952.7" y2="742.0" class="grid-minor"/>
+<line x1="958.6" y1="248.0" x2="958.6" y2="742.0" class="grid-major"/>
+<text x="956.6" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 956.6 770.0)">1930</text>
+<line x1="964.5" y1="248.0" x2="964.5" y2="742.0" class="grid-minor"/>
+<line x1="970.4" y1="248.0" x2="970.4" y2="742.0" class="grid-minor"/>
+<line x1="976.3" y1="248.0" x2="976.3" y2="742.0" class="grid-minor"/>
+<line x1="982.2" y1="248.0" x2="982.2" y2="742.0" class="grid-minor"/>
+<line x1="988.1" y1="248.0" x2="988.1" y2="742.0" class="grid-major"/>
+<text x="986.1" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 986.1 770.0)">1935</text>
+<line x1="994.1" y1="248.0" x2="994.1" y2="742.0" class="grid-minor"/>
+<line x1="1000.0" y1="248.0" x2="1000.0" y2="742.0" class="grid-minor"/>
+<line x1="1005.9" y1="248.0" x2="1005.9" y2="742.0" class="grid-minor"/>
+<line x1="1011.8" y1="248.0" x2="1011.8" y2="742.0" class="grid-minor"/>
+<line x1="1017.7" y1="248.0" x2="1017.7" y2="742.0" class="grid-major"/>
+<text x="1015.7" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1015.7 770.0)">1940</text>
+<line x1="1023.6" y1="248.0" x2="1023.6" y2="742.0" class="grid-minor"/>
+<line x1="1029.5" y1="248.0" x2="1029.5" y2="742.0" class="grid-minor"/>
+<line x1="1035.5" y1="248.0" x2="1035.5" y2="742.0" class="grid-minor"/>
+<line x1="1041.4" y1="248.0" x2="1041.4" y2="742.0" class="grid-minor"/>
+<line x1="1047.3" y1="248.0" x2="1047.3" y2="742.0" class="grid-major"/>
+<text x="1045.3" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1045.3 770.0)">1945</text>
+<line x1="1053.2" y1="248.0" x2="1053.2" y2="742.0" class="grid-minor"/>
+<line x1="1059.1" y1="248.0" x2="1059.1" y2="742.0" class="grid-minor"/>
+<line x1="1065.0" y1="248.0" x2="1065.0" y2="742.0" class="grid-minor"/>
+<line x1="1070.9" y1="248.0" x2="1070.9" y2="742.0" class="grid-minor"/>
+<line x1="1076.9" y1="248.0" x2="1076.9" y2="742.0" class="grid-major"/>
+<text x="1074.9" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1074.9 770.0)">1950</text>
+<line x1="1082.8" y1="248.0" x2="1082.8" y2="742.0" class="grid-minor"/>
+<line x1="1088.7" y1="248.0" x2="1088.7" y2="742.0" class="grid-minor"/>
+<line x1="1094.6" y1="248.0" x2="1094.6" y2="742.0" class="grid-minor"/>
+<line x1="1100.5" y1="248.0" x2="1100.5" y2="742.0" class="grid-minor"/>
+<line x1="1106.4" y1="248.0" x2="1106.4" y2="742.0" class="grid-major"/>
+<text x="1104.4" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1104.4 770.0)">1955</text>
+<line x1="1112.3" y1="248.0" x2="1112.3" y2="742.0" class="grid-minor"/>
+<line x1="1118.3" y1="248.0" x2="1118.3" y2="742.0" class="grid-minor"/>
+<line x1="1124.2" y1="248.0" x2="1124.2" y2="742.0" class="grid-minor"/>
+<line x1="1130.1" y1="248.0" x2="1130.1" y2="742.0" class="grid-minor"/>
+<line x1="1136.0" y1="248.0" x2="1136.0" y2="742.0" class="grid-major"/>
+<text x="1134.0" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1134.0 770.0)">1960</text>
+<line x1="1141.9" y1="248.0" x2="1141.9" y2="742.0" class="grid-minor"/>
+<line x1="1147.8" y1="248.0" x2="1147.8" y2="742.0" class="grid-minor"/>
+<line x1="1153.7" y1="248.0" x2="1153.7" y2="742.0" class="grid-minor"/>
+<line x1="1159.7" y1="248.0" x2="1159.7" y2="742.0" class="grid-minor"/>
+<line x1="1165.6" y1="248.0" x2="1165.6" y2="742.0" class="grid-major"/>
+<text x="1163.6" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1163.6 770.0)">1965</text>
+<line x1="1171.5" y1="248.0" x2="1171.5" y2="742.0" class="grid-minor"/>
+<line x1="1177.4" y1="248.0" x2="1177.4" y2="742.0" class="grid-minor"/>
+<line x1="1183.3" y1="248.0" x2="1183.3" y2="742.0" class="grid-minor"/>
+<line x1="1189.2" y1="248.0" x2="1189.2" y2="742.0" class="grid-minor"/>
+<line x1="1195.1" y1="248.0" x2="1195.1" y2="742.0" class="grid-major"/>
+<text x="1193.1" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1193.1 770.0)">1970</text>
+<line x1="1201.1" y1="248.0" x2="1201.1" y2="742.0" class="grid-minor"/>
+<line x1="1207.0" y1="248.0" x2="1207.0" y2="742.0" class="grid-minor"/>
+<line x1="1212.9" y1="248.0" x2="1212.9" y2="742.0" class="grid-minor"/>
+<line x1="1218.8" y1="248.0" x2="1218.8" y2="742.0" class="grid-minor"/>
+<line x1="1224.7" y1="248.0" x2="1224.7" y2="742.0" class="grid-major"/>
+<text x="1222.7" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1222.7 770.0)">1975</text>
+<line x1="1230.6" y1="248.0" x2="1230.6" y2="742.0" class="grid-minor"/>
+<line x1="1236.5" y1="248.0" x2="1236.5" y2="742.0" class="grid-minor"/>
+<line x1="1242.5" y1="248.0" x2="1242.5" y2="742.0" class="grid-minor"/>
+<line x1="1248.4" y1="248.0" x2="1248.4" y2="742.0" class="grid-minor"/>
+<line x1="1254.3" y1="248.0" x2="1254.3" y2="742.0" class="grid-major"/>
+<text x="1252.3" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1252.3 770.0)">1980</text>
+<line x1="1260.2" y1="248.0" x2="1260.2" y2="742.0" class="grid-minor"/>
+<line x1="1266.1" y1="248.0" x2="1266.1" y2="742.0" class="grid-minor"/>
+<line x1="1272.0" y1="248.0" x2="1272.0" y2="742.0" class="grid-minor"/>
+<line x1="1277.9" y1="248.0" x2="1277.9" y2="742.0" class="grid-minor"/>
+<line x1="1283.9" y1="248.0" x2="1283.9" y2="742.0" class="grid-major"/>
+<text x="1281.9" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1281.9 770.0)">1985</text>
+<line x1="1289.8" y1="248.0" x2="1289.8" y2="742.0" class="grid-minor"/>
+<line x1="1295.7" y1="248.0" x2="1295.7" y2="742.0" class="grid-minor"/>
+<line x1="1301.6" y1="248.0" x2="1301.6" y2="742.0" class="grid-minor"/>
+<line x1="1307.5" y1="248.0" x2="1307.5" y2="742.0" class="grid-minor"/>
+<line x1="1313.4" y1="248.0" x2="1313.4" y2="742.0" class="grid-major"/>
+<text x="1311.4" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1311.4 770.0)">1990</text>
+<line x1="1319.3" y1="248.0" x2="1319.3" y2="742.0" class="grid-minor"/>
+<line x1="1325.3" y1="248.0" x2="1325.3" y2="742.0" class="grid-minor"/>
+<line x1="1331.2" y1="248.0" x2="1331.2" y2="742.0" class="grid-minor"/>
+<line x1="1337.1" y1="248.0" x2="1337.1" y2="742.0" class="grid-minor"/>
+<line x1="1343.0" y1="248.0" x2="1343.0" y2="742.0" class="grid-major"/>
+<text x="1341.0" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1341.0 770.0)">1995</text>
+<line x1="1348.9" y1="248.0" x2="1348.9" y2="742.0" class="grid-minor"/>
+<line x1="1354.8" y1="248.0" x2="1354.8" y2="742.0" class="grid-minor"/>
+<line x1="1360.7" y1="248.0" x2="1360.7" y2="742.0" class="grid-minor"/>
+<line x1="1366.7" y1="248.0" x2="1366.7" y2="742.0" class="grid-minor"/>
+<line x1="1372.6" y1="248.0" x2="1372.6" y2="742.0" class="grid-major"/>
+<text x="1370.6" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1370.6 770.0)">2000</text>
+<line x1="1378.5" y1="248.0" x2="1378.5" y2="742.0" class="grid-minor"/>
+<line x1="1384.4" y1="248.0" x2="1384.4" y2="742.0" class="grid-minor"/>
+<line x1="1390.3" y1="248.0" x2="1390.3" y2="742.0" class="grid-minor"/>
+<line x1="1396.2" y1="248.0" x2="1396.2" y2="742.0" class="grid-minor"/>
+<line x1="1402.1" y1="248.0" x2="1402.1" y2="742.0" class="grid-major"/>
+<text x="1400.1" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1400.1 770.0)">2005</text>
+<line x1="1408.1" y1="248.0" x2="1408.1" y2="742.0" class="grid-minor"/>
+<line x1="1414.0" y1="248.0" x2="1414.0" y2="742.0" class="grid-minor"/>
+<line x1="1419.9" y1="248.0" x2="1419.9" y2="742.0" class="grid-minor"/>
+<line x1="1425.8" y1="248.0" x2="1425.8" y2="742.0" class="grid-minor"/>
+<line x1="1431.7" y1="248.0" x2="1431.7" y2="742.0" class="grid-major"/>
+<text x="1429.7" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1429.7 770.0)">2010</text>
+<line x1="1437.6" y1="248.0" x2="1437.6" y2="742.0" class="grid-minor"/>
+<line x1="1443.5" y1="248.0" x2="1443.5" y2="742.0" class="grid-minor"/>
+<line x1="1449.5" y1="248.0" x2="1449.5" y2="742.0" class="grid-minor"/>
+<line x1="1455.4" y1="248.0" x2="1455.4" y2="742.0" class="grid-minor"/>
+<line x1="1461.3" y1="248.0" x2="1461.3" y2="742.0" class="grid-major"/>
+<text x="1459.3" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1459.3 770.0)">2015</text>
+<line x1="1467.2" y1="248.0" x2="1467.2" y2="742.0" class="grid-minor"/>
+<line x1="1473.1" y1="248.0" x2="1473.1" y2="742.0" class="grid-minor"/>
+<line x1="1479.0" y1="248.0" x2="1479.0" y2="742.0" class="grid-minor"/>
+<line x1="1484.9" y1="248.0" x2="1484.9" y2="742.0" class="grid-minor"/>
+<line x1="1490.9" y1="248.0" x2="1490.9" y2="742.0" class="grid-major"/>
+<text x="1488.9" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1488.9 770.0)">2020</text>
+<line x1="1496.8" y1="248.0" x2="1496.8" y2="742.0" class="grid-minor"/>
+<line x1="1502.7" y1="248.0" x2="1502.7" y2="742.0" class="grid-minor"/>
+<line x1="1508.6" y1="248.0" x2="1508.6" y2="742.0" class="grid-minor"/>
+<line x1="1514.5" y1="248.0" x2="1514.5" y2="742.0" class="grid-minor"/>
+<line x1="1520.4" y1="248.0" x2="1520.4" y2="742.0" class="grid-major"/>
+<text x="1518.4" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1518.4 770.0)">2025</text>
+<line x1="1526.3" y1="248.0" x2="1526.3" y2="742.0" class="grid-minor"/>
+<line x1="1532.3" y1="248.0" x2="1532.3" y2="742.0" class="grid-minor"/>
+<line x1="1538.2" y1="248.0" x2="1538.2" y2="742.0" class="grid-minor"/>
+<line x1="1544.1" y1="248.0" x2="1544.1" y2="742.0" class="grid-minor"/>
+<line x1="1550.0" y1="248.0" x2="1550.0" y2="742.0" class="grid-major"/>
+<text x="1548.0" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1548.0 770.0)">2030</text>
+<line x1="929.0" y1="742.0" x2="1550.0" y2="742.0" class="grid-major"/>
+<text x="919.0" y="748.0" class="tick" text-anchor="end">-0.200</text>
+<line x1="929.0" y1="659.7" x2="1550.0" y2="659.7" class="grid-major"/>
+<text x="919.0" y="665.7" class="tick" text-anchor="end">-0.100</text>
+<line x1="929.0" y1="577.3" x2="1550.0" y2="577.3" class="grid-major"/>
+<text x="919.0" y="583.3" class="tick" text-anchor="end">0.000</text>
+<line x1="929.0" y1="495.0" x2="1550.0" y2="495.0" class="grid-major"/>
+<text x="919.0" y="501.0" class="tick" text-anchor="end">0.100</text>
+<line x1="929.0" y1="412.7" x2="1550.0" y2="412.7" class="grid-major"/>
+<text x="919.0" y="418.7" class="tick" text-anchor="end">0.200</text>
+<line x1="929.0" y1="330.3" x2="1550.0" y2="330.3" class="grid-major"/>
+<text x="919.0" y="336.3" class="tick" text-anchor="end">0.300</text>
+<line x1="929.0" y1="248.0" x2="1550.0" y2="248.0" class="grid-major"/>
+<text x="919.0" y="254.0" class="tick" text-anchor="end">0.400</text>
+<line x1="929.0" y1="700.8" x2="1550.0" y2="700.8" class="grid-minor"/>
+<line x1="929.0" y1="618.5" x2="1550.0" y2="618.5" class="grid-minor"/>
+<line x1="929.0" y1="536.2" x2="1550.0" y2="536.2" class="grid-minor"/>
+<line x1="929.0" y1="453.8" x2="1550.0" y2="453.8" class="grid-minor"/>
+<line x1="929.0" y1="371.5" x2="1550.0" y2="371.5" class="grid-minor"/>
+<line x1="929.0" y1="289.2" x2="1550.0" y2="289.2" class="grid-minor"/>
+<rect x="929.0" y="248.0" width="621.0" height="494.0" class="frame"/>
+<path d="M 1212.9,595.2 M 1242.5,487.9 L 1248.4,489.2 L 1254.3,488.4 L 1260.2,496.8 L 1266.1,498.0 L 1272.0,506.0 L 1277.9,502.6 L 1283.9,503.2 L 1289.8,501.6 L 1295.7,485.1 L 1301.6,494.8" fill="none" stroke="#bf5928" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 10"/>
+<rect x="1208.4" y="590.7" width="9.0" height="9.0" fill="#bf5928"><title>1973 | Brazil | Gross income | zanardi = -0.021704</title></rect>
+<rect x="1238.0" y="483.4" width="9.0" height="9.0" fill="#bf5928"><title>1978 | Brazil | Gross income | zanardi = 0.108599</title></rect>
+<rect x="1243.9" y="484.7" width="9.0" height="9.0" fill="#bf5928"><title>1979 | Brazil | Gross income | zanardi = 0.107055</title></rect>
+<rect x="1249.8" y="483.9" width="9.0" height="9.0" fill="#bf5928"><title>1980 | Brazil | Gross income | zanardi = 0.108038</title></rect>
+<rect x="1255.7" y="492.3" width="9.0" height="9.0" fill="#bf5928"><title>1981 | Brazil | Gross income | zanardi = 0.097868</title></rect>
+<rect x="1261.6" y="493.5" width="9.0" height="9.0" fill="#bf5928"><title>1982 | Brazil | Gross income | zanardi = 0.096379</title></rect>
+<rect x="1267.5" y="501.5" width="9.0" height="9.0" fill="#bf5928"><title>1983 | Brazil | Gross income | zanardi = 0.086616</title></rect>
+<rect x="1273.4" y="498.1" width="9.0" height="9.0" fill="#bf5928"><title>1984 | Brazil | Gross income | zanardi = 0.090746</title></rect>
+<rect x="1279.4" y="498.7" width="9.0" height="9.0" fill="#bf5928"><title>1985 | Brazil | Gross income | zanardi = 0.090090</title></rect>
+<rect x="1285.3" y="497.1" width="9.0" height="9.0" fill="#bf5928"><title>1986 | Brazil | Gross income | zanardi = 0.092039</title></rect>
+<rect x="1291.2" y="480.6" width="9.0" height="9.0" fill="#bf5928"><title>1987 | Brazil | Gross income | zanardi = 0.112021</title></rect>
+<rect x="1297.1" y="490.3" width="9.0" height="9.0" fill="#bf5928"><title>1988 | Brazil | Gross income | zanardi = 0.100245</title></rect>
+<path d="M 1053.2,365.6 L 1059.1,360.6 L 1065.0,361.0 L 1070.9,348.2 L 1076.9,376.6 L 1082.8,397.3 L 1088.7,387.0 L 1094.6,387.9 L 1100.5,428.8 L 1106.4,416.9 L 1112.3,387.5 L 1118.3,422.1 L 1124.2,374.7 L 1130.1,404.0 L 1136.0,371.1" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1153.7,397.4 L 1159.7,536.2 L 1165.6,599.8" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1177.4,663.6 L 1183.3,539.1 L 1189.2,447.8 L 1195.1,416.5 L 1201.1,436.5 L 1207.0,421.1" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1218.8,471.6 L 1224.7,451.4 L 1230.6,437.2 L 1236.5,431.3" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1053.2" cy="365.6" r="4.5" fill="#2f6f9f"><title>1946 | Brazil | Declared net income | zanardi = 0.257131</title></circle>
+<circle cx="1059.1" cy="360.6" r="4.5" fill="#2f6f9f"><title>1947 | Brazil | Declared net income | zanardi = 0.263248</title></circle>
+<circle cx="1065.0" cy="361.0" r="4.5" fill="#2f6f9f"><title>1948 | Brazil | Declared net income | zanardi = 0.262733</title></circle>
+<circle cx="1070.9" cy="348.2" r="4.5" fill="#2f6f9f"><title>1949 | Brazil | Declared net income | zanardi = 0.278347</title></circle>
+<circle cx="1076.9" cy="376.6" r="4.5" fill="#2f6f9f"><title>1950 | Brazil | Declared net income | zanardi = 0.243778</title></circle>
+<circle cx="1082.8" cy="397.3" r="4.5" fill="#2f6f9f"><title>1951 | Brazil | Declared net income | zanardi = 0.218666</title></circle>
+<circle cx="1088.7" cy="387.0" r="4.5" fill="#2f6f9f"><title>1952 | Brazil | Declared net income | zanardi = 0.231180</title></circle>
+<circle cx="1094.6" cy="387.9" r="4.5" fill="#2f6f9f"><title>1953 | Brazil | Declared net income | zanardi = 0.230122</title></circle>
+<circle cx="1100.5" cy="428.8" r="4.5" fill="#2f6f9f"><title>1954 | Brazil | Declared net income | zanardi = 0.180397</title></circle>
+<circle cx="1106.4" cy="416.9" r="4.5" fill="#2f6f9f"><title>1955 | Brazil | Declared net income | zanardi = 0.194805</title></circle>
+<circle cx="1112.3" cy="387.5" r="4.5" fill="#2f6f9f"><title>1956 | Brazil | Declared net income | zanardi = 0.230572</title></circle>
+<circle cx="1118.3" cy="422.1" r="4.5" fill="#2f6f9f"><title>1957 | Brazil | Declared net income | zanardi = 0.188588</title></circle>
+<circle cx="1124.2" cy="374.7" r="4.5" fill="#2f6f9f"><title>1958 | Brazil | Declared net income | zanardi = 0.246088</title></circle>
+<circle cx="1130.1" cy="404.0" r="4.5" fill="#2f6f9f"><title>1959 | Brazil | Declared net income | zanardi = 0.210584</title></circle>
+<circle cx="1136.0" cy="371.1" r="4.5" fill="#2f6f9f"><title>1960 | Brazil | Net income | zanardi = 0.250498</title></circle>
+<circle cx="1153.7" cy="397.4" r="4.5" fill="#2f6f9f"><title>1963 | Brazil | Net income | zanardi = 0.218495</title></circle>
+<circle cx="1159.7" cy="536.2" r="4.5" fill="#2f6f9f"><title>1964 | Brazil | Net income | zanardi = 0.049948</title></circle>
+<circle cx="1165.6" cy="599.8" r="4.5" fill="#2f6f9f"><title>1965 | Brazil | Net income | zanardi = -0.027315</title></circle>
+<circle cx="1177.4" cy="663.6" r="4.5" fill="#2f6f9f"><title>1967 | Brazil | Net income | zanardi = -0.104732</title></circle>
+<circle cx="1183.3" cy="539.1" r="4.5" fill="#2f6f9f"><title>1968 | Brazil | Net income | zanardi = 0.046400</title></circle>
+<circle cx="1189.2" cy="447.8" r="4.5" fill="#2f6f9f"><title>1969 | Brazil | Net income | zanardi = 0.157345</title></circle>
+<circle cx="1195.1" cy="416.5" r="4.5" fill="#2f6f9f"><title>1970 | Brazil | Net income | zanardi = 0.195365</title></circle>
+<circle cx="1201.1" cy="436.5" r="4.5" fill="#2f6f9f"><title>1971 | Brazil | Net income | zanardi = 0.171035</title></circle>
+<circle cx="1207.0" cy="421.1" r="4.5" fill="#2f6f9f"><title>1972 | Brazil | Net income | zanardi = 0.189764</title></circle>
+<circle cx="1218.8" cy="471.6" r="4.5" fill="#2f6f9f"><title>1974 | Brazil | Net income | zanardi = 0.128462</title></circle>
+<circle cx="1224.7" cy="451.4" r="4.5" fill="#2f6f9f"><title>1975 | Brazil | Net income | zanardi = 0.152909</title></circle>
+<circle cx="1230.6" cy="437.2" r="4.5" fill="#2f6f9f"><title>1976 | Brazil | Net income | zanardi = 0.170224</title></circle>
+<circle cx="1236.5" cy="431.3" r="4.5" fill="#2f6f9f"><title>1977 | Brazil | Net income | zanardi = 0.177383</title></circle>
+<path d="M 1348.9,517.4 L 1354.8,496.4 L 1360.7,495.3" fill="none" stroke="#735fac" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 8 3 8"/>
+<path d="M 1372.6,558.9 M 1384.4,520.2" fill="none" stroke="#735fac" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 8 3 8"/>
+<polygon points="1348.9,512.9 1353.4,517.4 1348.9,521.9 1344.4,517.4" fill="#735fac"><title>1996 | Brazil | Taxable income | zanardi = 0.072741</title></polygon>
+<polygon points="1354.8,491.9 1359.3,496.4 1354.8,500.9 1350.3,496.4" fill="#735fac"><title>1997 | Brazil | Taxable income | zanardi = 0.098344</title></polygon>
+<polygon points="1360.7,490.8 1365.2,495.3 1360.7,499.8 1356.2,495.3" fill="#735fac"><title>1998 | Brazil | Taxable income | zanardi = 0.099628</title></polygon>
+<polygon points="1372.6,554.4 1377.1,558.9 1372.6,563.4 1368.1,558.9" fill="#735fac"><title>2000 | Brazil | Taxable income | zanardi = 0.022333</title></polygon>
+<polygon points="1384.4,515.7 1388.9,520.2 1384.4,524.7 1379.9,520.2" fill="#735fac"><title>2002 | Brazil | Gross taxable income | zanardi = 0.069416</title></polygon>
+<path d="M 1408.1,562.9 L 1414.0,493.8 L 1419.9,490.5 L 1425.8,473.5 L 1431.7,464.6 L 1437.6,456.7 L 1443.5,456.0 L 1449.5,454.8 L 1455.4,449.0 L 1461.3,457.7 L 1467.2,459.4 L 1473.1,461.2 L 1479.0,459.6 L 1484.9,457.2 L 1490.9,467.5 L 1496.8,461.9 L 1502.7,450.0 L 1508.6,452.6 L 1514.5,447.8" fill="none" stroke="#397f47" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"/>
+<polygon points="1408.1,558.4 1412.6,567.4 1403.6,567.4" fill="#397f47"><title>2006 | Brazil | Total income | zanardi = 0.017497</title></polygon>
+<polygon points="1414.0,489.3 1418.5,498.3 1409.5,498.3" fill="#397f47"><title>2007 | Brazil | Total income | zanardi = 0.101498</title></polygon>
+<polygon points="1419.9,486.0 1424.4,495.0 1415.4,495.0" fill="#397f47"><title>2008 | Brazil | Total income | zanardi = 0.105461</title></polygon>
+<polygon points="1425.8,469.0 1430.3,478.0 1421.3,478.0" fill="#397f47"><title>2009 | Brazil | Total income | zanardi = 0.126151</title></polygon>
+<polygon points="1431.7,460.1 1436.2,469.1 1427.2,469.1" fill="#397f47"><title>2010 | Brazil | Total income | zanardi = 0.136870</title></polygon>
+<polygon points="1437.6,452.2 1442.1,461.2 1433.1,461.2" fill="#397f47"><title>2011 | Brazil | Total income | zanardi = 0.146537</title></polygon>
+<polygon points="1443.5,451.5 1448.0,460.5 1439.0,460.5" fill="#397f47"><title>2012 | Brazil | Total income | zanardi = 0.147326</title></polygon>
+<polygon points="1449.5,450.3 1454.0,459.3 1445.0,459.3" fill="#397f47"><title>2013 | Brazil | Total income | zanardi = 0.148865</title></polygon>
+<polygon points="1455.4,444.5 1459.9,453.5 1450.9,453.5" fill="#397f47"><title>2014 | Brazil | Total income | zanardi = 0.155870</title></polygon>
+<polygon points="1461.3,453.2 1465.8,462.2 1456.8,462.2" fill="#397f47"><title>2015 | Brazil | Total income | zanardi = 0.145294</title></polygon>
+<polygon points="1467.2,454.9 1471.7,463.9 1462.7,463.9" fill="#397f47"><title>2016 | Brazil | Total income | zanardi = 0.143195</title></polygon>
+<polygon points="1473.1,456.7 1477.6,465.7 1468.6,465.7" fill="#397f47"><title>2017 | Brazil | Total income | zanardi = 0.141072</title></polygon>
+<polygon points="1479.0,455.1 1483.5,464.1 1474.5,464.1" fill="#397f47"><title>2018 | Brazil | Total income | zanardi = 0.142984</title></polygon>
+<polygon points="1484.9,452.7 1489.4,461.7 1480.4,461.7" fill="#397f47"><title>2019 | Brazil | Total income | zanardi = 0.145964</title></polygon>
+<polygon points="1490.9,463.0 1495.4,472.0 1486.4,472.0" fill="#397f47"><title>2020 | Brazil | Total income | zanardi = 0.133386</title></polygon>
+<polygon points="1496.8,457.4 1501.3,466.4 1492.3,466.4" fill="#397f47"><title>2021 | Brazil | Total income | zanardi = 0.140261</title></polygon>
+<polygon points="1502.7,445.5 1507.2,454.5 1498.2,454.5" fill="#397f47"><title>2022 | Brazil | Total income | zanardi = 0.154617</title></polygon>
+<polygon points="1508.6,448.1 1513.1,457.1 1504.1,457.1" fill="#397f47"><title>2023 | Brazil | Total income | zanardi = 0.151463</title></polygon>
+<polygon points="1514.5,443.3 1519.0,452.3 1510.0,452.3" fill="#397f47"><title>2024 | Brazil | Total income | zanardi = 0.157320</title></polygon>
+<path d="M 940.8,577.3 L 946.7,567.6" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 976.3,330.7 L 982.2,366.4 L 988.1,374.4 L 994.1,382.9 L 1000.0,376.4 L 1005.9,350.5 L 1011.8,355.0 L 1017.7,352.9 L 1023.6,384.5 L 1029.5,420.1 L 1035.5,419.7" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="940.8" cy="577.3" r="4.5" fill="#2f6f9f"><title>1927 | Distrito Federal | Net income | zanardi = 0.000000</title></circle>
+<circle cx="946.7" cy="567.6" r="4.5" fill="#2f6f9f"><title>1928 | Distrito Federal | Net income | zanardi = 0.011818</title></circle>
+<circle cx="976.3" cy="330.7" r="4.5" fill="#2f6f9f"><title>1933 | Distrito Federal | Net income total | zanardi = 0.299557</title></circle>
+<circle cx="982.2" cy="366.4" r="4.5" fill="#2f6f9f"><title>1934 | Distrito Federal | Net income total | zanardi = 0.256238</title></circle>
+<circle cx="988.1" cy="374.4" r="4.5" fill="#2f6f9f"><title>1935 | Distrito Federal | Net income total | zanardi = 0.246525</title></circle>
+<circle cx="994.1" cy="382.9" r="4.5" fill="#2f6f9f"><title>1936 | Distrito Federal | Net income total | zanardi = 0.236183</title></circle>
+<circle cx="1000.0" cy="376.4" r="4.5" fill="#2f6f9f"><title>1937 | Distrito Federal | Net income total | zanardi = 0.244012</title></circle>
+<circle cx="1005.9" cy="350.5" r="4.5" fill="#2f6f9f"><title>1938 | Distrito Federal | Net income total | zanardi = 0.275554</title></circle>
+<circle cx="1011.8" cy="355.0" r="4.5" fill="#2f6f9f"><title>1939 | Distrito Federal | Net income total | zanardi = 0.270033</title></circle>
+<circle cx="1017.7" cy="352.9" r="4.5" fill="#2f6f9f"><title>1940 | Distrito Federal | Net income total | zanardi = 0.272588</title></circle>
+<circle cx="1023.6" cy="384.5" r="4.5" fill="#2f6f9f"><title>1941 | Distrito Federal | Net income total | zanardi = 0.234226</title></circle>
+<circle cx="1029.5" cy="420.1" r="4.5" fill="#2f6f9f"><title>1942 | Distrito Federal | Net income total | zanardi = 0.190948</title></circle>
+<circle cx="1035.5" cy="419.7" r="4.5" fill="#2f6f9f"><title>1943 | Distrito Federal | Net income total | zanardi = 0.191397</title></circle>
+<circle cx="1171.5" cy="606.9" r="4.5" fill="#2f6f9f"><title>1966 | Guanabara | Net income | zanardi = -0.035855</title></circle>
+<text x="1239.5" y="816.0" class="axis" text-anchor="middle">Calendar year</text>
+<text x="1620.0" y="221.0" class="panel-title">Kolkata index k [3]</text>
+<line x1="1700.0" y1="248.0" x2="1700.0" y2="742.0" class="grid-major"/>
+<text x="1698.0" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1698.0 770.0)">1925</text>
+<line x1="1705.9" y1="248.0" x2="1705.9" y2="742.0" class="grid-minor"/>
+<line x1="1711.8" y1="248.0" x2="1711.8" y2="742.0" class="grid-minor"/>
+<line x1="1717.7" y1="248.0" x2="1717.7" y2="742.0" class="grid-minor"/>
+<line x1="1723.7" y1="248.0" x2="1723.7" y2="742.0" class="grid-minor"/>
+<line x1="1729.6" y1="248.0" x2="1729.6" y2="742.0" class="grid-major"/>
+<text x="1727.6" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1727.6 770.0)">1930</text>
+<line x1="1735.5" y1="248.0" x2="1735.5" y2="742.0" class="grid-minor"/>
+<line x1="1741.4" y1="248.0" x2="1741.4" y2="742.0" class="grid-minor"/>
+<line x1="1747.3" y1="248.0" x2="1747.3" y2="742.0" class="grid-minor"/>
+<line x1="1753.2" y1="248.0" x2="1753.2" y2="742.0" class="grid-minor"/>
+<line x1="1759.1" y1="248.0" x2="1759.1" y2="742.0" class="grid-major"/>
+<text x="1757.1" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1757.1 770.0)">1935</text>
+<line x1="1765.1" y1="248.0" x2="1765.1" y2="742.0" class="grid-minor"/>
+<line x1="1771.0" y1="248.0" x2="1771.0" y2="742.0" class="grid-minor"/>
+<line x1="1776.9" y1="248.0" x2="1776.9" y2="742.0" class="grid-minor"/>
+<line x1="1782.8" y1="248.0" x2="1782.8" y2="742.0" class="grid-minor"/>
+<line x1="1788.7" y1="248.0" x2="1788.7" y2="742.0" class="grid-major"/>
+<text x="1786.7" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1786.7 770.0)">1940</text>
+<line x1="1794.6" y1="248.0" x2="1794.6" y2="742.0" class="grid-minor"/>
+<line x1="1800.5" y1="248.0" x2="1800.5" y2="742.0" class="grid-minor"/>
+<line x1="1806.5" y1="248.0" x2="1806.5" y2="742.0" class="grid-minor"/>
+<line x1="1812.4" y1="248.0" x2="1812.4" y2="742.0" class="grid-minor"/>
+<line x1="1818.3" y1="248.0" x2="1818.3" y2="742.0" class="grid-major"/>
+<text x="1816.3" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1816.3 770.0)">1945</text>
+<line x1="1824.2" y1="248.0" x2="1824.2" y2="742.0" class="grid-minor"/>
+<line x1="1830.1" y1="248.0" x2="1830.1" y2="742.0" class="grid-minor"/>
+<line x1="1836.0" y1="248.0" x2="1836.0" y2="742.0" class="grid-minor"/>
+<line x1="1841.9" y1="248.0" x2="1841.9" y2="742.0" class="grid-minor"/>
+<line x1="1847.9" y1="248.0" x2="1847.9" y2="742.0" class="grid-major"/>
+<text x="1845.9" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1845.9 770.0)">1950</text>
+<line x1="1853.8" y1="248.0" x2="1853.8" y2="742.0" class="grid-minor"/>
+<line x1="1859.7" y1="248.0" x2="1859.7" y2="742.0" class="grid-minor"/>
+<line x1="1865.6" y1="248.0" x2="1865.6" y2="742.0" class="grid-minor"/>
+<line x1="1871.5" y1="248.0" x2="1871.5" y2="742.0" class="grid-minor"/>
+<line x1="1877.4" y1="248.0" x2="1877.4" y2="742.0" class="grid-major"/>
+<text x="1875.4" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1875.4 770.0)">1955</text>
+<line x1="1883.3" y1="248.0" x2="1883.3" y2="742.0" class="grid-minor"/>
+<line x1="1889.3" y1="248.0" x2="1889.3" y2="742.0" class="grid-minor"/>
+<line x1="1895.2" y1="248.0" x2="1895.2" y2="742.0" class="grid-minor"/>
+<line x1="1901.1" y1="248.0" x2="1901.1" y2="742.0" class="grid-minor"/>
+<line x1="1907.0" y1="248.0" x2="1907.0" y2="742.0" class="grid-major"/>
+<text x="1905.0" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1905.0 770.0)">1960</text>
+<line x1="1912.9" y1="248.0" x2="1912.9" y2="742.0" class="grid-minor"/>
+<line x1="1918.8" y1="248.0" x2="1918.8" y2="742.0" class="grid-minor"/>
+<line x1="1924.7" y1="248.0" x2="1924.7" y2="742.0" class="grid-minor"/>
+<line x1="1930.7" y1="248.0" x2="1930.7" y2="742.0" class="grid-minor"/>
+<line x1="1936.6" y1="248.0" x2="1936.6" y2="742.0" class="grid-major"/>
+<text x="1934.6" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1934.6 770.0)">1965</text>
+<line x1="1942.5" y1="248.0" x2="1942.5" y2="742.0" class="grid-minor"/>
+<line x1="1948.4" y1="248.0" x2="1948.4" y2="742.0" class="grid-minor"/>
+<line x1="1954.3" y1="248.0" x2="1954.3" y2="742.0" class="grid-minor"/>
+<line x1="1960.2" y1="248.0" x2="1960.2" y2="742.0" class="grid-minor"/>
+<line x1="1966.1" y1="248.0" x2="1966.1" y2="742.0" class="grid-major"/>
+<text x="1964.1" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1964.1 770.0)">1970</text>
+<line x1="1972.1" y1="248.0" x2="1972.1" y2="742.0" class="grid-minor"/>
+<line x1="1978.0" y1="248.0" x2="1978.0" y2="742.0" class="grid-minor"/>
+<line x1="1983.9" y1="248.0" x2="1983.9" y2="742.0" class="grid-minor"/>
+<line x1="1989.8" y1="248.0" x2="1989.8" y2="742.0" class="grid-minor"/>
+<line x1="1995.7" y1="248.0" x2="1995.7" y2="742.0" class="grid-major"/>
+<text x="1993.7" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 1993.7 770.0)">1975</text>
+<line x1="2001.6" y1="248.0" x2="2001.6" y2="742.0" class="grid-minor"/>
+<line x1="2007.5" y1="248.0" x2="2007.5" y2="742.0" class="grid-minor"/>
+<line x1="2013.5" y1="248.0" x2="2013.5" y2="742.0" class="grid-minor"/>
+<line x1="2019.4" y1="248.0" x2="2019.4" y2="742.0" class="grid-minor"/>
+<line x1="2025.3" y1="248.0" x2="2025.3" y2="742.0" class="grid-major"/>
+<text x="2023.3" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 2023.3 770.0)">1980</text>
+<line x1="2031.2" y1="248.0" x2="2031.2" y2="742.0" class="grid-minor"/>
+<line x1="2037.1" y1="248.0" x2="2037.1" y2="742.0" class="grid-minor"/>
+<line x1="2043.0" y1="248.0" x2="2043.0" y2="742.0" class="grid-minor"/>
+<line x1="2048.9" y1="248.0" x2="2048.9" y2="742.0" class="grid-minor"/>
+<line x1="2054.9" y1="248.0" x2="2054.9" y2="742.0" class="grid-major"/>
+<text x="2052.9" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 2052.9 770.0)">1985</text>
+<line x1="2060.8" y1="248.0" x2="2060.8" y2="742.0" class="grid-minor"/>
+<line x1="2066.7" y1="248.0" x2="2066.7" y2="742.0" class="grid-minor"/>
+<line x1="2072.6" y1="248.0" x2="2072.6" y2="742.0" class="grid-minor"/>
+<line x1="2078.5" y1="248.0" x2="2078.5" y2="742.0" class="grid-minor"/>
+<line x1="2084.4" y1="248.0" x2="2084.4" y2="742.0" class="grid-major"/>
+<text x="2082.4" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 2082.4 770.0)">1990</text>
+<line x1="2090.3" y1="248.0" x2="2090.3" y2="742.0" class="grid-minor"/>
+<line x1="2096.3" y1="248.0" x2="2096.3" y2="742.0" class="grid-minor"/>
+<line x1="2102.2" y1="248.0" x2="2102.2" y2="742.0" class="grid-minor"/>
+<line x1="2108.1" y1="248.0" x2="2108.1" y2="742.0" class="grid-minor"/>
+<line x1="2114.0" y1="248.0" x2="2114.0" y2="742.0" class="grid-major"/>
+<text x="2112.0" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 2112.0 770.0)">1995</text>
+<line x1="2119.9" y1="248.0" x2="2119.9" y2="742.0" class="grid-minor"/>
+<line x1="2125.8" y1="248.0" x2="2125.8" y2="742.0" class="grid-minor"/>
+<line x1="2131.7" y1="248.0" x2="2131.7" y2="742.0" class="grid-minor"/>
+<line x1="2137.7" y1="248.0" x2="2137.7" y2="742.0" class="grid-minor"/>
+<line x1="2143.6" y1="248.0" x2="2143.6" y2="742.0" class="grid-major"/>
+<text x="2141.6" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 2141.6 770.0)">2000</text>
+<line x1="2149.5" y1="248.0" x2="2149.5" y2="742.0" class="grid-minor"/>
+<line x1="2155.4" y1="248.0" x2="2155.4" y2="742.0" class="grid-minor"/>
+<line x1="2161.3" y1="248.0" x2="2161.3" y2="742.0" class="grid-minor"/>
+<line x1="2167.2" y1="248.0" x2="2167.2" y2="742.0" class="grid-minor"/>
+<line x1="2173.1" y1="248.0" x2="2173.1" y2="742.0" class="grid-major"/>
+<text x="2171.1" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 2171.1 770.0)">2005</text>
+<line x1="2179.1" y1="248.0" x2="2179.1" y2="742.0" class="grid-minor"/>
+<line x1="2185.0" y1="248.0" x2="2185.0" y2="742.0" class="grid-minor"/>
+<line x1="2190.9" y1="248.0" x2="2190.9" y2="742.0" class="grid-minor"/>
+<line x1="2196.8" y1="248.0" x2="2196.8" y2="742.0" class="grid-minor"/>
+<line x1="2202.7" y1="248.0" x2="2202.7" y2="742.0" class="grid-major"/>
+<text x="2200.7" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 2200.7 770.0)">2010</text>
+<line x1="2208.6" y1="248.0" x2="2208.6" y2="742.0" class="grid-minor"/>
+<line x1="2214.5" y1="248.0" x2="2214.5" y2="742.0" class="grid-minor"/>
+<line x1="2220.5" y1="248.0" x2="2220.5" y2="742.0" class="grid-minor"/>
+<line x1="2226.4" y1="248.0" x2="2226.4" y2="742.0" class="grid-minor"/>
+<line x1="2232.3" y1="248.0" x2="2232.3" y2="742.0" class="grid-major"/>
+<text x="2230.3" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 2230.3 770.0)">2015</text>
+<line x1="2238.2" y1="248.0" x2="2238.2" y2="742.0" class="grid-minor"/>
+<line x1="2244.1" y1="248.0" x2="2244.1" y2="742.0" class="grid-minor"/>
+<line x1="2250.0" y1="248.0" x2="2250.0" y2="742.0" class="grid-minor"/>
+<line x1="2255.9" y1="248.0" x2="2255.9" y2="742.0" class="grid-minor"/>
+<line x1="2261.9" y1="248.0" x2="2261.9" y2="742.0" class="grid-major"/>
+<text x="2259.9" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 2259.9 770.0)">2020</text>
+<line x1="2267.8" y1="248.0" x2="2267.8" y2="742.0" class="grid-minor"/>
+<line x1="2273.7" y1="248.0" x2="2273.7" y2="742.0" class="grid-minor"/>
+<line x1="2279.6" y1="248.0" x2="2279.6" y2="742.0" class="grid-minor"/>
+<line x1="2285.5" y1="248.0" x2="2285.5" y2="742.0" class="grid-minor"/>
+<line x1="2291.4" y1="248.0" x2="2291.4" y2="742.0" class="grid-major"/>
+<text x="2289.4" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 2289.4 770.0)">2025</text>
+<line x1="2297.3" y1="248.0" x2="2297.3" y2="742.0" class="grid-minor"/>
+<line x1="2303.3" y1="248.0" x2="2303.3" y2="742.0" class="grid-minor"/>
+<line x1="2309.2" y1="248.0" x2="2309.2" y2="742.0" class="grid-minor"/>
+<line x1="2315.1" y1="248.0" x2="2315.1" y2="742.0" class="grid-minor"/>
+<line x1="2321.0" y1="248.0" x2="2321.0" y2="742.0" class="grid-major"/>
+<text x="2319.0" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 2319.0 770.0)">2030</text>
+<line x1="1700.0" y1="742.0" x2="2321.0" y2="742.0" class="grid-major"/>
+<text x="1690.0" y="748.0" class="tick" text-anchor="end">0.550</text>
+<line x1="1700.0" y1="671.4" x2="2321.0" y2="671.4" class="grid-major"/>
+<text x="1690.0" y="677.4" class="tick" text-anchor="end">0.600</text>
+<line x1="1700.0" y1="600.9" x2="2321.0" y2="600.9" class="grid-major"/>
+<text x="1690.0" y="606.9" class="tick" text-anchor="end">0.650</text>
+<line x1="1700.0" y1="530.3" x2="2321.0" y2="530.3" class="grid-major"/>
+<text x="1690.0" y="536.3" class="tick" text-anchor="end">0.700</text>
+<line x1="1700.0" y1="459.7" x2="2321.0" y2="459.7" class="grid-major"/>
+<text x="1690.0" y="465.7" class="tick" text-anchor="end">0.750</text>
+<line x1="1700.0" y1="389.1" x2="2321.0" y2="389.1" class="grid-major"/>
+<text x="1690.0" y="395.1" class="tick" text-anchor="end">0.800</text>
+<line x1="1700.0" y1="318.6" x2="2321.0" y2="318.6" class="grid-major"/>
+<text x="1690.0" y="324.6" class="tick" text-anchor="end">0.850</text>
+<line x1="1700.0" y1="248.0" x2="2321.0" y2="248.0" class="grid-major"/>
+<text x="1690.0" y="254.0" class="tick" text-anchor="end">0.900</text>
+<line x1="1700.0" y1="706.7" x2="2321.0" y2="706.7" class="grid-minor"/>
+<line x1="1700.0" y1="636.1" x2="2321.0" y2="636.1" class="grid-minor"/>
+<line x1="1700.0" y1="565.6" x2="2321.0" y2="565.6" class="grid-minor"/>
+<line x1="1700.0" y1="495.0" x2="2321.0" y2="495.0" class="grid-minor"/>
+<line x1="1700.0" y1="424.4" x2="2321.0" y2="424.4" class="grid-minor"/>
+<line x1="1700.0" y1="353.9" x2="2321.0" y2="353.9" class="grid-minor"/>
+<line x1="1700.0" y1="283.3" x2="2321.0" y2="283.3" class="grid-minor"/>
+<rect x="1700.0" y="248.0" width="621.0" height="494.0" class="frame"/>
+<path d="M 1983.9,431.9 M 2013.5,585.1 L 2019.4,585.5 L 2025.3,590.9 L 2031.2,595.6 L 2037.1,595.9 L 2043.0,601.3 L 2048.9,601.9 L 2054.9,594.9 L 2060.8,595.1 L 2066.7,589.6 L 2072.6,590.4" fill="none" stroke="#bf5928" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 10"/>
+<rect x="1979.4" y="427.4" width="9.0" height="9.0" fill="#bf5928"><title>1973 | Brazil | Gross income | kolkata = 0.769730</title></rect>
+<rect x="2009.0" y="580.6" width="9.0" height="9.0" fill="#bf5928"><title>1978 | Brazil | Gross income | kolkata = 0.661199</title></rect>
+<rect x="2014.9" y="581.0" width="9.0" height="9.0" fill="#bf5928"><title>1979 | Brazil | Gross income | kolkata = 0.660914</title></rect>
+<rect x="2020.8" y="586.4" width="9.0" height="9.0" fill="#bf5928"><title>1980 | Brazil | Gross income | kolkata = 0.657036</title></rect>
+<rect x="2026.7" y="591.1" width="9.0" height="9.0" fill="#bf5928"><title>1981 | Brazil | Gross income | kolkata = 0.653713</title></rect>
+<rect x="2032.6" y="591.4" width="9.0" height="9.0" fill="#bf5928"><title>1982 | Brazil | Gross income | kolkata = 0.653526</title></rect>
+<rect x="2038.5" y="596.8" width="9.0" height="9.0" fill="#bf5928"><title>1983 | Brazil | Gross income | kolkata = 0.649706</title></rect>
+<rect x="2044.4" y="597.4" width="9.0" height="9.0" fill="#bf5928"><title>1984 | Brazil | Gross income | kolkata = 0.649240</title></rect>
+<rect x="2050.4" y="590.4" width="9.0" height="9.0" fill="#bf5928"><title>1985 | Brazil | Gross income | kolkata = 0.654188</title></rect>
+<rect x="2056.3" y="590.6" width="9.0" height="9.0" fill="#bf5928"><title>1986 | Brazil | Gross income | kolkata = 0.654096</title></rect>
+<rect x="2062.2" y="585.1" width="9.0" height="9.0" fill="#bf5928"><title>1987 | Brazil | Gross income | kolkata = 0.657968</title></rect>
+<rect x="2068.1" y="585.9" width="9.0" height="9.0" fill="#bf5928"><title>1988 | Brazil | Gross income | kolkata = 0.657380</title></rect>
+<path d="M 1824.2,554.4 L 1830.1,564.4 L 1836.0,566.2 L 1841.9,571.5 L 1847.9,564.9 L 1853.8,550.2 L 1859.7,562.0 L 1865.6,547.1 L 1871.5,567.9 L 1877.4,573.3 L 1883.3,596.4 L 1889.3,598.5 L 1895.2,608.6 L 1901.1,608.1 L 1907.0,635.1" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1924.7,635.9 L 1930.7,599.8 L 1936.6,562.5" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1948.4,563.3 L 1954.3,449.5 L 1960.2,433.0 L 1966.1,435.2 L 1972.1,404.5 L 1978.0,401.6" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1989.8,356.8 L 1995.7,519.3 L 2001.6,524.5 L 2007.5,527.9" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1824.2" cy="554.4" r="4.5" fill="#2f6f9f"><title>1946 | Brazil | Declared net income | kolkata = 0.682901</title></circle>
+<circle cx="1830.1" cy="564.4" r="4.5" fill="#2f6f9f"><title>1947 | Brazil | Declared net income | kolkata = 0.675829</title></circle>
+<circle cx="1836.0" cy="566.2" r="4.5" fill="#2f6f9f"><title>1948 | Brazil | Declared net income | kolkata = 0.674556</title></circle>
+<circle cx="1841.9" cy="571.5" r="4.5" fill="#2f6f9f"><title>1949 | Brazil | Declared net income | kolkata = 0.670781</title></circle>
+<circle cx="1847.9" cy="564.9" r="4.5" fill="#2f6f9f"><title>1950 | Brazil | Declared net income | kolkata = 0.675440</title></circle>
+<circle cx="1853.8" cy="550.2" r="4.5" fill="#2f6f9f"><title>1951 | Brazil | Declared net income | kolkata = 0.685864</title></circle>
+<circle cx="1859.7" cy="562.0" r="4.5" fill="#2f6f9f"><title>1952 | Brazil | Declared net income | kolkata = 0.677519</title></circle>
+<circle cx="1865.6" cy="547.1" r="4.5" fill="#2f6f9f"><title>1953 | Brazil | Declared net income | kolkata = 0.688066</title></circle>
+<circle cx="1871.5" cy="567.9" r="4.5" fill="#2f6f9f"><title>1954 | Brazil | Declared net income | kolkata = 0.673345</title></circle>
+<circle cx="1877.4" cy="573.3" r="4.5" fill="#2f6f9f"><title>1955 | Brazil | Declared net income | kolkata = 0.669539</title></circle>
+<circle cx="1883.3" cy="596.4" r="4.5" fill="#2f6f9f"><title>1956 | Brazil | Declared net income | kolkata = 0.653140</title></circle>
+<circle cx="1889.3" cy="598.5" r="4.5" fill="#2f6f9f"><title>1957 | Brazil | Declared net income | kolkata = 0.651678</title></circle>
+<circle cx="1895.2" cy="608.6" r="4.5" fill="#2f6f9f"><title>1958 | Brazil | Declared net income | kolkata = 0.644482</title></circle>
+<circle cx="1901.1" cy="608.1" r="4.5" fill="#2f6f9f"><title>1959 | Brazil | Declared net income | kolkata = 0.644900</title></circle>
+<circle cx="1907.0" cy="635.1" r="4.5" fill="#2f6f9f"><title>1960 | Brazil | Net income | kolkata = 0.625714</title></circle>
+<circle cx="1924.7" cy="635.9" r="4.5" fill="#2f6f9f"><title>1963 | Brazil | Net income | kolkata = 0.625201</title></circle>
+<circle cx="1930.7" cy="599.8" r="4.5" fill="#2f6f9f"><title>1964 | Brazil | Net income | kolkata = 0.650757</title></circle>
+<circle cx="1936.6" cy="562.5" r="4.5" fill="#2f6f9f"><title>1965 | Brazil | Net income | kolkata = 0.677146</title></circle>
+<circle cx="1948.4" cy="563.3" r="4.5" fill="#2f6f9f"><title>1967 | Brazil | Net income | kolkata = 0.676586</title></circle>
+<circle cx="1954.3" cy="449.5" r="4.5" fill="#2f6f9f"><title>1968 | Brazil | Net income | kolkata = 0.757224</title></circle>
+<circle cx="1960.2" cy="433.0" r="4.5" fill="#2f6f9f"><title>1969 | Brazil | Net income | kolkata = 0.768952</title></circle>
+<circle cx="1966.1" cy="435.2" r="4.5" fill="#2f6f9f"><title>1970 | Brazil | Net income | kolkata = 0.767374</title></circle>
+<circle cx="1972.1" cy="404.5" r="4.5" fill="#2f6f9f"><title>1971 | Brazil | Net income | kolkata = 0.789099</title></circle>
+<circle cx="1978.0" cy="401.6" r="4.5" fill="#2f6f9f"><title>1972 | Brazil | Net income | kolkata = 0.791168</title></circle>
+<circle cx="1989.8" cy="356.8" r="4.5" fill="#2f6f9f"><title>1974 | Brazil | Net income | kolkata = 0.822883</title></circle>
+<circle cx="1995.7" cy="519.3" r="4.5" fill="#2f6f9f"><title>1975 | Brazil | Net income | kolkata = 0.707756</title></circle>
+<circle cx="2001.6" cy="524.5" r="4.5" fill="#2f6f9f"><title>1976 | Brazil | Net income | kolkata = 0.704133</title></circle>
+<circle cx="2007.5" cy="527.9" r="4.5" fill="#2f6f9f"><title>1977 | Brazil | Net income | kolkata = 0.701667</title></circle>
+<path d="M 2119.9,563.0 L 2125.8,559.0 L 2131.7,557.7" fill="none" stroke="#735fac" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 8 3 8"/>
+<path d="M 2143.6,550.4 M 2155.4,547.9" fill="none" stroke="#735fac" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 8 3 8"/>
+<polygon points="2119.9,558.5 2124.4,563.0 2119.9,567.5 2115.4,563.0" fill="#735fac"><title>1996 | Brazil | Taxable income | kolkata = 0.676851</title></polygon>
+<polygon points="2125.8,554.5 2130.3,559.0 2125.8,563.5 2121.3,559.0" fill="#735fac"><title>1997 | Brazil | Taxable income | kolkata = 0.679629</title></polygon>
+<polygon points="2131.7,553.2 2136.2,557.7 2131.7,562.2 2127.2,557.7" fill="#735fac"><title>1998 | Brazil | Taxable income | kolkata = 0.680563</title></polygon>
+<polygon points="2143.6,545.9 2148.1,550.4 2143.6,554.9 2139.1,550.4" fill="#735fac"><title>2000 | Brazil | Taxable income | kolkata = 0.685745</title></polygon>
+<polygon points="2155.4,543.4 2159.9,547.9 2155.4,552.4 2150.9,547.9" fill="#735fac"><title>2002 | Brazil | Gross taxable income | kolkata = 0.687521</title></polygon>
+<path d="M 2179.1,501.7 L 2185.0,503.3 L 2190.9,497.1 L 2196.8,510.9 L 2202.7,510.3 L 2208.6,505.7 L 2214.5,517.1 L 2220.5,522.1 L 2226.4,514.0 L 2232.3,511.5 L 2238.2,513.1 L 2244.1,511.7 L 2250.0,512.7 L 2255.9,509.3 L 2261.9,504.9 L 2267.8,489.4 L 2273.7,495.8 L 2279.6,485.7 L 2285.5,491.3" fill="none" stroke="#397f47" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"/>
+<polygon points="2179.1,497.2 2183.6,506.2 2174.6,506.2" fill="#397f47"><title>2006 | Brazil | Total income | kolkata = 0.720270</title></polygon>
+<polygon points="2185.0,498.8 2189.5,507.8 2180.5,507.8" fill="#397f47"><title>2007 | Brazil | Total income | kolkata = 0.719131</title></polygon>
+<polygon points="2190.9,492.6 2195.4,501.6 2186.4,501.6" fill="#397f47"><title>2008 | Brazil | Total income | kolkata = 0.723510</title></polygon>
+<polygon points="2196.8,506.4 2201.3,515.4 2192.3,515.4" fill="#397f47"><title>2009 | Brazil | Total income | kolkata = 0.713750</title></polygon>
+<polygon points="2202.7,505.8 2207.2,514.8 2198.2,514.8" fill="#397f47"><title>2010 | Brazil | Total income | kolkata = 0.714183</title></polygon>
+<polygon points="2208.6,501.2 2213.1,510.2 2204.1,510.2" fill="#397f47"><title>2011 | Brazil | Total income | kolkata = 0.717384</title></polygon>
+<polygon points="2214.5,512.6 2219.0,521.6 2210.0,521.6" fill="#397f47"><title>2012 | Brazil | Total income | kolkata = 0.709312</title></polygon>
+<polygon points="2220.5,517.6 2225.0,526.6 2216.0,526.6" fill="#397f47"><title>2013 | Brazil | Total income | kolkata = 0.705801</title></polygon>
+<polygon points="2226.4,509.5 2230.9,518.5 2221.9,518.5" fill="#397f47"><title>2014 | Brazil | Total income | kolkata = 0.711574</title></polygon>
+<polygon points="2232.3,507.0 2236.8,516.0 2227.8,516.0" fill="#397f47"><title>2015 | Brazil | Total income | kolkata = 0.713332</title></polygon>
+<polygon points="2238.2,508.6 2242.7,517.6 2233.7,517.6" fill="#397f47"><title>2016 | Brazil | Total income | kolkata = 0.712190</title></polygon>
+<polygon points="2244.1,507.2 2248.6,516.2 2239.6,516.2" fill="#397f47"><title>2017 | Brazil | Total income | kolkata = 0.713177</title></polygon>
+<polygon points="2250.0,508.2 2254.5,517.2 2245.5,517.2" fill="#397f47"><title>2018 | Brazil | Total income | kolkata = 0.712442</title></polygon>
+<polygon points="2255.9,504.8 2260.4,513.8 2251.4,513.8" fill="#397f47"><title>2019 | Brazil | Total income | kolkata = 0.714892</title></polygon>
+<polygon points="2261.9,500.4 2266.4,509.4 2257.4,509.4" fill="#397f47"><title>2020 | Brazil | Total income | kolkata = 0.717974</title></polygon>
+<polygon points="2267.8,484.9 2272.3,493.9 2263.3,493.9" fill="#397f47"><title>2021 | Brazil | Total income | kolkata = 0.728998</title></polygon>
+<polygon points="2273.7,491.3 2278.2,500.3 2269.2,500.3" fill="#397f47"><title>2022 | Brazil | Total income | kolkata = 0.724439</title></polygon>
+<polygon points="2279.6,481.2 2284.1,490.2 2275.1,490.2" fill="#397f47"><title>2023 | Brazil | Total income | kolkata = 0.731594</title></polygon>
+<polygon points="2285.5,486.8 2290.0,495.8 2281.0,495.8" fill="#397f47"><title>2024 | Brazil | Total income | kolkata = 0.727620</title></polygon>
+<path d="M 1711.8,455.6 L 1717.7,457.5" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1747.3,572.9 L 1753.2,569.0 L 1759.1,555.8 L 1765.1,574.5 L 1771.0,550.4 L 1776.9,573.4 L 1782.8,565.4 L 1788.7,554.5 L 1794.6,522.2 L 1800.5,491.7 L 1806.5,498.5" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1711.8" cy="455.6" r="4.5" fill="#2f6f9f"><title>1927 | Distrito Federal | Net income | kolkata = 0.752947</title></circle>
+<circle cx="1717.7" cy="457.5" r="4.5" fill="#2f6f9f"><title>1928 | Distrito Federal | Net income | kolkata = 0.751592</title></circle>
+<circle cx="1747.3" cy="572.9" r="4.5" fill="#2f6f9f"><title>1933 | Distrito Federal | Net income total | kolkata = 0.669780</title></circle>
+<circle cx="1753.2" cy="569.0" r="4.5" fill="#2f6f9f"><title>1934 | Distrito Federal | Net income total | kolkata = 0.672582</title></circle>
+<circle cx="1759.1" cy="555.8" r="4.5" fill="#2f6f9f"><title>1935 | Distrito Federal | Net income total | kolkata = 0.681906</title></circle>
+<circle cx="1765.1" cy="574.5" r="4.5" fill="#2f6f9f"><title>1936 | Distrito Federal | Net income total | kolkata = 0.668645</title></circle>
+<circle cx="1771.0" cy="550.4" r="4.5" fill="#2f6f9f"><title>1937 | Distrito Federal | Net income total | kolkata = 0.685765</title></circle>
+<circle cx="1776.9" cy="573.4" r="4.5" fill="#2f6f9f"><title>1938 | Distrito Federal | Net income total | kolkata = 0.669435</title></circle>
+<circle cx="1782.8" cy="565.4" r="4.5" fill="#2f6f9f"><title>1939 | Distrito Federal | Net income total | kolkata = 0.675138</title></circle>
+<circle cx="1788.7" cy="554.5" r="4.5" fill="#2f6f9f"><title>1940 | Distrito Federal | Net income total | kolkata = 0.682817</title></circle>
+<circle cx="1794.6" cy="522.2" r="4.5" fill="#2f6f9f"><title>1941 | Distrito Federal | Net income total | kolkata = 0.705714</title></circle>
+<circle cx="1800.5" cy="491.7" r="4.5" fill="#2f6f9f"><title>1942 | Distrito Federal | Net income total | kolkata = 0.727345</title></circle>
+<circle cx="1806.5" cy="498.5" r="4.5" fill="#2f6f9f"><title>1943 | Distrito Federal | Net income total | kolkata = 0.722498</title></circle>
+<circle cx="1942.5" cy="575.9" r="4.5" fill="#2f6f9f"><title>1966 | Guanabara | Net income | kolkata = 0.667684</title></circle>
+<text x="2010.5" y="816.0" class="axis" text-anchor="middle">Calendar year</text>
+<text x="78.0" y="913.0" class="panel-title">Pietra index P [4]</text>
+<line x1="158.0" y1="940.0" x2="158.0" y2="1434.0" class="grid-major"/>
+<text x="156.0" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 156.0 1462.0)">1925</text>
+<line x1="163.9" y1="940.0" x2="163.9" y2="1434.0" class="grid-minor"/>
+<line x1="169.8" y1="940.0" x2="169.8" y2="1434.0" class="grid-minor"/>
+<line x1="175.7" y1="940.0" x2="175.7" y2="1434.0" class="grid-minor"/>
+<line x1="181.7" y1="940.0" x2="181.7" y2="1434.0" class="grid-minor"/>
+<line x1="187.6" y1="940.0" x2="187.6" y2="1434.0" class="grid-major"/>
+<text x="185.6" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 185.6 1462.0)">1930</text>
+<line x1="193.5" y1="940.0" x2="193.5" y2="1434.0" class="grid-minor"/>
+<line x1="199.4" y1="940.0" x2="199.4" y2="1434.0" class="grid-minor"/>
+<line x1="205.3" y1="940.0" x2="205.3" y2="1434.0" class="grid-minor"/>
+<line x1="211.2" y1="940.0" x2="211.2" y2="1434.0" class="grid-minor"/>
+<line x1="217.1" y1="940.0" x2="217.1" y2="1434.0" class="grid-major"/>
+<text x="215.1" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 215.1 1462.0)">1935</text>
+<line x1="223.1" y1="940.0" x2="223.1" y2="1434.0" class="grid-minor"/>
+<line x1="229.0" y1="940.0" x2="229.0" y2="1434.0" class="grid-minor"/>
+<line x1="234.9" y1="940.0" x2="234.9" y2="1434.0" class="grid-minor"/>
+<line x1="240.8" y1="940.0" x2="240.8" y2="1434.0" class="grid-minor"/>
+<line x1="246.7" y1="940.0" x2="246.7" y2="1434.0" class="grid-major"/>
+<text x="244.7" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 244.7 1462.0)">1940</text>
+<line x1="252.6" y1="940.0" x2="252.6" y2="1434.0" class="grid-minor"/>
+<line x1="258.5" y1="940.0" x2="258.5" y2="1434.0" class="grid-minor"/>
+<line x1="264.5" y1="940.0" x2="264.5" y2="1434.0" class="grid-minor"/>
+<line x1="270.4" y1="940.0" x2="270.4" y2="1434.0" class="grid-minor"/>
+<line x1="276.3" y1="940.0" x2="276.3" y2="1434.0" class="grid-major"/>
+<text x="274.3" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 274.3 1462.0)">1945</text>
+<line x1="282.2" y1="940.0" x2="282.2" y2="1434.0" class="grid-minor"/>
+<line x1="288.1" y1="940.0" x2="288.1" y2="1434.0" class="grid-minor"/>
+<line x1="294.0" y1="940.0" x2="294.0" y2="1434.0" class="grid-minor"/>
+<line x1="299.9" y1="940.0" x2="299.9" y2="1434.0" class="grid-minor"/>
+<line x1="305.9" y1="940.0" x2="305.9" y2="1434.0" class="grid-major"/>
+<text x="303.9" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 303.9 1462.0)">1950</text>
+<line x1="311.8" y1="940.0" x2="311.8" y2="1434.0" class="grid-minor"/>
+<line x1="317.7" y1="940.0" x2="317.7" y2="1434.0" class="grid-minor"/>
+<line x1="323.6" y1="940.0" x2="323.6" y2="1434.0" class="grid-minor"/>
+<line x1="329.5" y1="940.0" x2="329.5" y2="1434.0" class="grid-minor"/>
+<line x1="335.4" y1="940.0" x2="335.4" y2="1434.0" class="grid-major"/>
+<text x="333.4" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 333.4 1462.0)">1955</text>
+<line x1="341.3" y1="940.0" x2="341.3" y2="1434.0" class="grid-minor"/>
+<line x1="347.3" y1="940.0" x2="347.3" y2="1434.0" class="grid-minor"/>
+<line x1="353.2" y1="940.0" x2="353.2" y2="1434.0" class="grid-minor"/>
+<line x1="359.1" y1="940.0" x2="359.1" y2="1434.0" class="grid-minor"/>
+<line x1="365.0" y1="940.0" x2="365.0" y2="1434.0" class="grid-major"/>
+<text x="363.0" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 363.0 1462.0)">1960</text>
+<line x1="370.9" y1="940.0" x2="370.9" y2="1434.0" class="grid-minor"/>
+<line x1="376.8" y1="940.0" x2="376.8" y2="1434.0" class="grid-minor"/>
+<line x1="382.7" y1="940.0" x2="382.7" y2="1434.0" class="grid-minor"/>
+<line x1="388.7" y1="940.0" x2="388.7" y2="1434.0" class="grid-minor"/>
+<line x1="394.6" y1="940.0" x2="394.6" y2="1434.0" class="grid-major"/>
+<text x="392.6" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 392.6 1462.0)">1965</text>
+<line x1="400.5" y1="940.0" x2="400.5" y2="1434.0" class="grid-minor"/>
+<line x1="406.4" y1="940.0" x2="406.4" y2="1434.0" class="grid-minor"/>
+<line x1="412.3" y1="940.0" x2="412.3" y2="1434.0" class="grid-minor"/>
+<line x1="418.2" y1="940.0" x2="418.2" y2="1434.0" class="grid-minor"/>
+<line x1="424.1" y1="940.0" x2="424.1" y2="1434.0" class="grid-major"/>
+<text x="422.1" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 422.1 1462.0)">1970</text>
+<line x1="430.1" y1="940.0" x2="430.1" y2="1434.0" class="grid-minor"/>
+<line x1="436.0" y1="940.0" x2="436.0" y2="1434.0" class="grid-minor"/>
+<line x1="441.9" y1="940.0" x2="441.9" y2="1434.0" class="grid-minor"/>
+<line x1="447.8" y1="940.0" x2="447.8" y2="1434.0" class="grid-minor"/>
+<line x1="453.7" y1="940.0" x2="453.7" y2="1434.0" class="grid-major"/>
+<text x="451.7" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 451.7 1462.0)">1975</text>
+<line x1="459.6" y1="940.0" x2="459.6" y2="1434.0" class="grid-minor"/>
+<line x1="465.5" y1="940.0" x2="465.5" y2="1434.0" class="grid-minor"/>
+<line x1="471.5" y1="940.0" x2="471.5" y2="1434.0" class="grid-minor"/>
+<line x1="477.4" y1="940.0" x2="477.4" y2="1434.0" class="grid-minor"/>
+<line x1="483.3" y1="940.0" x2="483.3" y2="1434.0" class="grid-major"/>
+<text x="481.3" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 481.3 1462.0)">1980</text>
+<line x1="489.2" y1="940.0" x2="489.2" y2="1434.0" class="grid-minor"/>
+<line x1="495.1" y1="940.0" x2="495.1" y2="1434.0" class="grid-minor"/>
+<line x1="501.0" y1="940.0" x2="501.0" y2="1434.0" class="grid-minor"/>
+<line x1="506.9" y1="940.0" x2="506.9" y2="1434.0" class="grid-minor"/>
+<line x1="512.9" y1="940.0" x2="512.9" y2="1434.0" class="grid-major"/>
+<text x="510.9" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 510.9 1462.0)">1985</text>
+<line x1="518.8" y1="940.0" x2="518.8" y2="1434.0" class="grid-minor"/>
+<line x1="524.7" y1="940.0" x2="524.7" y2="1434.0" class="grid-minor"/>
+<line x1="530.6" y1="940.0" x2="530.6" y2="1434.0" class="grid-minor"/>
+<line x1="536.5" y1="940.0" x2="536.5" y2="1434.0" class="grid-minor"/>
+<line x1="542.4" y1="940.0" x2="542.4" y2="1434.0" class="grid-major"/>
+<text x="540.4" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 540.4 1462.0)">1990</text>
+<line x1="548.3" y1="940.0" x2="548.3" y2="1434.0" class="grid-minor"/>
+<line x1="554.3" y1="940.0" x2="554.3" y2="1434.0" class="grid-minor"/>
+<line x1="560.2" y1="940.0" x2="560.2" y2="1434.0" class="grid-minor"/>
+<line x1="566.1" y1="940.0" x2="566.1" y2="1434.0" class="grid-minor"/>
+<line x1="572.0" y1="940.0" x2="572.0" y2="1434.0" class="grid-major"/>
+<text x="570.0" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 570.0 1462.0)">1995</text>
+<line x1="577.9" y1="940.0" x2="577.9" y2="1434.0" class="grid-minor"/>
+<line x1="583.8" y1="940.0" x2="583.8" y2="1434.0" class="grid-minor"/>
+<line x1="589.7" y1="940.0" x2="589.7" y2="1434.0" class="grid-minor"/>
+<line x1="595.7" y1="940.0" x2="595.7" y2="1434.0" class="grid-minor"/>
+<line x1="601.6" y1="940.0" x2="601.6" y2="1434.0" class="grid-major"/>
+<text x="599.6" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 599.6 1462.0)">2000</text>
+<line x1="607.5" y1="940.0" x2="607.5" y2="1434.0" class="grid-minor"/>
+<line x1="613.4" y1="940.0" x2="613.4" y2="1434.0" class="grid-minor"/>
+<line x1="619.3" y1="940.0" x2="619.3" y2="1434.0" class="grid-minor"/>
+<line x1="625.2" y1="940.0" x2="625.2" y2="1434.0" class="grid-minor"/>
+<line x1="631.1" y1="940.0" x2="631.1" y2="1434.0" class="grid-major"/>
+<text x="629.1" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 629.1 1462.0)">2005</text>
+<line x1="637.1" y1="940.0" x2="637.1" y2="1434.0" class="grid-minor"/>
+<line x1="643.0" y1="940.0" x2="643.0" y2="1434.0" class="grid-minor"/>
+<line x1="648.9" y1="940.0" x2="648.9" y2="1434.0" class="grid-minor"/>
+<line x1="654.8" y1="940.0" x2="654.8" y2="1434.0" class="grid-minor"/>
+<line x1="660.7" y1="940.0" x2="660.7" y2="1434.0" class="grid-major"/>
+<text x="658.7" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 658.7 1462.0)">2010</text>
+<line x1="666.6" y1="940.0" x2="666.6" y2="1434.0" class="grid-minor"/>
+<line x1="672.5" y1="940.0" x2="672.5" y2="1434.0" class="grid-minor"/>
+<line x1="678.5" y1="940.0" x2="678.5" y2="1434.0" class="grid-minor"/>
+<line x1="684.4" y1="940.0" x2="684.4" y2="1434.0" class="grid-minor"/>
+<line x1="690.3" y1="940.0" x2="690.3" y2="1434.0" class="grid-major"/>
+<text x="688.3" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 688.3 1462.0)">2015</text>
+<line x1="696.2" y1="940.0" x2="696.2" y2="1434.0" class="grid-minor"/>
+<line x1="702.1" y1="940.0" x2="702.1" y2="1434.0" class="grid-minor"/>
+<line x1="708.0" y1="940.0" x2="708.0" y2="1434.0" class="grid-minor"/>
+<line x1="713.9" y1="940.0" x2="713.9" y2="1434.0" class="grid-minor"/>
+<line x1="719.9" y1="940.0" x2="719.9" y2="1434.0" class="grid-major"/>
+<text x="717.9" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 717.9 1462.0)">2020</text>
+<line x1="725.8" y1="940.0" x2="725.8" y2="1434.0" class="grid-minor"/>
+<line x1="731.7" y1="940.0" x2="731.7" y2="1434.0" class="grid-minor"/>
+<line x1="737.6" y1="940.0" x2="737.6" y2="1434.0" class="grid-minor"/>
+<line x1="743.5" y1="940.0" x2="743.5" y2="1434.0" class="grid-minor"/>
+<line x1="749.4" y1="940.0" x2="749.4" y2="1434.0" class="grid-major"/>
+<text x="747.4" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 747.4 1462.0)">2025</text>
+<line x1="755.3" y1="940.0" x2="755.3" y2="1434.0" class="grid-minor"/>
+<line x1="761.3" y1="940.0" x2="761.3" y2="1434.0" class="grid-minor"/>
+<line x1="767.2" y1="940.0" x2="767.2" y2="1434.0" class="grid-minor"/>
+<line x1="773.1" y1="940.0" x2="773.1" y2="1434.0" class="grid-minor"/>
+<line x1="779.0" y1="940.0" x2="779.0" y2="1434.0" class="grid-major"/>
+<text x="777.0" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 777.0 1462.0)">2030</text>
+<line x1="158.0" y1="1434.0" x2="779.0" y2="1434.0" class="grid-major"/>
+<text x="148.0" y="1440.0" class="tick" text-anchor="end">0.200</text>
+<line x1="158.0" y1="1384.6" x2="779.0" y2="1384.6" class="grid-major"/>
+<text x="148.0" y="1390.6" class="tick" text-anchor="end">0.250</text>
+<line x1="158.0" y1="1335.2" x2="779.0" y2="1335.2" class="grid-major"/>
+<text x="148.0" y="1341.2" class="tick" text-anchor="end">0.300</text>
+<line x1="158.0" y1="1285.8" x2="779.0" y2="1285.8" class="grid-major"/>
+<text x="148.0" y="1291.8" class="tick" text-anchor="end">0.350</text>
+<line x1="158.0" y1="1236.4" x2="779.0" y2="1236.4" class="grid-major"/>
+<text x="148.0" y="1242.4" class="tick" text-anchor="end">0.400</text>
+<line x1="158.0" y1="1187.0" x2="779.0" y2="1187.0" class="grid-major"/>
+<text x="148.0" y="1193.0" class="tick" text-anchor="end">0.450</text>
+<line x1="158.0" y1="1137.6" x2="779.0" y2="1137.6" class="grid-major"/>
+<text x="148.0" y="1143.6" class="tick" text-anchor="end">0.500</text>
+<line x1="158.0" y1="1088.2" x2="779.0" y2="1088.2" class="grid-major"/>
+<text x="148.0" y="1094.2" class="tick" text-anchor="end">0.550</text>
+<line x1="158.0" y1="1038.8" x2="779.0" y2="1038.8" class="grid-major"/>
+<text x="148.0" y="1044.8" class="tick" text-anchor="end">0.600</text>
+<line x1="158.0" y1="989.4" x2="779.0" y2="989.4" class="grid-major"/>
+<text x="148.0" y="995.4" class="tick" text-anchor="end">0.650</text>
+<line x1="158.0" y1="940.0" x2="779.0" y2="940.0" class="grid-major"/>
+<text x="148.0" y="946.0" class="tick" text-anchor="end">0.700</text>
+<line x1="158.0" y1="1409.3" x2="779.0" y2="1409.3" class="grid-minor"/>
+<line x1="158.0" y1="1359.9" x2="779.0" y2="1359.9" class="grid-minor"/>
+<line x1="158.0" y1="1310.5" x2="779.0" y2="1310.5" class="grid-minor"/>
+<line x1="158.0" y1="1261.1" x2="779.0" y2="1261.1" class="grid-minor"/>
+<line x1="158.0" y1="1211.7" x2="779.0" y2="1211.7" class="grid-minor"/>
+<line x1="158.0" y1="1162.3" x2="779.0" y2="1162.3" class="grid-minor"/>
+<line x1="158.0" y1="1112.9" x2="779.0" y2="1112.9" class="grid-minor"/>
+<line x1="158.0" y1="1063.5" x2="779.0" y2="1063.5" class="grid-minor"/>
+<line x1="158.0" y1="1014.1" x2="779.0" y2="1014.1" class="grid-minor"/>
+<line x1="158.0" y1="964.7" x2="779.0" y2="964.7" class="grid-minor"/>
+<rect x="158.0" y="940.0" width="621.0" height="494.0" class="frame"/>
+<path d="M 441.9,1081.6 M 471.5,1307.7 L 477.4,1311.5 L 483.3,1314.9 L 489.2,1324.3 L 495.1,1327.9 L 501.0,1333.0 L 506.9,1332.8 L 512.9,1321.2 L 518.8,1326.9 L 524.7,1311.7 L 530.6,1315.5" fill="none" stroke="#bf5928" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 10"/>
+<rect x="437.4" y="1077.1" width="9.0" height="9.0" fill="#bf5928"><title>1973 | Brazil | Gross income | pietra = 0.556696</title></rect>
+<rect x="467.0" y="1303.2" width="9.0" height="9.0" fill="#bf5928"><title>1978 | Brazil | Gross income | pietra = 0.327824</title></rect>
+<rect x="472.9" y="1307.0" width="9.0" height="9.0" fill="#bf5928"><title>1979 | Brazil | Gross income | pietra = 0.324008</title></rect>
+<rect x="478.8" y="1310.4" width="9.0" height="9.0" fill="#bf5928"><title>1980 | Brazil | Gross income | pietra = 0.320520</title></rect>
+<rect x="484.7" y="1319.8" width="9.0" height="9.0" fill="#bf5928"><title>1981 | Brazil | Gross income | pietra = 0.311049</title></rect>
+<rect x="490.6" y="1323.4" width="9.0" height="9.0" fill="#bf5928"><title>1982 | Brazil | Gross income | pietra = 0.307388</title></rect>
+<rect x="496.5" y="1328.5" width="9.0" height="9.0" fill="#bf5928"><title>1983 | Brazil | Gross income | pietra = 0.302224</title></rect>
+<rect x="502.4" y="1328.3" width="9.0" height="9.0" fill="#bf5928"><title>1984 | Brazil | Gross income | pietra = 0.302469</title></rect>
+<rect x="508.4" y="1316.7" width="9.0" height="9.0" fill="#bf5928"><title>1985 | Brazil | Gross income | pietra = 0.314139</title></rect>
+<rect x="514.3" y="1322.4" width="9.0" height="9.0" fill="#bf5928"><title>1986 | Brazil | Gross income | pietra = 0.308407</title></rect>
+<rect x="520.2" y="1307.2" width="9.0" height="9.0" fill="#bf5928"><title>1987 | Brazil | Gross income | pietra = 0.323799</title></rect>
+<rect x="526.1" y="1311.0" width="9.0" height="9.0" fill="#bf5928"><title>1988 | Brazil | Gross income | pietra = 0.319952</title></rect>
+<path d="M 282.2,1261.3 L 288.1,1271.8 L 294.0,1276.8 L 299.9,1284.0 L 305.9,1273.4 L 311.8,1264.2 L 317.7,1274.5 L 323.6,1252.7 L 329.5,1281.1 L 335.4,1290.0 L 341.3,1318.8 L 347.3,1324.0 L 353.2,1337.6 L 359.1,1335.4 L 365.0,1376.7" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 382.7,1378.1 L 388.7,1333.0 L 394.6,1281.0" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 406.4,1276.4 L 412.3,1113.0 L 418.2,1093.8 L 424.1,1099.4 L 430.1,1055.5 L 436.0,1054.0" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 447.8,986.4 L 453.7,1218.0 L 459.6,1225.2 L 465.5,1229.7" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="282.2" cy="1261.3" r="4.5" fill="#2f6f9f"><title>1946 | Brazil | Declared net income | pietra = 0.374797</title></circle>
+<circle cx="288.1" cy="1271.8" r="4.5" fill="#2f6f9f"><title>1947 | Brazil | Declared net income | pietra = 0.364199</title></circle>
+<circle cx="294.0" cy="1276.8" r="4.5" fill="#2f6f9f"><title>1948 | Brazil | Declared net income | pietra = 0.359064</title></circle>
+<circle cx="299.9" cy="1284.0" r="4.5" fill="#2f6f9f"><title>1949 | Brazil | Declared net income | pietra = 0.351839</title></circle>
+<circle cx="305.9" cy="1273.4" r="4.5" fill="#2f6f9f"><title>1950 | Brazil | Declared net income | pietra = 0.362506</title></circle>
+<circle cx="311.8" cy="1264.2" r="4.5" fill="#2f6f9f"><title>1951 | Brazil | Declared net income | pietra = 0.371904</title></circle>
+<circle cx="317.7" cy="1274.5" r="4.5" fill="#2f6f9f"><title>1952 | Brazil | Declared net income | pietra = 0.361450</title></circle>
+<circle cx="323.6" cy="1252.7" r="4.5" fill="#2f6f9f"><title>1953 | Brazil | Declared net income | pietra = 0.383478</title></circle>
+<circle cx="329.5" cy="1281.1" r="4.5" fill="#2f6f9f"><title>1954 | Brazil | Declared net income | pietra = 0.354730</title></circle>
+<circle cx="335.4" cy="1290.0" r="4.5" fill="#2f6f9f"><title>1955 | Brazil | Declared net income | pietra = 0.345701</title></circle>
+<circle cx="341.3" cy="1318.8" r="4.5" fill="#2f6f9f"><title>1956 | Brazil | Declared net income | pietra = 0.316582</title></circle>
+<circle cx="347.3" cy="1324.0" r="4.5" fill="#2f6f9f"><title>1957 | Brazil | Declared net income | pietra = 0.311331</title></circle>
+<circle cx="353.2" cy="1337.6" r="4.5" fill="#2f6f9f"><title>1958 | Brazil | Declared net income | pietra = 0.297573</title></circle>
+<circle cx="359.1" cy="1335.4" r="4.5" fill="#2f6f9f"><title>1959 | Brazil | Declared net income | pietra = 0.299779</title></circle>
+<circle cx="365.0" cy="1376.7" r="4.5" fill="#2f6f9f"><title>1960 | Brazil | Net income | pietra = 0.257956</title></circle>
+<circle cx="382.7" cy="1378.1" r="4.5" fill="#2f6f9f"><title>1963 | Brazil | Net income | pietra = 0.256616</title></circle>
+<circle cx="388.7" cy="1333.0" r="4.5" fill="#2f6f9f"><title>1964 | Brazil | Net income | pietra = 0.302221</title></circle>
+<circle cx="394.6" cy="1281.0" r="4.5" fill="#2f6f9f"><title>1965 | Brazil | Net income | pietra = 0.354839</title></circle>
+<circle cx="406.4" cy="1276.4" r="4.5" fill="#2f6f9f"><title>1967 | Brazil | Net income | pietra = 0.359471</title></circle>
+<circle cx="412.3" cy="1113.0" r="4.5" fill="#2f6f9f"><title>1968 | Brazil | Net income | pietra = 0.524917</title></circle>
+<circle cx="418.2" cy="1093.8" r="4.5" fill="#2f6f9f"><title>1969 | Brazil | Net income | pietra = 0.544375</title></circle>
+<circle cx="424.1" cy="1099.4" r="4.5" fill="#2f6f9f"><title>1970 | Brazil | Net income | pietra = 0.538624</title></circle>
+<circle cx="430.1" cy="1055.5" r="4.5" fill="#2f6f9f"><title>1971 | Brazil | Net income | pietra = 0.583121</title></circle>
+<circle cx="436.0" cy="1054.0" r="4.5" fill="#2f6f9f"><title>1972 | Brazil | Net income | pietra = 0.584607</title></circle>
+<circle cx="447.8" cy="986.4" r="4.5" fill="#2f6f9f"><title>1974 | Brazil | Net income | pietra = 0.653068</title></circle>
+<circle cx="453.7" cy="1218.0" r="4.5" fill="#2f6f9f"><title>1975 | Brazil | Net income | pietra = 0.418641</title></circle>
+<circle cx="459.6" cy="1225.2" r="4.5" fill="#2f6f9f"><title>1976 | Brazil | Net income | pietra = 0.411363</title></circle>
+<circle cx="465.5" cy="1229.7" r="4.5" fill="#2f6f9f"><title>1977 | Brazil | Net income | pietra = 0.406774</title></circle>
+<path d="M 577.9,1280.6 L 583.8,1276.2 L 589.7,1274.3" fill="none" stroke="#735fac" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 8 3 8"/>
+<path d="M 601.6,1262.9 M 613.4,1259.7" fill="none" stroke="#735fac" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 8 3 8"/>
+<polygon points="577.9,1276.1 582.4,1280.6 577.9,1285.1 573.4,1280.6" fill="#735fac"><title>1996 | Brazil | Taxable income | pietra = 0.355222</title></polygon>
+<polygon points="583.8,1271.7 588.3,1276.2 583.8,1280.7 579.3,1276.2" fill="#735fac"><title>1997 | Brazil | Taxable income | pietra = 0.359675</title></polygon>
+<polygon points="589.7,1269.8 594.2,1274.3 589.7,1278.8 585.2,1274.3" fill="#735fac"><title>1998 | Brazil | Taxable income | pietra = 0.361682</title></polygon>
+<polygon points="601.6,1258.4 606.1,1262.9 601.6,1267.4 597.1,1262.9" fill="#735fac"><title>2000 | Brazil | Taxable income | pietra = 0.373210</title></polygon>
+<polygon points="613.4,1255.2 617.9,1259.7 613.4,1264.2 608.9,1259.7" fill="#735fac"><title>2002 | Brazil | Gross taxable income | pietra = 0.376393</title></polygon>
+<path d="M 637.1,1190.6 L 643.0,1178.5 L 648.9,1170.9 L 654.8,1189.5 L 660.7,1190.4 L 666.6,1186.6 L 672.5,1197.2 L 678.5,1203.1 L 684.4,1202.3 L 690.3,1199.2 L 696.2,1203.8 L 702.1,1203.8 L 708.0,1205.6 L 713.9,1200.3 L 719.9,1198.0 L 725.8,1171.2 L 731.7,1182.5 L 737.6,1165.9 L 743.5,1174.3" fill="none" stroke="#397f47" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"/>
+<polygon points="637.1,1186.1 641.6,1195.1 632.6,1195.1" fill="#397f47"><title>2006 | Brazil | Total income | pietra = 0.446397</title></polygon>
+<polygon points="643.0,1174.0 647.5,1183.0 638.5,1183.0" fill="#397f47"><title>2007 | Brazil | Total income | pietra = 0.458623</title></polygon>
+<polygon points="648.9,1166.4 653.4,1175.4 644.4,1175.4" fill="#397f47"><title>2008 | Brazil | Total income | pietra = 0.466313</title></polygon>
+<polygon points="654.8,1185.0 659.3,1194.0 650.3,1194.0" fill="#397f47"><title>2009 | Brazil | Total income | pietra = 0.447506</title></polygon>
+<polygon points="660.7,1185.9 665.2,1194.9 656.2,1194.9" fill="#397f47"><title>2010 | Brazil | Total income | pietra = 0.446585</title></polygon>
+<polygon points="666.6,1182.1 671.1,1191.1 662.1,1191.1" fill="#397f47"><title>2011 | Brazil | Total income | pietra = 0.450390</title></polygon>
+<polygon points="672.5,1192.7 677.0,1201.7 668.0,1201.7" fill="#397f47"><title>2012 | Brazil | Total income | pietra = 0.439669</title></polygon>
+<polygon points="678.5,1198.6 683.0,1207.6 674.0,1207.6" fill="#397f47"><title>2013 | Brazil | Total income | pietra = 0.433707</title></polygon>
+<polygon points="684.4,1197.8 688.9,1206.8 679.9,1206.8" fill="#397f47"><title>2014 | Brazil | Total income | pietra = 0.434563</title></polygon>
+<polygon points="690.3,1194.7 694.8,1203.7 685.8,1203.7" fill="#397f47"><title>2015 | Brazil | Total income | pietra = 0.437614</title></polygon>
+<polygon points="696.2,1199.3 700.7,1208.3 691.7,1208.3" fill="#397f47"><title>2016 | Brazil | Total income | pietra = 0.433041</title></polygon>
+<polygon points="702.1,1199.3 706.6,1208.3 697.6,1208.3" fill="#397f47"><title>2017 | Brazil | Total income | pietra = 0.433005</title></polygon>
+<polygon points="708.0,1201.1 712.5,1210.1 703.5,1210.1" fill="#397f47"><title>2018 | Brazil | Total income | pietra = 0.431196</title></polygon>
+<polygon points="713.9,1195.8 718.4,1204.8 709.4,1204.8" fill="#397f47"><title>2019 | Brazil | Total income | pietra = 0.436510</title></polygon>
+<polygon points="719.9,1193.5 724.4,1202.5 715.4,1202.5" fill="#397f47"><title>2020 | Brazil | Total income | pietra = 0.438825</title></polygon>
+<polygon points="725.8,1166.7 730.3,1175.7 721.3,1175.7" fill="#397f47"><title>2021 | Brazil | Total income | pietra = 0.465943</title></polygon>
+<polygon points="731.7,1178.0 736.2,1187.0 727.2,1187.0" fill="#397f47"><title>2022 | Brazil | Total income | pietra = 0.454530</title></polygon>
+<polygon points="737.6,1161.4 742.1,1170.4 733.1,1170.4" fill="#397f47"><title>2023 | Brazil | Total income | pietra = 0.471337</title></polygon>
+<polygon points="743.5,1169.8 748.0,1178.8 739.0,1178.8" fill="#397f47"><title>2024 | Brazil | Total income | pietra = 0.462852</title></polygon>
+<path d="M 169.8,1117.5 L 175.7,1115.1" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 205.3,1279.2 L 211.2,1284.2 L 217.1,1270.9 L 223.1,1294.0 L 229.0,1264.0 L 234.9,1292.4 L 240.8,1285.3 L 246.7,1270.2 L 252.6,1200.9 L 258.5,1156.5 L 264.5,1169.7" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="169.8" cy="1117.5" r="4.5" fill="#2f6f9f"><title>1927 | Distrito Federal | Net income | pietra = 0.520378</title></circle>
+<circle cx="175.7" cy="1115.1" r="4.5" fill="#2f6f9f"><title>1928 | Distrito Federal | Net income | pietra = 0.522738</title></circle>
+<circle cx="205.3" cy="1279.2" r="4.5" fill="#2f6f9f"><title>1933 | Distrito Federal | Net income total | pietra = 0.356700</title></circle>
+<circle cx="211.2" cy="1284.2" r="4.5" fill="#2f6f9f"><title>1934 | Distrito Federal | Net income total | pietra = 0.351659</title></circle>
+<circle cx="217.1" cy="1270.9" r="4.5" fill="#2f6f9f"><title>1935 | Distrito Federal | Net income total | pietra = 0.365076</title></circle>
+<circle cx="223.1" cy="1294.0" r="4.5" fill="#2f6f9f"><title>1936 | Distrito Federal | Net income total | pietra = 0.341680</title></circle>
+<circle cx="229.0" cy="1264.0" r="4.5" fill="#2f6f9f"><title>1937 | Distrito Federal | Net income total | pietra = 0.372039</title></circle>
+<circle cx="234.9" cy="1292.4" r="4.5" fill="#2f6f9f"><title>1938 | Distrito Federal | Net income total | pietra = 0.343369</title></circle>
+<circle cx="240.8" cy="1285.3" r="4.5" fill="#2f6f9f"><title>1939 | Distrito Federal | Net income total | pietra = 0.350478</title></circle>
+<circle cx="246.7" cy="1270.2" r="4.5" fill="#2f6f9f"><title>1940 | Distrito Federal | Net income total | pietra = 0.365825</title></circle>
+<circle cx="252.6" cy="1200.9" r="4.5" fill="#2f6f9f"><title>1941 | Distrito Federal | Net income total | pietra = 0.435894</title></circle>
+<circle cx="258.5" cy="1156.5" r="4.5" fill="#2f6f9f"><title>1942 | Distrito Federal | Net income total | pietra = 0.480913</title></circle>
+<circle cx="264.5" cy="1169.7" r="4.5" fill="#2f6f9f"><title>1943 | Distrito Federal | Net income total | pietra = 0.467497</title></circle>
+<circle cx="400.5" cy="1297.9" r="4.5" fill="#2f6f9f"><title>1966 | Guanabara | Net income | pietra = 0.337782</title></circle>
+<text x="468.5" y="1508.0" class="axis" text-anchor="middle">Calendar year</text>
+<text x="849.0" y="913.0" class="panel-title">Area B under the Lorenz curve [5]</text>
+<line x1="929.0" y1="940.0" x2="929.0" y2="1434.0" class="grid-major"/>
+<text x="927.0" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 927.0 1462.0)">1925</text>
+<line x1="934.9" y1="940.0" x2="934.9" y2="1434.0" class="grid-minor"/>
+<line x1="940.8" y1="940.0" x2="940.8" y2="1434.0" class="grid-minor"/>
+<line x1="946.7" y1="940.0" x2="946.7" y2="1434.0" class="grid-minor"/>
+<line x1="952.7" y1="940.0" x2="952.7" y2="1434.0" class="grid-minor"/>
+<line x1="958.6" y1="940.0" x2="958.6" y2="1434.0" class="grid-major"/>
+<text x="956.6" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 956.6 1462.0)">1930</text>
+<line x1="964.5" y1="940.0" x2="964.5" y2="1434.0" class="grid-minor"/>
+<line x1="970.4" y1="940.0" x2="970.4" y2="1434.0" class="grid-minor"/>
+<line x1="976.3" y1="940.0" x2="976.3" y2="1434.0" class="grid-minor"/>
+<line x1="982.2" y1="940.0" x2="982.2" y2="1434.0" class="grid-minor"/>
+<line x1="988.1" y1="940.0" x2="988.1" y2="1434.0" class="grid-major"/>
+<text x="986.1" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 986.1 1462.0)">1935</text>
+<line x1="994.1" y1="940.0" x2="994.1" y2="1434.0" class="grid-minor"/>
+<line x1="1000.0" y1="940.0" x2="1000.0" y2="1434.0" class="grid-minor"/>
+<line x1="1005.9" y1="940.0" x2="1005.9" y2="1434.0" class="grid-minor"/>
+<line x1="1011.8" y1="940.0" x2="1011.8" y2="1434.0" class="grid-minor"/>
+<line x1="1017.7" y1="940.0" x2="1017.7" y2="1434.0" class="grid-major"/>
+<text x="1015.7" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 1015.7 1462.0)">1940</text>
+<line x1="1023.6" y1="940.0" x2="1023.6" y2="1434.0" class="grid-minor"/>
+<line x1="1029.5" y1="940.0" x2="1029.5" y2="1434.0" class="grid-minor"/>
+<line x1="1035.5" y1="940.0" x2="1035.5" y2="1434.0" class="grid-minor"/>
+<line x1="1041.4" y1="940.0" x2="1041.4" y2="1434.0" class="grid-minor"/>
+<line x1="1047.3" y1="940.0" x2="1047.3" y2="1434.0" class="grid-major"/>
+<text x="1045.3" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 1045.3 1462.0)">1945</text>
+<line x1="1053.2" y1="940.0" x2="1053.2" y2="1434.0" class="grid-minor"/>
+<line x1="1059.1" y1="940.0" x2="1059.1" y2="1434.0" class="grid-minor"/>
+<line x1="1065.0" y1="940.0" x2="1065.0" y2="1434.0" class="grid-minor"/>
+<line x1="1070.9" y1="940.0" x2="1070.9" y2="1434.0" class="grid-minor"/>
+<line x1="1076.9" y1="940.0" x2="1076.9" y2="1434.0" class="grid-major"/>
+<text x="1074.9" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 1074.9 1462.0)">1950</text>
+<line x1="1082.8" y1="940.0" x2="1082.8" y2="1434.0" class="grid-minor"/>
+<line x1="1088.7" y1="940.0" x2="1088.7" y2="1434.0" class="grid-minor"/>
+<line x1="1094.6" y1="940.0" x2="1094.6" y2="1434.0" class="grid-minor"/>
+<line x1="1100.5" y1="940.0" x2="1100.5" y2="1434.0" class="grid-minor"/>
+<line x1="1106.4" y1="940.0" x2="1106.4" y2="1434.0" class="grid-major"/>
+<text x="1104.4" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 1104.4 1462.0)">1955</text>
+<line x1="1112.3" y1="940.0" x2="1112.3" y2="1434.0" class="grid-minor"/>
+<line x1="1118.3" y1="940.0" x2="1118.3" y2="1434.0" class="grid-minor"/>
+<line x1="1124.2" y1="940.0" x2="1124.2" y2="1434.0" class="grid-minor"/>
+<line x1="1130.1" y1="940.0" x2="1130.1" y2="1434.0" class="grid-minor"/>
+<line x1="1136.0" y1="940.0" x2="1136.0" y2="1434.0" class="grid-major"/>
+<text x="1134.0" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 1134.0 1462.0)">1960</text>
+<line x1="1141.9" y1="940.0" x2="1141.9" y2="1434.0" class="grid-minor"/>
+<line x1="1147.8" y1="940.0" x2="1147.8" y2="1434.0" class="grid-minor"/>
+<line x1="1153.7" y1="940.0" x2="1153.7" y2="1434.0" class="grid-minor"/>
+<line x1="1159.7" y1="940.0" x2="1159.7" y2="1434.0" class="grid-minor"/>
+<line x1="1165.6" y1="940.0" x2="1165.6" y2="1434.0" class="grid-major"/>
+<text x="1163.6" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 1163.6 1462.0)">1965</text>
+<line x1="1171.5" y1="940.0" x2="1171.5" y2="1434.0" class="grid-minor"/>
+<line x1="1177.4" y1="940.0" x2="1177.4" y2="1434.0" class="grid-minor"/>
+<line x1="1183.3" y1="940.0" x2="1183.3" y2="1434.0" class="grid-minor"/>
+<line x1="1189.2" y1="940.0" x2="1189.2" y2="1434.0" class="grid-minor"/>
+<line x1="1195.1" y1="940.0" x2="1195.1" y2="1434.0" class="grid-major"/>
+<text x="1193.1" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 1193.1 1462.0)">1970</text>
+<line x1="1201.1" y1="940.0" x2="1201.1" y2="1434.0" class="grid-minor"/>
+<line x1="1207.0" y1="940.0" x2="1207.0" y2="1434.0" class="grid-minor"/>
+<line x1="1212.9" y1="940.0" x2="1212.9" y2="1434.0" class="grid-minor"/>
+<line x1="1218.8" y1="940.0" x2="1218.8" y2="1434.0" class="grid-minor"/>
+<line x1="1224.7" y1="940.0" x2="1224.7" y2="1434.0" class="grid-major"/>
+<text x="1222.7" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 1222.7 1462.0)">1975</text>
+<line x1="1230.6" y1="940.0" x2="1230.6" y2="1434.0" class="grid-minor"/>
+<line x1="1236.5" y1="940.0" x2="1236.5" y2="1434.0" class="grid-minor"/>
+<line x1="1242.5" y1="940.0" x2="1242.5" y2="1434.0" class="grid-minor"/>
+<line x1="1248.4" y1="940.0" x2="1248.4" y2="1434.0" class="grid-minor"/>
+<line x1="1254.3" y1="940.0" x2="1254.3" y2="1434.0" class="grid-major"/>
+<text x="1252.3" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 1252.3 1462.0)">1980</text>
+<line x1="1260.2" y1="940.0" x2="1260.2" y2="1434.0" class="grid-minor"/>
+<line x1="1266.1" y1="940.0" x2="1266.1" y2="1434.0" class="grid-minor"/>
+<line x1="1272.0" y1="940.0" x2="1272.0" y2="1434.0" class="grid-minor"/>
+<line x1="1277.9" y1="940.0" x2="1277.9" y2="1434.0" class="grid-minor"/>
+<line x1="1283.9" y1="940.0" x2="1283.9" y2="1434.0" class="grid-major"/>
+<text x="1281.9" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 1281.9 1462.0)">1985</text>
+<line x1="1289.8" y1="940.0" x2="1289.8" y2="1434.0" class="grid-minor"/>
+<line x1="1295.7" y1="940.0" x2="1295.7" y2="1434.0" class="grid-minor"/>
+<line x1="1301.6" y1="940.0" x2="1301.6" y2="1434.0" class="grid-minor"/>
+<line x1="1307.5" y1="940.0" x2="1307.5" y2="1434.0" class="grid-minor"/>
+<line x1="1313.4" y1="940.0" x2="1313.4" y2="1434.0" class="grid-major"/>
+<text x="1311.4" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 1311.4 1462.0)">1990</text>
+<line x1="1319.3" y1="940.0" x2="1319.3" y2="1434.0" class="grid-minor"/>
+<line x1="1325.3" y1="940.0" x2="1325.3" y2="1434.0" class="grid-minor"/>
+<line x1="1331.2" y1="940.0" x2="1331.2" y2="1434.0" class="grid-minor"/>
+<line x1="1337.1" y1="940.0" x2="1337.1" y2="1434.0" class="grid-minor"/>
+<line x1="1343.0" y1="940.0" x2="1343.0" y2="1434.0" class="grid-major"/>
+<text x="1341.0" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 1341.0 1462.0)">1995</text>
+<line x1="1348.9" y1="940.0" x2="1348.9" y2="1434.0" class="grid-minor"/>
+<line x1="1354.8" y1="940.0" x2="1354.8" y2="1434.0" class="grid-minor"/>
+<line x1="1360.7" y1="940.0" x2="1360.7" y2="1434.0" class="grid-minor"/>
+<line x1="1366.7" y1="940.0" x2="1366.7" y2="1434.0" class="grid-minor"/>
+<line x1="1372.6" y1="940.0" x2="1372.6" y2="1434.0" class="grid-major"/>
+<text x="1370.6" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 1370.6 1462.0)">2000</text>
+<line x1="1378.5" y1="940.0" x2="1378.5" y2="1434.0" class="grid-minor"/>
+<line x1="1384.4" y1="940.0" x2="1384.4" y2="1434.0" class="grid-minor"/>
+<line x1="1390.3" y1="940.0" x2="1390.3" y2="1434.0" class="grid-minor"/>
+<line x1="1396.2" y1="940.0" x2="1396.2" y2="1434.0" class="grid-minor"/>
+<line x1="1402.1" y1="940.0" x2="1402.1" y2="1434.0" class="grid-major"/>
+<text x="1400.1" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 1400.1 1462.0)">2005</text>
+<line x1="1408.1" y1="940.0" x2="1408.1" y2="1434.0" class="grid-minor"/>
+<line x1="1414.0" y1="940.0" x2="1414.0" y2="1434.0" class="grid-minor"/>
+<line x1="1419.9" y1="940.0" x2="1419.9" y2="1434.0" class="grid-minor"/>
+<line x1="1425.8" y1="940.0" x2="1425.8" y2="1434.0" class="grid-minor"/>
+<line x1="1431.7" y1="940.0" x2="1431.7" y2="1434.0" class="grid-major"/>
+<text x="1429.7" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 1429.7 1462.0)">2010</text>
+<line x1="1437.6" y1="940.0" x2="1437.6" y2="1434.0" class="grid-minor"/>
+<line x1="1443.5" y1="940.0" x2="1443.5" y2="1434.0" class="grid-minor"/>
+<line x1="1449.5" y1="940.0" x2="1449.5" y2="1434.0" class="grid-minor"/>
+<line x1="1455.4" y1="940.0" x2="1455.4" y2="1434.0" class="grid-minor"/>
+<line x1="1461.3" y1="940.0" x2="1461.3" y2="1434.0" class="grid-major"/>
+<text x="1459.3" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 1459.3 1462.0)">2015</text>
+<line x1="1467.2" y1="940.0" x2="1467.2" y2="1434.0" class="grid-minor"/>
+<line x1="1473.1" y1="940.0" x2="1473.1" y2="1434.0" class="grid-minor"/>
+<line x1="1479.0" y1="940.0" x2="1479.0" y2="1434.0" class="grid-minor"/>
+<line x1="1484.9" y1="940.0" x2="1484.9" y2="1434.0" class="grid-minor"/>
+<line x1="1490.9" y1="940.0" x2="1490.9" y2="1434.0" class="grid-major"/>
+<text x="1488.9" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 1488.9 1462.0)">2020</text>
+<line x1="1496.8" y1="940.0" x2="1496.8" y2="1434.0" class="grid-minor"/>
+<line x1="1502.7" y1="940.0" x2="1502.7" y2="1434.0" class="grid-minor"/>
+<line x1="1508.6" y1="940.0" x2="1508.6" y2="1434.0" class="grid-minor"/>
+<line x1="1514.5" y1="940.0" x2="1514.5" y2="1434.0" class="grid-minor"/>
+<line x1="1520.4" y1="940.0" x2="1520.4" y2="1434.0" class="grid-major"/>
+<text x="1518.4" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 1518.4 1462.0)">2025</text>
+<line x1="1526.3" y1="940.0" x2="1526.3" y2="1434.0" class="grid-minor"/>
+<line x1="1532.3" y1="940.0" x2="1532.3" y2="1434.0" class="grid-minor"/>
+<line x1="1538.2" y1="940.0" x2="1538.2" y2="1434.0" class="grid-minor"/>
+<line x1="1544.1" y1="940.0" x2="1544.1" y2="1434.0" class="grid-minor"/>
+<line x1="1550.0" y1="940.0" x2="1550.0" y2="1434.0" class="grid-major"/>
+<text x="1548.0" y="1462.0" class="tick" text-anchor="end" transform="rotate(-55 1548.0 1462.0)">2030</text>
+<line x1="929.0" y1="1434.0" x2="1550.0" y2="1434.0" class="grid-major"/>
+<text x="919.0" y="1440.0" class="tick" text-anchor="end">0.125</text>
+<line x1="929.0" y1="1379.1" x2="1550.0" y2="1379.1" class="grid-major"/>
+<text x="919.0" y="1385.1" class="tick" text-anchor="end">0.150</text>
+<line x1="929.0" y1="1324.2" x2="1550.0" y2="1324.2" class="grid-major"/>
+<text x="919.0" y="1330.2" class="tick" text-anchor="end">0.175</text>
+<line x1="929.0" y1="1269.3" x2="1550.0" y2="1269.3" class="grid-major"/>
+<text x="919.0" y="1275.3" class="tick" text-anchor="end">0.200</text>
+<line x1="929.0" y1="1214.4" x2="1550.0" y2="1214.4" class="grid-major"/>
+<text x="919.0" y="1220.4" class="tick" text-anchor="end">0.225</text>
+<line x1="929.0" y1="1159.6" x2="1550.0" y2="1159.6" class="grid-major"/>
+<text x="919.0" y="1165.6" class="tick" text-anchor="end">0.250</text>
+<line x1="929.0" y1="1104.7" x2="1550.0" y2="1104.7" class="grid-major"/>
+<text x="919.0" y="1110.7" class="tick" text-anchor="end">0.275</text>
+<line x1="929.0" y1="1049.8" x2="1550.0" y2="1049.8" class="grid-major"/>
+<text x="919.0" y="1055.8" class="tick" text-anchor="end">0.300</text>
+<line x1="929.0" y1="994.9" x2="1550.0" y2="994.9" class="grid-major"/>
+<text x="919.0" y="1000.9" class="tick" text-anchor="end">0.325</text>
+<line x1="929.0" y1="940.0" x2="1550.0" y2="940.0" class="grid-major"/>
+<text x="919.0" y="946.0" class="tick" text-anchor="end">0.350</text>
+<line x1="929.0" y1="1406.6" x2="1550.0" y2="1406.6" class="grid-minor"/>
+<line x1="929.0" y1="1351.7" x2="1550.0" y2="1351.7" class="grid-minor"/>
+<line x1="929.0" y1="1296.8" x2="1550.0" y2="1296.8" class="grid-minor"/>
+<line x1="929.0" y1="1241.9" x2="1550.0" y2="1241.9" class="grid-minor"/>
+<line x1="929.0" y1="1187.0" x2="1550.0" y2="1187.0" class="grid-minor"/>
+<line x1="929.0" y1="1132.1" x2="1550.0" y2="1132.1" class="grid-minor"/>
+<line x1="929.0" y1="1077.2" x2="1550.0" y2="1077.2" class="grid-minor"/>
+<line x1="929.0" y1="1022.3" x2="1550.0" y2="1022.3" class="grid-minor"/>
+<line x1="929.0" y1="967.4" x2="1550.0" y2="967.4" class="grid-minor"/>
+<rect x="929.0" y="940.0" width="621.0" height="494.0" class="frame"/>
+<path d="M 1212.9,1389.0 M 1242.5,1097.9 L 1248.4,1094.5 L 1254.3,1087.1 L 1260.2,1076.0 L 1266.1,1072.3 L 1272.0,1066.9 L 1277.9,1066.6 L 1283.9,1079.2 L 1289.8,1075.3 L 1295.7,1085.6 L 1301.6,1083.3" fill="none" stroke="#bf5928" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 10"/>
+<rect x="1208.4" y="1384.5" width="9.0" height="9.0" fill="#bf5928"><title>1973 | Brazil | Gross income | area_b = 0.145494</title></rect>
+<rect x="1238.0" y="1093.4" width="9.0" height="9.0" fill="#bf5928"><title>1978 | Brazil | Gross income | area_b = 0.278098</title></rect>
+<rect x="1243.9" y="1090.0" width="9.0" height="9.0" fill="#bf5928"><title>1979 | Brazil | Gross income | area_b = 0.279648</title></rect>
+<rect x="1249.8" y="1082.6" width="9.0" height="9.0" fill="#bf5928"><title>1980 | Brazil | Gross income | area_b = 0.283014</title></rect>
+<rect x="1255.7" y="1071.5" width="9.0" height="9.0" fill="#bf5928"><title>1981 | Brazil | Gross income | area_b = 0.288047</title></rect>
+<rect x="1261.6" y="1067.8" width="9.0" height="9.0" fill="#bf5928"><title>1982 | Brazil | Gross income | area_b = 0.289761</title></rect>
+<rect x="1267.5" y="1062.4" width="9.0" height="9.0" fill="#bf5928"><title>1983 | Brazil | Gross income | area_b = 0.292186</title></rect>
+<rect x="1273.4" y="1062.1" width="9.0" height="9.0" fill="#bf5928"><title>1984 | Brazil | Gross income | area_b = 0.292354</title></rect>
+<rect x="1279.4" y="1074.7" width="9.0" height="9.0" fill="#bf5928"><title>1985 | Brazil | Gross income | area_b = 0.286614</title></rect>
+<rect x="1285.3" y="1070.8" width="9.0" height="9.0" fill="#bf5928"><title>1986 | Brazil | Gross income | area_b = 0.288370</title></rect>
+<rect x="1291.2" y="1081.1" width="9.0" height="9.0" fill="#bf5928"><title>1987 | Brazil | Gross income | area_b = 0.283679</title></rect>
+<rect x="1297.1" y="1078.8" width="9.0" height="9.0" fill="#bf5928"><title>1988 | Brazil | Gross income | area_b = 0.284713</title></rect>
+<path d="M 1053.2,1142.7 L 1059.1,1124.1 L 1065.0,1116.3 L 1070.9,1106.5 L 1076.9,1122.7 L 1082.8,1135.6 L 1088.7,1122.8 L 1094.6,1150.3 L 1100.5,1122.8 L 1106.4,1110.3 L 1112.3,1071.3 L 1118.3,1070.5 L 1124.2,1048.4 L 1130.1,1049.6 L 1136.0,995.4" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1153.7,989.1 L 1159.7,1064.3 L 1165.6,1141.7" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1177.4,1166.4 L 1183.3,1307.3 L 1189.2,1299.0 L 1195.1,1281.7 L 1201.1,1328.4 L 1207.0,1327.7" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1218.8,1396.3 L 1224.7,1189.8 L 1230.6,1175.5 L 1236.5,1171.8" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1053.2" cy="1142.7" r="4.5" fill="#2f6f9f"><title>1946 | Brazil | Declared net income | area_b = 0.257690</title></circle>
+<circle cx="1059.1" cy="1124.1" r="4.5" fill="#2f6f9f"><title>1947 | Brazil | Declared net income | area_b = 0.266165</title></circle>
+<circle cx="1065.0" cy="1116.3" r="4.5" fill="#2f6f9f"><title>1948 | Brazil | Declared net income | area_b = 0.269713</title></circle>
+<circle cx="1070.9" cy="1106.5" r="4.5" fill="#2f6f9f"><title>1949 | Brazil | Declared net income | area_b = 0.274172</title></circle>
+<circle cx="1076.9" cy="1122.7" r="4.5" fill="#2f6f9f"><title>1950 | Brazil | Declared net income | area_b = 0.266782</title></circle>
+<circle cx="1082.8" cy="1135.6" r="4.5" fill="#2f6f9f"><title>1951 | Brazil | Declared net income | area_b = 0.260911</title></circle>
+<circle cx="1088.7" cy="1122.8" r="4.5" fill="#2f6f9f"><title>1952 | Brazil | Declared net income | area_b = 0.266735</title></circle>
+<circle cx="1094.6" cy="1150.3" r="4.5" fill="#2f6f9f"><title>1953 | Brazil | Declared net income | area_b = 0.254228</title></circle>
+<circle cx="1100.5" cy="1122.8" r="4.5" fill="#2f6f9f"><title>1954 | Brazil | Declared net income | area_b = 0.266756</title></circle>
+<circle cx="1106.4" cy="1110.3" r="4.5" fill="#2f6f9f"><title>1955 | Brazil | Declared net income | area_b = 0.272457</title></circle>
+<circle cx="1112.3" cy="1071.3" r="4.5" fill="#2f6f9f"><title>1956 | Brazil | Declared net income | area_b = 0.290220</title></circle>
+<circle cx="1118.3" cy="1070.5" r="4.5" fill="#2f6f9f"><title>1957 | Brazil | Declared net income | area_b = 0.290564</title></circle>
+<circle cx="1124.2" cy="1048.4" r="4.5" fill="#2f6f9f"><title>1958 | Brazil | Declared net income | area_b = 0.300619</title></circle>
+<circle cx="1130.1" cy="1049.6" r="4.5" fill="#2f6f9f"><title>1959 | Brazil | Declared net income | area_b = 0.300063</title></circle>
+<circle cx="1136.0" cy="995.4" r="4.5" fill="#2f6f9f"><title>1960 | Brazil | Net income | area_b = 0.324762</title></circle>
+<circle cx="1153.7" cy="989.1" r="4.5" fill="#2f6f9f"><title>1963 | Brazil | Net income | area_b = 0.327655</title></circle>
+<circle cx="1159.7" cy="1064.3" r="4.5" fill="#2f6f9f"><title>1964 | Brazil | Net income | area_b = 0.293386</title></circle>
+<circle cx="1165.6" cy="1141.7" r="4.5" fill="#2f6f9f"><title>1965 | Brazil | Net income | area_b = 0.258119</title></circle>
+<circle cx="1177.4" cy="1166.4" r="4.5" fill="#2f6f9f"><title>1967 | Brazil | Net income | area_b = 0.246875</title></circle>
+<circle cx="1183.3" cy="1307.3" r="4.5" fill="#2f6f9f"><title>1968 | Brazil | Net income | area_b = 0.182715</title></circle>
+<circle cx="1189.2" cy="1299.0" r="4.5" fill="#2f6f9f"><title>1969 | Brazil | Net income | area_b = 0.186508</title></circle>
+<circle cx="1195.1" cy="1281.7" r="4.5" fill="#2f6f9f"><title>1970 | Brazil | Net income | area_b = 0.194363</title></circle>
+<circle cx="1201.1" cy="1328.4" r="4.5" fill="#2f6f9f"><title>1971 | Brazil | Net income | area_b = 0.173096</title></circle>
+<circle cx="1207.0" cy="1327.7" r="4.5" fill="#2f6f9f"><title>1972 | Brazil | Net income | area_b = 0.173407</title></circle>
+<circle cx="1218.8" cy="1396.3" r="4.5" fill="#2f6f9f"><title>1974 | Brazil | Net income | area_b = 0.142181</title></circle>
+<circle cx="1224.7" cy="1189.8" r="4.5" fill="#2f6f9f"><title>1975 | Brazil | Net income | area_b = 0.236242</title></circle>
+<circle cx="1230.6" cy="1175.5" r="4.5" fill="#2f6f9f"><title>1976 | Brazil | Net income | area_b = 0.242760</title></circle>
+<circle cx="1236.5" cy="1171.8" r="4.5" fill="#2f6f9f"><title>1977 | Brazil | Net income | area_b = 0.244429</title></circle>
+<path d="M 1348.9,1134.4 L 1354.8,1134.5 L 1360.7,1138.6" fill="none" stroke="#735fac" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 8 3 8"/>
+<path d="M 1372.6,1180.1 M 1384.4,1167.5" fill="none" stroke="#735fac" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 8 3 8"/>
+<polygon points="1348.9,1129.9 1353.4,1134.4 1348.9,1138.9 1344.4,1134.4" fill="#735fac"><title>1996 | Brazil | Taxable income | area_b = 0.261455</title></polygon>
+<polygon points="1354.8,1130.0 1359.3,1134.5 1354.8,1139.0 1350.3,1134.5" fill="#735fac"><title>1997 | Brazil | Taxable income | area_b = 0.261426</title></polygon>
+<polygon points="1360.7,1134.1 1365.2,1138.6 1360.7,1143.1 1356.2,1138.6" fill="#735fac"><title>1998 | Brazil | Taxable income | area_b = 0.259562</title></polygon>
+<polygon points="1372.6,1175.6 1377.1,1180.1 1372.6,1184.6 1368.1,1180.1" fill="#735fac"><title>2000 | Brazil | Taxable income | area_b = 0.240661</title></polygon>
+<polygon points="1384.4,1163.0 1388.9,1167.5 1384.4,1172.0 1379.9,1167.5" fill="#735fac"><title>2002 | Brazil | Gross taxable income | area_b = 0.246365</title></polygon>
+<path d="M 1408.1,1248.6 L 1414.0,1280.7 L 1419.9,1286.9 L 1425.8,1257.5 L 1431.7,1255.6 L 1437.6,1260.7 L 1443.5,1244.8 L 1449.5,1236.5 L 1455.4,1245.4 L 1461.3,1251.7 L 1467.2,1246.4 L 1473.1,1246.9 L 1479.0,1244.6 L 1484.9,1251.0 L 1490.9,1258.3 L 1496.8,1289.0 L 1502.7,1273.7 L 1508.6,1292.2 L 1514.5,1281.7" fill="none" stroke="#397f47" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"/>
+<polygon points="1408.1,1244.1 1412.6,1253.1 1403.6,1253.1" fill="#397f47"><title>2006 | Brazil | Total income | area_b = 0.209434</title></polygon>
+<polygon points="1414.0,1276.2 1418.5,1285.2 1409.5,1285.2" fill="#397f47"><title>2007 | Brazil | Total income | area_b = 0.194810</title></polygon>
+<polygon points="1419.9,1282.4 1424.4,1291.4 1415.4,1291.4" fill="#397f47"><title>2008 | Brazil | Total income | area_b = 0.191979</title></polygon>
+<polygon points="1425.8,1253.0 1430.3,1262.0 1421.3,1262.0" fill="#397f47"><title>2009 | Brazil | Total income | area_b = 0.205369</title></polygon>
+<polygon points="1431.7,1251.1 1436.2,1260.1 1427.2,1260.1" fill="#397f47"><title>2010 | Brazil | Total income | area_b = 0.206236</title></polygon>
+<polygon points="1437.6,1256.2 1442.1,1265.2 1433.1,1265.2" fill="#397f47"><title>2011 | Brazil | Total income | area_b = 0.203932</title></polygon>
+<polygon points="1443.5,1240.3 1448.0,1249.3 1439.0,1249.3" fill="#397f47"><title>2012 | Brazil | Total income | area_b = 0.211187</title></polygon>
+<polygon points="1449.5,1232.0 1454.0,1241.0 1445.0,1241.0" fill="#397f47"><title>2013 | Brazil | Total income | area_b = 0.214949</title></polygon>
+<polygon points="1455.4,1240.9 1459.9,1249.9 1450.9,1249.9" fill="#397f47"><title>2014 | Brazil | Total income | area_b = 0.210894</title></polygon>
+<polygon points="1461.3,1247.2 1465.8,1256.2 1456.8,1256.2" fill="#397f47"><title>2015 | Brazil | Total income | area_b = 0.208010</title></polygon>
+<polygon points="1467.2,1241.9 1471.7,1250.9 1462.7,1250.9" fill="#397f47"><title>2016 | Brazil | Total income | area_b = 0.210440</title></polygon>
+<polygon points="1473.1,1242.4 1477.6,1251.4 1468.6,1251.4" fill="#397f47"><title>2017 | Brazil | Total income | area_b = 0.210203</title></polygon>
+<polygon points="1479.0,1240.1 1483.5,1249.1 1474.5,1249.1" fill="#397f47"><title>2018 | Brazil | Total income | area_b = 0.211276</title></polygon>
+<polygon points="1484.9,1246.5 1489.4,1255.5 1480.4,1255.5" fill="#397f47"><title>2019 | Brazil | Total income | area_b = 0.208361</title></polygon>
+<polygon points="1490.9,1253.8 1495.4,1262.8 1486.4,1262.8" fill="#397f47"><title>2020 | Brazil | Total income | area_b = 0.205038</title></polygon>
+<polygon points="1496.8,1284.5 1501.3,1293.5 1492.3,1293.5" fill="#397f47"><title>2021 | Brazil | Total income | area_b = 0.191060</title></polygon>
+<polygon points="1502.7,1269.2 1507.2,1278.2 1498.2,1278.2" fill="#397f47"><title>2022 | Brazil | Total income | area_b = 0.198010</title></polygon>
+<polygon points="1508.6,1287.7 1513.1,1296.7 1504.1,1296.7" fill="#397f47"><title>2023 | Brazil | Total income | area_b = 0.189585</title></polygon>
+<polygon points="1514.5,1277.2 1519.0,1286.2 1510.0,1286.2" fill="#397f47"><title>2024 | Brazil | Total income | area_b = 0.194345</title></polygon>
+<path d="M 940.8,1381.1 L 946.7,1377.4" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 976.3,1108.3 L 982.2,1110.7 L 988.1,1131.9 L 994.1,1096.5 L 1000.0,1145.9 L 1005.9,1102.6 L 1011.8,1117.4 L 1017.7,1144.7 L 1023.6,1220.8 L 1029.5,1274.4 L 1035.5,1260.6" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="940.8" cy="1381.1" r="4.5" fill="#2f6f9f"><title>1927 | Distrito Federal | Net income | area_b = 0.149088</title></circle>
+<circle cx="946.7" cy="1377.4" r="4.5" fill="#2f6f9f"><title>1928 | Distrito Federal | Net income | area_b = 0.150765</title></circle>
+<circle cx="976.3" cy="1108.3" r="4.5" fill="#2f6f9f"><title>1933 | Distrito Federal | Net income total | area_b = 0.273347</title></circle>
+<circle cx="982.2" cy="1110.7" r="4.5" fill="#2f6f9f"><title>1934 | Distrito Federal | Net income total | area_b = 0.272246</title></circle>
+<circle cx="988.1" cy="1131.9" r="4.5" fill="#2f6f9f"><title>1935 | Distrito Federal | Net income total | area_b = 0.262579</title></circle>
+<circle cx="994.1" cy="1096.5" r="4.5" fill="#2f6f9f"><title>1936 | Distrito Federal | Net income total | area_b = 0.278708</title></circle>
+<circle cx="1000.0" cy="1145.9" r="4.5" fill="#2f6f9f"><title>1937 | Distrito Federal | Net income total | area_b = 0.256216</title></circle>
+<circle cx="1005.9" cy="1102.6" r="4.5" fill="#2f6f9f"><title>1938 | Distrito Federal | Net income total | area_b = 0.275961</title></circle>
+<circle cx="1011.8" cy="1117.4" r="4.5" fill="#2f6f9f"><title>1939 | Distrito Federal | Net income total | area_b = 0.269180</title></circle>
+<circle cx="1017.7" cy="1144.7" r="4.5" fill="#2f6f9f"><title>1940 | Distrito Federal | Net income total | area_b = 0.256757</title></circle>
+<circle cx="1023.6" cy="1220.8" r="4.5" fill="#2f6f9f"><title>1941 | Distrito Federal | Net income total | area_b = 0.222105</title></circle>
+<circle cx="1029.5" cy="1274.4" r="4.5" fill="#2f6f9f"><title>1942 | Distrito Federal | Net income total | area_b = 0.197714</title></circle>
+<circle cx="1035.5" cy="1260.6" r="4.5" fill="#2f6f9f"><title>1943 | Distrito Federal | Net income total | area_b = 0.203995</title></circle>
+<circle cx="1171.5" cy="1138.3" r="4.5" fill="#2f6f9f"><title>1966 | Guanabara | Net income | area_b = 0.259678</title></circle>
+<text x="1239.5" y="1508.0" class="axis" text-anchor="middle">Calendar year</text>
+<text x="1632.0" y="927.0" class="legend-title">Series key</text>
+<line x1="1634.0" y1="976.0" x2="1706.0" y2="976.0" stroke="#bf5928" stroke-width="4" stroke-dasharray="18 10"/>
+<rect x="1664.0" y="970.0" width="12.0" height="12.0" fill="#bf5928"></rect>
+<text x="1724.0" y="983.0" class="small">Gross income</text>
+<line x1="1634.0" y1="1030.0" x2="1706.0" y2="1030.0" stroke="#2f6f9f" stroke-width="4"/>
+<circle cx="1670.0" cy="1030.0" r="6.0" fill="#2f6f9f"></circle>
+<text x="1724.0" y="1037.0" class="small">Net income</text>
+<line x1="1634.0" y1="1084.0" x2="1706.0" y2="1084.0" stroke="#735fac" stroke-width="4" stroke-dasharray="18 8 3 8"/>
+<polygon points="1670.0,1078.0 1676.0,1084.0 1670.0,1090.0 1664.0,1084.0" fill="#735fac"></polygon>
+<text x="1724.0" y="1091.0" class="small">Taxable income</text>
+<line x1="1634.0" y1="1138.0" x2="1706.0" y2="1138.0" stroke="#397f47" stroke-width="4" stroke-dasharray="3 7"/>
+<polygon points="1670.0,1132.0 1676.0,1144.0 1664.0,1144.0" fill="#397f47"></polygon>
+<text x="1724.0" y="1145.0" class="small">Total income</text>
+<text x="1632.0" y="1222.0" class="small">Primary estimates use straight segments between published Lorenz points.</text>
+<text x="1632.0" y="1254.0" class="small">The PDF contains numbered methodological endnotes and references.</text>
+<text x="1632.0" y="1286.0" class="small">The CSV also reports PCHIP-interpolated sensitivity estimates.</text>
+</svg>

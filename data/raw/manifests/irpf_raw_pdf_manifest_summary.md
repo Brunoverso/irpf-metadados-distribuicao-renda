@@ -7,9 +7,9 @@ This summary describes the generated raw PDF manifest and the raw PDF files vers
 
 ## Access Categories
 
-- `local_copy_no_public_url_identified`: 15
+- `local_copy_no_public_url_identified`: 39
 - `public_origin_no_public_url_identified`: 3
-- `public_url_identified`: 85
+- `public_url_identified`: 61
 
 ## Document Roles
 
@@ -23,5 +23,5 @@ This summary describes the generated raw PDF manifest and the raw PDF files vers
 The manifest can be regenerated locally with:
 
 ```powershell
-python scripts/build_raw_pdf_manifest.py
+python src/stage_00_build_metadata.py
 ```

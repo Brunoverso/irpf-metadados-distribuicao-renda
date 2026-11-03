@@ -1,14 +1,15 @@
-# Refined Data Layer
+# Refined data layer
 
-This folder stores intermediate extraction outputs.
+This directory stores source-specific transcriptions and intermediate audit products before cross-source analytical filtering.
 
-Examples of refined data include OCR-assisted transcriptions, page-level extraction checks, harmonization tables, and quality-control summaries that are not yet the final curated dataset.
+- `extractions/` contains sanitized copies of the extracted `irpf_*.csv` tables. Their source-specific schemas preserve the variables printed in each publication.
+- `irpf_extracted_tables_manifest.csv` records table dimensions, calendar-year coverage, and SHA-256 checksums.
+- `irpf_extracted_values_long.csv` provides a cell-level long representation for auditing heterogeneous tables without forcing every publication into one schema.
 
-## Files
+Stage 01 rebuilds this layer from the available extraction corpus:
 
-- `extractions/`: sanitized copies of the extracted `irpf_*.csv` tables produced during the research workflow. These preserve the source-specific schemas used during transcription and validation.
-- `macro/`: annual exchange-rate and CPI conversion factors derived from the raw macro series.
-- `irpf_extracted_tables_manifest.csv`: one row per extracted table, with row counts, column counts, year coverage, and SHA-256 checksums.
-- `irpf_extracted_values_long.csv`: long-form cell-level representation of all extracted tables. This is useful for auditing heterogeneous source tables without forcing every publication into one schema.
+```bash
+python src/stage_01_build_refined_irpf.py
+```
 
-The main curated yearly metadata and combined analysis tables are stored in `../trusted/`.
+The common analysis tables are stored in `../trusted/`; the archival Parquets are stored in `../analytics/`.

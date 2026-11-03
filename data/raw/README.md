@@ -1,19 +1,23 @@
-# Raw Data Layer
+# Raw source layer
 
-This folder is reserved for raw-source manifests, documentation, versioned raw PDFs, and an ignored local cache of reconstructible source PDFs.
+This directory preserves original documentary evidence and its provenance.
 
-Raw PDFs whose redistribution status allows publication are tracked with Git LFS under `pdfs/`. Any additional local materials should only be published after their redistribution status is reviewed.
+- `manifests/irpf_raw_pdf_manifest.csv` records file paths, public links, checksums, sizes, source classifications, and redistribution notes.
+- `pdfs/public/` contains publications with a documented public origin.
+- `pdfs/local/` contains locally collected research material whose public origin or redistribution status must remain documented.
+- `pdfs/cache/`, `pdfs/private/`, and `pdfs/tmp/` are ignored working locations.
 
-The `pdfs/cache/` folder is an ignored local cache. Publicly downloadable PDFs can be reconstructed there from the manifest with `scripts/fetch_public_pdfs.py`.
+PDFs are tracked with Git LFS. The manifest can be rebuilt with:
 
-Future files in this folder may include:
+```bash
+python src/build_raw_pdf_manifest.py
+```
 
-- source manifests with bibliographic references;
-- file checksums;
-- download URLs;
-- archive call numbers;
-- access notes for physical or digital repositories.
+Public sources listed in the manifest can be inspected or fetched with:
 
-Current manifests are stored in `manifests/`.
+```bash
+python src/fetch_public_pdfs.py --dry-run
+python src/fetch_public_pdfs.py
+```
 
-Macroeconomic source series used for currency conversion are stored in `macro/`.
+The repository does not claim ownership of the original publications. Each file remains attributable to its issuing institution or author.

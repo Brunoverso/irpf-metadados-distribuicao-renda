@@ -1,0 +1,3 @@
+dataset_name,processing_level,source_stage,source_file,parquet_file,schema_file,n_rows,n_columns,n_years,first_year,last_year,compression,observation_unit
+brackets,analytics,02,data/trusted/irpf_distribution_brackets_all_sources.csv,irpf_distribution_brackets.parquet,irpf_distribution_brackets_schema.csv,1250,395,78,1927,2024,snappy,published IRPF income bracket
+totals,analytics,02,data/trusted/irpf_distribution_totals_all_sources.csv,irpf_distribution_totals.parquet,irpf_distribution_totals_schema.csv,89,627,78,1927,2024,snappy,published IRPF table total

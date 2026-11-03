@@ -10,7 +10,7 @@ This folder stores manifests for raw source files used by the project.
 The manifest documents the local corpus and the raw PDFs versioned in this repository through Git LFS. Rows classified as `public_url_identified` can be fetched into the ignored local cache with:
 
 ```powershell
-python scripts/fetch_public_pdfs.py
+python src/fetch_public_pdfs.py
 ```
 
 Rows classified as `public_origin_no_public_url_identified` identify files received by correspondence whose public origin was confirmed by the project owner, but for which no direct public URL has been identified yet.

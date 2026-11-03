@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1400" viewBox="0 0 1400 1400">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
+.title{font-size:48px;font-weight:700}
+.subtitle{font-size:30px;fill:#4a4f55}
+.axis{font-size:34px;fill:#30343a}
+.tick{font-size:30px;fill:#4a4f55}
+.note{font-size:27px;fill:#4a4f55}
+.line{fill:none;stroke:#2f6f9f;stroke-width:6;stroke-linejoin:round;stroke-linecap:round}
+.equality{fill:none;stroke:#7f8790;stroke-width:4;stroke-dasharray:18 14}
+.point{fill:#2f6f9f;stroke:#ffffff;stroke-width:2}
+.grid{stroke:#d8dde3;stroke-width:1}
+.frame{stroke:#7f8790;stroke-width:1;fill:none}
+</style>
+<rect x="0" y="0" width="1400" height="1400" fill="#ffffff"/>
+<text x="50.0" y="66.0" class="title">Lorenz curve IRPF 1975 - Brazil - Net income</text>
+<text x="50.0" y="110.0" class="subtitle">Brasil. Ministerio da Fazenda. Anuario Economico-Fiscal 1977. Brasilia: Ministerio da Fazenda, 1977.</text>
+<line x1="215.0" y1="180.0" x2="215.0" y2="1210.0" class="grid"/>
+<line x1="215.0" y1="1210.0" x2="1245.0" y2="1210.0" class="grid"/>
+<text x="215.0" y="1252.0" class="tick" text-anchor="middle">0%</text>
+<text x="197.0" y="1220.0" class="tick" text-anchor="end">0%</text>
+<line x1="472.5" y1="180.0" x2="472.5" y2="1210.0" class="grid"/>
+<line x1="215.0" y1="952.5" x2="1245.0" y2="952.5" class="grid"/>
+<text x="472.5" y="1252.0" class="tick" text-anchor="middle">25%</text>
+<text x="197.0" y="962.5" class="tick" text-anchor="end">25%</text>
+<line x1="730.0" y1="180.0" x2="730.0" y2="1210.0" class="grid"/>
+<line x1="215.0" y1="695.0" x2="1245.0" y2="695.0" class="grid"/>
+<text x="730.0" y="1252.0" class="tick" text-anchor="middle">50%</text>
+<text x="197.0" y="705.0" class="tick" text-anchor="end">50%</text>
+<line x1="987.5" y1="180.0" x2="987.5" y2="1210.0" class="grid"/>
+<line x1="215.0" y1="437.5" x2="1245.0" y2="437.5" class="grid"/>
+<text x="987.5" y="1252.0" class="tick" text-anchor="middle">75%</text>
+<text x="197.0" y="447.5" class="tick" text-anchor="end">75%</text>
+<line x1="1245.0" y1="180.0" x2="1245.0" y2="1210.0" class="grid"/>
+<line x1="215.0" y1="180.0" x2="1245.0" y2="180.0" class="grid"/>
+<text x="1245.0" y="1252.0" class="tick" text-anchor="middle">100%</text>
+<text x="197.0" y="190.0" class="tick" text-anchor="end">100%</text>
+<rect x="215.0" y="180.0" width="1030.0" height="1030.0" class="frame"/>
+<path d="M 215.0,1210.0 L 1245.0,180.0" class="equality"><title>Line of equality</title></path>
+<path d="M 215.0,1210.0 L 240.5,1209.5 L 266.1,1208.1 L 291.6,1205.8 L 317.2,1202.6 L 342.7,1198.5 L 368.3,1193.7 L 393.8,1188.1 L 419.4,1181.7 L 444.9,1174.7 L 470.4,1167.0 L 496.0,1158.6 L 521.5,1149.7 L 547.1,1140.2 L 572.6,1130.2 L 598.2,1119.7 L 623.7,1108.8 L 649.3,1097.4 L 674.8,1085.6 L 700.4,1073.5 L 725.9,1061.1 L 751.4,1048.4 L 777.0,1035.5 L 802.5,1022.3 L 828.1,1009.0 L 833.9,1005.8 L 839.7,1002.4 L 845.5,998.8 L 851.3,995.0 L 857.1,990.9 L 862.9,986.7 L 868.7,982.2 L 874.5,977.6 L 880.4,972.9 L 886.2,968.0 L 892.0,962.9 L 897.8,957.7 L 903.6,952.4 L 909.4,947.0 L 915.2,941.4 L 921.0,935.8 L 926.8,930.1 L 932.6,924.3 L 938.4,918.5 L 944.3,912.6 L 950.1,906.7 L 955.9,900.7 L 961.7,894.7 L 967.5,888.7 L 972.0,884.0 L 976.5,879.3 L 981.0,874.5 L 985.5,869.6 L 989.9,864.6 L 994.4,859.6 L 998.9,854.4 L 1003.4,849.2 L 1007.9,843.9 L 1012.4,838.5 L 1016.9,833.0 L 1021.4,827.5 L 1025.9,821.8 L 1030.4,816.0 L 1034.9,810.2 L 1039.3,804.2 L 1043.8,798.2 L 1048.3,792.0 L 1052.8,785.8 L 1057.3,779.4 L 1061.8,773.0 L 1066.3,766.4 L 1070.8,759.7 L 1075.3,752.9 L 1078.4,748.1 L 1081.5,743.3 L 1084.6,738.3 L 1087.7,733.3 L 1090.8,728.2 L 1093.9,723.0 L 1097.0,717.7 L 1100.1,712.3 L 1103.2,706.9 L 1106.3,701.3 L 1109.4,695.7 L 1112.6,689.9 L 1115.7,684.1 L 1118.8,678.1 L 1121.9,672.1 L 1125.0,666.0 L 1128.1,659.7 L 1131.2,653.4 L 1134.3,647.0 L 1137.4,640.4 L 1140.5,633.8 L 1143.6,627.0 L 1146.7,620.2 L 1149.8,613.2 L 1151.7,608.9 L 1153.6,604.5 L 1155.5,600.1 L 1157.4,595.6 L 1159.3,591.0 L 1161.2,586.3 L 1163.1,581.6 L 1165.0,576.8 L 1166.8,571.9 L 1168.7,567.0 L 1170.6,562.0 L 1172.5,556.9 L 1174.4,551.7 L 1176.3,546.4 L 1178.2,541.0 L 1180.1,535.6 L 1182.0,530.1 L 1183.9,524.5 L 1185.8,518.7 L 1187.6,512.9 L 1189.5,507.0 L 1191.4,501.1 L 1193.3,495.0 L 1195.2,488.8 L 1196.3,485.1 L 1197.5,481.3 L 1198.6,477.4 L 1199.7,473.5 L 1200.8,469.6 L 1202.0,465.6 L 1203.1,461.5 L 1204.2,457.4 L 1205.3,453.2 L 1206.4,448.9 L 1207.6,444.6 L 1208.7,440.2 L 1209.8,435.8 L 1210.9,431.2 L 1212.1,426.6 L 1213.2,421.9 L 1214.3,417.2 L 1215.4,412.3 L 1216.6,407.4 L 1217.7,402.4 L 1218.8,397.3 L 1219.9,392.1 L 1221.1,386.9 L 1222.2,381.5 L 1222.8,378.8 L 1223.3,376.0 L 1223.9,373.3 L 1224.5,370.5 L 1225.0,367.6 L 1225.6,364.7 L 1226.2,361.8 L 1226.7,358.9 L 1227.3,355.9 L 1227.9,352.8 L 1228.4,349.7 L 1229.0,346.6 L 1229.6,343.4 L 1230.1,340.1 L 1230.7,336.8 L 1231.3,333.3 L 1231.8,329.9 L 1232.4,326.3 L 1233.0,322.7 L 1233.5,318.9 L 1234.1,315.1 L 1234.7,311.2 L 1235.2,307.3 L 1235.8,303.2 L 1236.1,300.8 L 1236.4,298.5 L 1236.8,296.2 L 1237.1,293.9 L 1237.4,291.5 L 1237.7,289.2 L 1238.1,286.8 L 1238.4,284.4 L 1238.7,281.9 L 1239.0,279.3 L 1239.4,276.7 L 1239.7,274.0 L 1240.0,271.1 L 1240.3,268.2 L 1240.7,265.1 L 1241.0,261.9 L 1241.3,258.6 L 1241.6,255.1 L 1242.0,251.4 L 1242.3,247.5 L 1242.6,243.5 L 1242.9,239.2 L 1243.3,234.8 L 1243.6,230.1 L 1243.6,229.3 L 1243.7,228.6 L 1243.8,227.9 L 1243.8,227.3 L 1243.9,226.7 L 1243.9,226.1 L 1244.0,225.5 L 1244.0,224.9 L 1244.1,224.2 L 1244.2,223.5 L 1244.2,222.7 L 1244.3,221.9 L 1244.3,220.9 L 1244.4,219.8 L 1244.4,218.6 L 1244.5,217.2 L 1244.5,215.7 L 1244.6,213.9 L 1244.7,212.0 L 1244.7,209.9 L 1244.8,207.5 L 1244.8,204.9 L 1244.9,202.1 L 1244.9,198.9 L 1244.9,198.7 L 1244.9,198.4 L 1244.9,198.1 L 1244.9,197.6 L 1245.0,197.0 L 1245.0,196.4 L 1245.0,195.7 L 1245.0,195.0 L 1245.0,194.2 L 1245.0,193.3 L 1245.0,192.4 L 1245.0,191.5 L 1245.0,190.5 L 1245.0,189.6 L 1245.0,188.6 L 1245.0,187.6 L 1245.0,186.6 L 1245.0,185.6 L 1245.0,184.6 L 1245.0,183.6 L 1245.0,182.6 L 1245.0,181.7 L 1245.0,180.8 L 1245.0,180.0" class="line"/>
+<circle class="point" cx="215.0" cy="1210.0" r="7"><title>Origin: cumulative people = 0.00%; cumulative income = 0.00%</title></circle>
+<circle class="point" cx="828.1" cy="1009.0" r="7"><title>Ate 26.000: cumulative people = 59.52%; cumulative income = 19.51%</title></circle>
+<circle class="point" cx="967.5" cy="888.7" r="7"><title>26.001 a 36.500: cumulative people = 73.06%; cumulative income = 31.19%</title></circle>
+<circle class="point" cx="1075.3" cy="752.9" r="7"><title>36.501 a 52.500: cumulative people = 83.52%; cumulative income = 44.38%</title></circle>
+<circle class="point" cx="1149.8" cy="613.2" r="7"><title>52.501 a 77.000: cumulative people = 90.76%; cumulative income = 57.94%</title></circle>
+<circle class="point" cx="1195.2" cy="488.8" r="7"><title>77.001 a 112.000: cumulative people = 95.17%; cumulative income = 70.02%</title></circle>
+<circle class="point" cx="1222.2" cy="381.5" r="7"><title>112.001 a 163.500: cumulative people = 97.79%; cumulative income = 80.44%</title></circle>
+<circle class="point" cx="1235.8" cy="303.2" r="7"><title>163.501 a 238.000: cumulative people = 99.11%; cumulative income = 88.04%</title></circle>
+<circle class="point" cx="1243.6" cy="230.1" r="7"><title>238.001 a 500.000: cumulative people = 99.86%; cumulative income = 95.14%</title></circle>
+<circle class="point" cx="1244.9" cy="198.9" r="7"><title>500.001 a 2.317.500: cumulative people = 99.99%; cumulative income = 98.16%</title></circle>
+<circle class="point" cx="1245.0" cy="180.0" r="7"><title>Acima de 2.317.500: cumulative people = 100.00%; cumulative income = 100.00%</title></circle>
+<text x="1235.0" y="218.0" class="axis" text-anchor="end">Grouped Gini = 0.528</text>
+<text x="730.0" y="1308.0" class="axis" text-anchor="middle">Cumulative share of people</text>
+<text class="axis" transform="translate(103.0,695.0) rotate(-90)" text-anchor="middle">Cumulative share of income</text>
+<text x="50.0" y="1356.0" class="note">Endnote [40] is listed in the PDF endnotes and manifest.</text>
+</svg>

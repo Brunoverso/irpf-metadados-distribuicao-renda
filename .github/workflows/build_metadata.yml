@@ -1,0 +1,41 @@
+name: Build metadata
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "src/stage_00_build_metadata.py"
+      - "src/build_raw_pdf_manifest.py"
+      - "src/build_metadata_reference_table.py"
+      - "data/raw/**"
+      - "data/metadata/**"
+      - "requirements.txt"
+      - ".github/workflows/build_metadata.yml"
+  push:
+    branches: [main]
+    paths:
+      - "src/stage_00_build_metadata.py"
+      - "src/build_raw_pdf_manifest.py"
+      - "src/build_metadata_reference_table.py"
+      - "data/raw/**"
+      - "data/metadata/**"
+      - "requirements.txt"
+      - ".github/workflows/build_metadata.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python src/stage_00_build_metadata.py
+      - run: git diff --exit-code -- data/raw/manifests assets/tables_analysis_trusted/metadata

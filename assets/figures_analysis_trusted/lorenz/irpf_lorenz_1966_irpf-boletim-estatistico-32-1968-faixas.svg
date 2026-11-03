@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1400" viewBox="0 0 1400 1400">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
+.title{font-size:48px;font-weight:700}
+.subtitle{font-size:30px;fill:#4a4f55}
+.axis{font-size:34px;fill:#30343a}
+.tick{font-size:30px;fill:#4a4f55}
+.note{font-size:27px;fill:#4a4f55}
+.line{fill:none;stroke:#2f6f9f;stroke-width:6;stroke-linejoin:round;stroke-linecap:round}
+.equality{fill:none;stroke:#7f8790;stroke-width:4;stroke-dasharray:18 14}
+.point{fill:#2f6f9f;stroke:#ffffff;stroke-width:2}
+.grid{stroke:#d8dde3;stroke-width:1}
+.frame{stroke:#7f8790;stroke-width:1;fill:none}
+</style>
+<rect x="0" y="0" width="1400" height="1400" fill="#ffffff"/>
+<text x="50.0" y="66.0" class="title">Lorenz curve IRPF 1966 - Guanabara - Net income</text>
+<text x="50.0" y="110.0" class="subtitle">Brasil. Ministerio da Fazenda. Departamento do Imposto de Renda. Boletim Estatistico, n. 32. [S.l.]:</text>
+<text x="50.0" y="148.0" class="subtitle">Ministerio da Fazenda, agosto 1968.</text>
+<line x1="215.0" y1="180.0" x2="215.0" y2="1210.0" class="grid"/>
+<line x1="215.0" y1="1210.0" x2="1245.0" y2="1210.0" class="grid"/>
+<text x="215.0" y="1252.0" class="tick" text-anchor="middle">0%</text>
+<text x="197.0" y="1220.0" class="tick" text-anchor="end">0%</text>
+<line x1="472.5" y1="180.0" x2="472.5" y2="1210.0" class="grid"/>
+<line x1="215.0" y1="952.5" x2="1245.0" y2="952.5" class="grid"/>
+<text x="472.5" y="1252.0" class="tick" text-anchor="middle">25%</text>
+<text x="197.0" y="962.5" class="tick" text-anchor="end">25%</text>
+<line x1="730.0" y1="180.0" x2="730.0" y2="1210.0" class="grid"/>
+<line x1="215.0" y1="695.0" x2="1245.0" y2="695.0" class="grid"/>
+<text x="730.0" y="1252.0" class="tick" text-anchor="middle">50%</text>
+<text x="197.0" y="705.0" class="tick" text-anchor="end">50%</text>
+<line x1="987.5" y1="180.0" x2="987.5" y2="1210.0" class="grid"/>
+<line x1="215.0" y1="437.5" x2="1245.0" y2="437.5" class="grid"/>
+<text x="987.5" y="1252.0" class="tick" text-anchor="middle">75%</text>
+<text x="197.0" y="447.5" class="tick" text-anchor="end">75%</text>
+<line x1="1245.0" y1="180.0" x2="1245.0" y2="1210.0" class="grid"/>
+<line x1="215.0" y1="180.0" x2="1245.0" y2="180.0" class="grid"/>
+<text x="1245.0" y="1252.0" class="tick" text-anchor="middle">100%</text>
+<text x="197.0" y="190.0" class="tick" text-anchor="end">100%</text>
+<rect x="215.0" y="180.0" width="1030.0" height="1030.0" class="frame"/>
+<path d="M 215.0,1210.0 L 1245.0,180.0" class="equality"><title>Line of equality</title></path>
+<path d="M 215.0,1210.0 L 222.2,1210.0 L 229.4,1209.8 L 236.6,1209.7 L 243.8,1209.4 L 251.1,1209.1 L 258.3,1208.7 L 265.5,1208.2 L 272.7,1207.7 L 279.9,1207.1 L 287.1,1206.5 L 294.3,1205.8 L 301.5,1205.1 L 308.7,1204.3 L 316.0,1203.5 L 323.2,1202.6 L 330.4,1201.7 L 337.6,1200.7 L 344.8,1199.7 L 352.0,1198.7 L 359.2,1197.6 L 366.4,1196.5 L 373.6,1195.4 L 380.9,1194.2 L 388.1,1193.1 L 389.9,1192.8 L 391.7,1192.4 L 393.5,1192.0 L 395.3,1191.6 L 397.1,1191.2 L 398.9,1190.7 L 400.7,1190.2 L 402.5,1189.7 L 404.4,1189.2 L 406.2,1188.6 L 408.0,1188.0 L 409.8,1187.5 L 411.6,1186.9 L 413.4,1186.2 L 415.2,1185.6 L 417.0,1185.0 L 418.8,1184.4 L 420.7,1183.8 L 422.5,1183.1 L 424.3,1182.5 L 426.1,1181.9 L 427.9,1181.2 L 429.7,1180.6 L 431.5,1180.0 L 435.3,1178.8 L 439.1,1177.5 L 443.0,1176.2 L 446.8,1174.9 L 450.6,1173.5 L 454.4,1172.2 L 458.2,1170.8 L 462.0,1169.4 L 465.8,1168.1 L 469.6,1166.6 L 473.5,1165.2 L 477.3,1163.8 L 481.1,1162.3 L 484.9,1160.8 L 488.7,1159.4 L 492.5,1157.9 L 496.3,1156.3 L 500.1,1154.8 L 504.0,1153.2 L 507.8,1151.6 L 511.6,1150.1 L 515.4,1148.4 L 519.2,1146.8 L 523.0,1145.2 L 528.2,1142.9 L 533.3,1140.6 L 538.4,1138.3 L 543.6,1136.0 L 548.7,1133.6 L 553.8,1131.1 L 559.0,1128.7 L 564.1,1126.2 L 569.3,1123.7 L 574.4,1121.1 L 579.5,1118.5 L 584.7,1115.9 L 589.8,1113.2 L 594.9,1110.5 L 600.1,1107.8 L 605.2,1105.0 L 610.4,1102.2 L 615.5,1099.4 L 620.6,1096.5 L 625.8,1093.6 L 630.9,1090.6 L 636.0,1087.6 L 641.2,1084.6 L 646.3,1081.6 L 653.3,1077.3 L 660.3,1073.0 L 667.3,1068.6 L 674.3,1064.1 L 681.3,1059.6 L 688.3,1054.9 L 695.3,1050.2 L 702.3,1045.4 L 709.3,1040.6 L 716.3,1035.6 L 723.3,1030.6 L 730.3,1025.5 L 737.3,1020.4 L 744.2,1015.1 L 751.2,1009.8 L 758.2,1004.4 L 765.2,999.0 L 772.2,993.4 L 779.2,987.8 L 786.2,982.1 L 793.2,976.4 L 800.2,970.6 L 807.2,964.7 L 814.2,958.7 L 820.8,953.0 L 827.4,947.2 L 834.0,941.3 L 840.5,935.4 L 847.1,929.3 L 853.7,923.1 L 860.3,916.8 L 866.9,910.4 L 873.5,904.0 L 880.1,897.4 L 886.7,890.7 L 893.3,884.0 L 899.9,877.2 L 906.5,870.2 L 913.0,863.2 L 919.6,856.1 L 926.2,848.9 L 932.8,841.6 L 939.4,834.2 L 946.0,826.8 L 952.6,819.2 L 959.2,811.6 L 965.8,803.9 L 972.4,796.1 L 977.7,789.7 L 983.1,783.1 L 988.5,776.5 L 993.9,769.8 L 999.3,763.1 L 1004.7,756.2 L 1010.1,749.2 L 1015.5,742.2 L 1020.8,735.1 L 1026.2,727.8 L 1031.6,720.5 L 1037.0,713.1 L 1042.4,705.6 L 1047.8,698.0 L 1053.2,690.2 L 1058.6,682.4 L 1063.9,674.5 L 1069.3,666.5 L 1074.7,658.4 L 1080.1,650.1 L 1085.5,641.8 L 1090.9,633.4 L 1096.3,624.8 L 1101.6,616.1 L 1104.6,611.4 L 1107.5,606.6 L 1110.4,601.8 L 1113.3,596.9 L 1116.2,592.0 L 1119.1,587.0 L 1122.0,582.0 L 1124.9,576.9 L 1127.8,571.8 L 1130.8,566.6 L 1133.7,561.3 L 1136.6,556.0 L 1139.5,550.6 L 1142.4,545.1 L 1145.3,539.5 L 1148.2,533.9 L 1151.1,528.1 L 1154.0,522.3 L 1156.9,516.4 L 1159.9,510.4 L 1162.8,504.3 L 1165.7,498.2 L 1168.6,491.9 L 1171.5,485.5 L 1173.3,481.4 L 1175.2,477.3 L 1177.0,473.1 L 1178.9,468.9 L 1180.7,464.6 L 1182.6,460.2 L 1184.4,455.8 L 1186.3,451.4 L 1188.1,446.9 L 1190.0,442.3 L 1191.8,437.6 L 1193.7,432.9 L 1195.5,428.1 L 1197.4,423.2 L 1199.2,418.3 L 1201.1,413.2 L 1202.9,408.1 L 1204.7,402.9 L 1206.6,397.6 L 1208.4,392.2 L 1210.3,386.7 L 1212.1,381.1 L 1214.0,375.4 L 1215.8,369.6 L 1216.4,367.7 L 1217.0,365.9 L 1217.6,364.0 L 1218.1,362.1 L 1218.7,360.1 L 1219.3,358.2 L 1219.9,356.2 L 1220.4,354.2 L 1221.0,352.1 L 1221.6,350.1 L 1222.2,348.0 L 1222.8,345.8 L 1223.3,343.7 L 1223.9,341.5 L 1224.5,339.3 L 1225.1,337.0 L 1225.6,334.8 L 1226.2,332.4 L 1226.8,330.1 L 1227.4,327.7 L 1227.9,325.3 L 1228.5,322.9 L 1229.1,320.4 L 1229.7,317.9 L 1230.0,316.3 L 1230.4,314.6 L 1230.8,313.0 L 1231.1,311.3 L 1231.5,309.6 L 1231.9,307.9 L 1232.2,306.2 L 1232.6,304.4 L 1233.0,302.6 L 1233.3,300.8 L 1233.7,299.0 L 1234.1,297.2 L 1234.5,295.3 L 1234.8,293.4 L 1235.2,291.4 L 1235.6,289.4 L 1235.9,287.4 L 1236.3,285.3 L 1236.7,283.3 L 1237.0,281.1 L 1237.4,278.9 L 1237.8,276.7 L 1238.1,274.5 L 1238.5,272.2 L 1238.6,271.5 L 1238.7,270.7 L 1238.8,270.0 L 1239.0,269.3 L 1239.1,268.6 L 1239.2,267.9 L 1239.3,267.1 L 1239.4,266.4 L 1239.5,265.7 L 1239.7,264.9 L 1239.8,264.1 L 1239.9,263.3 L 1240.0,262.5 L 1240.1,261.7 L 1240.2,260.8 L 1240.3,259.9 L 1240.5,259.0 L 1240.6,258.1 L 1240.7,257.1 L 1240.8,256.1 L 1240.9,255.0 L 1241.0,253.9 L 1241.1,252.8 L 1241.3,251.6 L 1241.4,249.9 L 1241.6,248.0 L 1241.7,246.1 L 1241.9,244.0 L 1242.0,241.7 L 1242.2,239.4 L 1242.3,236.9 L 1242.5,234.4 L 1242.7,231.7 L 1242.8,228.9 L 1243.0,226.0 L 1243.1,223.0 L 1243.3,219.9 L 1243.4,216.7 L 1243.6,213.4 L 1243.8,210.0 L 1243.9,206.5 L 1244.1,202.9 L 1244.2,199.3 L 1244.4,195.6 L 1244.5,191.8 L 1244.7,187.9 L 1244.8,184.0 L 1245.0,180.0" class="line"/>
+<circle class="point" cx="215.0" cy="1210.0" r="7"><title>Origin: cumulative people = 0.00%; cumulative income = 0.00%</title></circle>
+<circle class="point" cx="388.1" cy="1193.1" r="7"><title>0 a 2.13: cumulative people = 16.80%; cumulative income = 1.64%</title></circle>
+<circle class="point" cx="431.5" cy="1180.0" r="7"><title>2.14 a 2.55: cumulative people = 21.02%; cumulative income = 2.91%</title></circle>
+<circle class="point" cx="523.0" cy="1145.2" r="7"><title>2.56 a 3.40: cumulative people = 29.90%; cumulative income = 6.30%</title></circle>
+<circle class="point" cx="646.3" cy="1081.6" r="7"><title>3.41 a 4.68: cumulative people = 41.88%; cumulative income = 12.47%</title></circle>
+<circle class="point" cx="814.2" cy="958.7" r="7"><title>4.69 a 6.81: cumulative people = 58.17%; cumulative income = 24.40%</title></circle>
+<circle class="point" cx="972.4" cy="796.1" r="7"><title>6.82 a 9.37: cumulative people = 73.53%; cumulative income = 40.18%</title></circle>
+<circle class="point" cx="1101.6" cy="616.1" r="7"><title>9.38 a 12.78: cumulative people = 86.08%; cumulative income = 57.66%</title></circle>
+<circle class="point" cx="1171.5" cy="485.5" r="7"><title>12.79 a 17.04: cumulative people = 92.86%; cumulative income = 70.34%</title></circle>
+<circle class="point" cx="1215.8" cy="369.6" r="7"><title>17.05 a 25.56: cumulative people = 97.17%; cumulative income = 81.59%</title></circle>
+<circle class="point" cx="1229.7" cy="317.9" r="7"><title>25.57 a 34.08: cumulative people = 98.51%; cumulative income = 86.61%</title></circle>
+<circle class="point" cx="1238.5" cy="272.2" r="7"><title>34.09 a 51.12: cumulative people = 99.37%; cumulative income = 91.05%</title></circle>
+<circle class="point" cx="1241.3" cy="251.6" r="7"><title>51.13 a 68.16: cumulative people = 99.64%; cumulative income = 93.05%</title></circle>
+<circle class="point" cx="1245.0" cy="180.0" r="7"><title>Acima de 68.17: cumulative people = 100.00%; cumulative income = 100.00%</title></circle>
+<text x="1235.0" y="218.0" class="axis" text-anchor="end">Grouped Gini = 0.481</text>
+<text x="730.0" y="1308.0" class="axis" text-anchor="middle">Cumulative share of people</text>
+<text class="axis" transform="translate(103.0,695.0) rotate(-90)" text-anchor="middle">Cumulative share of income</text>
+<text x="50.0" y="1356.0" class="note">Endnote [32] is listed in the PDF endnotes and manifest.</text>
+</svg>

@@ -1,104 +1,87 @@
-# Historical IRPF Distribution Source Metadata for Brazil
+# Historical Brazilian Personal Income Tax Distribution Research
 
-This repository documents the source metadata and reproducible table assets for a research project on the historical distribution of income declared in the Brazilian Personal Income Tax, locally known as Imposto de Renda da Pessoa Fisica (IRPF).
+## Overview
 
-The project reconstructs and extends the documentary basis used by Pedro Herculano G. F. de Souza in Table 4 of his doctoral dissertation, with special attention to calendar-year coverage, income concept, geographic scope, source location, and comparability across publications.
+This repository contains the reproducible data-construction and analysis workflow for historical income distributions reported in Brazilian Personal Income Tax publications (*Imposto de Renda da Pessoa Fisica*, IRPF). The project reconstructs and extends the documentary basis reported in Table 4 of Pedro Herculano G. F. de Souza's doctoral dissertation, while preserving the original income brackets, published totals, source locations, income concepts, geographic coverage, currencies, and methodological limitations.
 
-## Research Scope
+The current source inventory covers calendar years 1927-2024. Data have been located for 80 calendar years, including national series, regional historical series, and later publications based on gross, taxable, or total income. The workflow keeps these concepts explicit rather than treating them as measurement-equivalent observations.
 
-The current metadata file covers calendar years 1927-2024. It distinguishes:
+The research is developed in the context of econophysics and income-distribution studies at the Federal University of Rio de Janeiro. The project is conducted by **Bruno Freitas Lima** under the academic supervision of **Marcelo Byrro Ribeiro**.
 
-- years with data already incorporated into this project;
-- years covered in Pedro Herculano G. F. de Souza's Table 4;
-- years available only as regional or parallel series;
-- years that remain undocumented in the target historical range.
+## Research team
 
-The repository stores metadata, extracted data, generated research assets, and raw PDF sources tracked with Git LFS.
-## Repository Structure
+| Researcher | Affiliation | Contact | ORCID |
+| --- | --- | --- | --- |
+| Bruno Freitas Lima | Graduate Program in Applied Physics, Federal University of Rio de Janeiro, Rio de Janeiro, Brazil | Institutional email pending | Pending |
+| Marcelo Byrro Ribeiro | Physics Institute, Federal University of Rio de Janeiro, Rio de Janeiro, Brazil | [mbr@if.ufrj.br](mailto:mbr@if.ufrj.br) | [0000-0002-6919-2624](https://orcid.org/0000-0002-6919-2624) |
 
-```text
-data/
-  raw/        Source-layer notes, raw manifests, and ignored local PDF cache.
-  refined/    Intermediate extraction outputs and harmonization checks.
-  trusted/    Curated metadata used as the research source of truth.
-outputs/
-  metadata/
-    tables/   Generated CSV and PDF table assets for the metadata module.
-    figures/  Generated figures for the metadata module, when available.
-scripts/      Reproducible scripts callable locally or by GitHub Actions.
-.github/
-  workflows/  Continuous-integration workflows for rebuilding assets.
+## Scientific scope
+
+The primary empirical objects are grouped IRPF distributions transcribed from official statistical yearbooks, fiscal yearbooks, statistical bulletins, tax-administration reports, and modern *Grandes Numeros do IRPF* publications. Original tables are heterogeneous: calendar and tax-return years differ, currencies change, monetary units vary, geographic coverage is not always national, and the ordering variable may be net, gross, taxable, or total income.
+
+The repository therefore preserves both the published values and their provenance. Monetary conversions to nominal U.S. dollars and 2025 U.S. dollars are stored as derived tables; the original transcriptions remain unchanged. Strict net-income-compatible subsets are published separately from all-available-income-concept analyses.
+
+## Scientific pipeline
+
+| Stage | Main role | Output |
+| ---: | --- | --- |
+| 00 | source metadata, PDF inventory, and reference table | `data/metadata/`, raw manifest, metadata assets |
+| 01 | source-specific transcriptions to refined consolidated tables | `data/refined/` |
+| 02 | currency conversion and income-concept compatibility filters | `data/trusted/`, validation tables |
+| 03 | histograms, complementary cumulative distributions, Lorenz curves, and inequality indices | analytical tables and figures |
+| 04 | cross-source Parquet consolidation and archival metadata | `data/analytics/` |
+| 05 | publication-facing figures and tables | publication assets |
+
+The two principal consolidated products are `data/analytics/irpf_distribution_brackets.parquet` and `data/analytics/irpf_distribution_totals.parquet`. Stage 04 also publishes variable-level schemas, annual metadata, dataset-level metadata, and SHA-256 checksums.
+
+## Repository documentation
+
+Detailed documentation is kept close to the corresponding material:
+
+- [`src/README.md`](src/README.md): scientific stages, execution contracts, tests, and automation;
+- [`data/README.md`](data/README.md): raw, metadata, refined, trusted, and analytics layers;
+- [`data/analytics/README.md`](data/analytics/README.md): consolidated Parquets and integrity manifest;
+- [`data/analytics/RELEASE.md`](data/analytics/RELEASE.md): planned Zenodo upload set;
+- [`data/metadata/README.md`](data/metadata/README.md): yearly source metadata and conversion factors;
+- [`assets/README.md`](assets/README.md): analytical, validation, and publication assets.
+
+## Reproducible execution
+
+The repository targets Python 3.12 and pins runtime and test dependencies in `requirements.txt`.
+
+```bash
+pip install -r requirements.txt
 ```
 
-## Main Files
+Run the complete persisted-data workflow:
 
-- `data/trusted/irpf_distribution_source_metadata_yearly.csv`: curated yearly metadata, one row per calendar year.
-- `data/trusted/irpf_distribution_brackets_all_sources.csv`: combined bracket-level extracted data from all usable source tables.
-- `data/trusted/irpf_distribution_totals_all_sources.csv`: combined table-level totals from all usable source tables.
-- `data/trusted/irpf_distribution_bracket_values_usd_2025.csv`: monetary values from the bracket table converted to nominal USD and 2025 USD when macro inputs are available, with the conversion method recorded by row.
-- `data/trusted/irpf_distribution_total_values_usd_2025.csv`: monetary values from the totals table converted to nominal USD and 2025 USD when macro inputs are available, with the conversion method recorded by row.
-- `data/refined/macro/usd_2025_conversion_factors.csv`: yearly exchange-rate and U.S. CPI factors used in the conversion, including the BCB/FRED series identifiers and method notes.
-- `data/refined/extractions/`: sanitized copies of the source extraction CSVs used to build the combined data package.
-- `data/refined/irpf_extracted_tables_manifest.csv`: manifest of extraction tables included in the data package.
-- `data/raw/macro/`: raw BCB/FRED macro series used to build the conversion factors.
-- `data/raw/manifests/irpf_raw_pdf_manifest.csv`: manifest of local raw PDF sources, with checksums, sizes, relative paths, public links when identified, and redistribution notes.
-- `data/raw/pdfs/public/`: public raw source PDFs tracked with Git LFS.
-- `data/raw/pdfs/local/`: local raw PDFs and project PDFs without an identified public URL, tracked with Git LFS.
-- `outputs/metadata/tables/irpf_distribution_metadata_reference_table.csv`: compact table generated from the trusted metadata.
-- `outputs/metadata/tables/irpf_distribution_metadata_reference_table.pdf`: PDF version of the compact reference table.
-- `outputs/metadata/figures/histograms/`: generated histogram assets for direct-frequency IRPF bracket series.
-- `scripts/build_metadata_reference_table.py`: command-line script used to regenerate the table assets.
-- `scripts/build_data_package.py`: command-line script used to rebuild the refined and trusted data package from extracted CSV tables.
-- `scripts/build_irpf_histograms.py`: command-line script used to generate histogram figures and the histogram manifest.
-- `scripts/fetch_public_pdfs.py`: command-line script used to fetch public source PDFs listed in the raw manifest and verify their checksums.
-
-## Reproducibility
-
-Install dependencies:
-
-```powershell
-python -m pip install -r requirements.txt
+```bash
+python src/stage_00_build_metadata.py
+python src/stage_01_build_refined_irpf.py
+python src/stage_02_build_trusted_irpf.py
+python src/stage_03_irpf_analysis.py
+python src/stage_04_build_analytic_irpf.py
+python src/stage_05_publication.py
+python src/build_release_manifest.py
 ```
 
-Regenerate the metadata table assets:
+Raw PDFs with confirmed public origin are versioned through Git LFS. Files without confirmed redistribution status must remain outside the public release or under ignored private paths.
 
-```powershell
-python scripts/build_all_assets.py
-```
+## Citation and archival release
 
-The same command is also run by the GitHub Actions workflow. The workflow checks whether the committed generated assets match the current trusted metadata, data package, and scripts.
+This repository is under active development. Citation metadata are provided in [`CITATION.cff`](CITATION.cff). A versioned research dataset will be deposited in Zenodo so that the analytical package can receive a DOI; release-specific files and checksums are documented under `data/analytics/`.
 
-Inspect the public source PDFs that can be reconstructed from the manifest:
+The repository software is released under the MIT License. Original publications and source PDFs remain attributable to and governed by their respective institutions and rights holders.
 
-```powershell
-python scripts/fetch_public_pdfs.py --dry-run
-```
+## Researcher
 
-Download those public PDFs into the ignored local cache:
+**Bruno Freitas Lima**
 
-```powershell
-python scripts/fetch_public_pdfs.py
-```
+Graduate Program in Applied Physics
 
-Files received by correspondence are redistributed only when public origin or permission has been confirmed; otherwise they should stay outside the repository.
+Federal University of Rio de Janeiro, Brazil
 
-## Future Archival Plan
-
-The research dataset will eventually be prepared for deposition in Zenodo to obtain a DOI. The intended long-term output is a citable research dataset and, if appropriate, a data descriptor article in a journal such as Scientific Data.
-
-
-## Maintainer
-
-Bruno Freitas Lima  
-Program in Applied Physics  
-Federal University of Rio de Janeiro (UFRJ), Brazil
-
-Professional contact: TODO - add institutional e-mail  
-ORCID: TODO  
-Lattes: TODO
-
-Academic supervision: Prof. Marcelo Byrro Ribeiro, UFRJ.
-
-## Citation
-
-This repository is under active development. For now, please cite the repository URL and contact the maintainer before using the metadata in published work. A DOI-based citation will be added after the Zenodo release.
+- **Email:** institutional address pending
+- **ORCID:** pending
+- **Lattes:** pending
+- **GitHub:** [Brunoverso](https://github.com/Brunoverso)

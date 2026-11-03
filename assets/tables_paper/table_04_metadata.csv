@@ -1,0 +1,4 @@
+table_name,description,source_stage
+table_01_source_metadata.csv,"Annual source, coverage, and extraction metadata.",03
+table_02_gini_series.csv,Grouped Gini estimates for all available income concepts.,03
+table_03_inequality_indices.csv,Lorenz-based inequality indices for all available income concepts.,03
