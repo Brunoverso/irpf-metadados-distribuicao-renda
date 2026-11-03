@@ -93,8 +93,9 @@ Bruno Freitas Lima
 Program in Applied Physics  
 Federal University of Rio de Janeiro (UFRJ), Brazil
 
-Professional contact: TODO - add institutional e-mail  
-ORCID: TODO  
+Professional contact: 
+add institutional e-mail  
+ORCID: 0009-0003-4053-0807TODO  
 Lattes: TODO
 
 Academic supervision: Prof. Marcelo Byrro Ribeiro, UFRJ.
