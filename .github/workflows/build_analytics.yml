@@ -6,6 +6,7 @@ on:
     paths:
       - "src/stage_04_build_analytic_irpf.py"
       - "src/build_release_manifest.py"
+      - "src/validate_analytics_parquet.py"
       - "data/metadata/**"
       - "data/trusted/**"
       - "data/analytics/**"
@@ -15,6 +16,7 @@ on:
     paths:
       - "src/stage_04_build_analytic_irpf.py"
       - "src/build_release_manifest.py"
+      - "src/validate_analytics_parquet.py"
       - "data/metadata/**"
       - "data/trusted/**"
       - "requirements.txt"
@@ -32,6 +34,10 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - run: |
+          mkdir -p /tmp/committed-analytics
+          cp data/analytics/*.parquet /tmp/committed-analytics/
       - run: python src/stage_04_build_analytic_irpf.py
       - run: python src/build_release_manifest.py
-      - run: git diff --exit-code -- data/analytics
+      - run: python src/validate_analytics_parquet.py --reference-dir /tmp/committed-analytics
+      - run: git diff --exit-code -- 'data/analytics/*.csv'
