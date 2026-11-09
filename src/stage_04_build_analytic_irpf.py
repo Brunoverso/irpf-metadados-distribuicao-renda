@@ -25,6 +25,18 @@ DATASETS = (
         ANALYTICS_DIR / "irpf_distribution_totals.parquet",
         ANALYTICS_DIR / "irpf_distribution_totals_schema.csv",
     ),
+    (
+        "brackets_analysis_net_income",
+        TRUSTED_DIR / "irpf_distribution_brackets_analysis_net_income.csv",
+        ANALYTICS_DIR / "irpf_distribution_brackets_analysis_net_income.parquet",
+        ANALYTICS_DIR / "irpf_distribution_brackets_analysis_net_income_schema.csv",
+    ),
+    (
+        "brackets_analysis_all_income_concepts",
+        TRUSTED_DIR / "irpf_distribution_brackets_analysis_all_income_concepts.csv",
+        ANALYTICS_DIR / "irpf_distribution_brackets_analysis_all_income_concepts.parquet",
+        ANALYTICS_DIR / "irpf_distribution_brackets_analysis_all_income_concepts_schema.csv",
+    ),
 )
 
 
@@ -92,7 +104,11 @@ def main() -> None:
                 "first_year": int(years.min()),
                 "last_year": int(years.max()),
                 "compression": "snappy",
-                "observation_unit": "published IRPF income bracket" if dataset_name == "brackets" else "published IRPF table total",
+                "observation_unit": (
+                    "IRPF income bracket"
+                    if dataset_name.startswith("brackets")
+                    else "published IRPF table total"
+                ),
             }
         )
     build_annual_metadata()

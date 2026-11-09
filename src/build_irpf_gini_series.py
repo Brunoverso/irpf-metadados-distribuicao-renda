@@ -47,7 +47,9 @@ DEFAULT_GINI_TABLES_DIR = ROOT / "assets" / "tables_analysis_trusted" / "gini"
 DEFAULT_GINI_CSV = DEFAULT_GINI_TABLES_DIR / "irpf_gini_series.csv"
 DEFAULT_GINI_PDF = DEFAULT_OUTPUT_DIR / "irpf_gini_series.pdf"
 DEFAULT_GINI_SVG = DEFAULT_OUTPUT_DIR / "irpf_gini_series.svg"
-DEFAULT_ALL_AVAILABLE_BRACKETS = ROOT / "data" / "trusted" / "irpf_distribution_brackets_all_sources.csv"
+DEFAULT_ALL_AVAILABLE_BRACKETS = (
+    ROOT / "data" / "trusted" / "irpf_distribution_brackets_analysis_all_income_concepts.csv"
+)
 DEFAULT_ALL_AVAILABLE_METADATA = ROOT / "data" / "metadata" / "irpf_distribution_source_metadata_yearly.csv"
 DEFAULT_ALL_AVAILABLE_GINI_CSV = DEFAULT_GINI_TABLES_DIR / "irpf_gini_all_available_income_concepts.csv"
 DEFAULT_ALL_AVAILABLE_GINI_PDF = DEFAULT_OUTPUT_DIR / "irpf_gini_all_available_income_concepts.pdf"
@@ -99,6 +101,14 @@ SCOPE_STYLES = {
         "svg_dash": "",
         "pdf_dash": (),
         "marker": "circle",
+    },
+    "Brazil (geographically extrapolated)": {
+        "label": "Brazil estimate",
+        "color": (0.42, 0.36, 0.62),
+        "hex": "#6b5c9e",
+        "svg_dash": "12 7",
+        "pdf_dash": (6, 3.5),
+        "marker": "triangle",
     },
     "Distrito Federal": {
         "label": "Distrito Federal",
@@ -154,6 +164,8 @@ CONCEPT_STYLES = {
 }
 
 ALL_AVAILABLE_INCOME_FIELDS = [
+    ("estimated_brazil_net_income_total", "Estimated net income total", "net_income"),
+    ("net_income_total_cr_thousand", "Net income total", "net_income"),
     ("renda_liquida_total_cr_mil", "Net income total", "net_income"),
     ("renda_liquida_declarada_cr_mil", "Declared net income", "net_income"),
     ("renda_liquida_cr_mil", "Net income", "net_income"),
@@ -431,7 +443,7 @@ def inequality_rows_for_csv(points: list[GiniPoint]) -> list[dict[str, str]]:
                 "source_block": point.source_block,
                 "income_concept": point.income_concept,
                 "income_label": point.income_label,
-                "primary_estimator": "grouped_piecewise_linear_from_published_brackets",
+                "primary_estimator": "grouped_piecewise_linear_from_analysis_brackets",
                 "gini_grouped_trapezoid": f"{grouped.gini:.12f}",
                 "zanardi_grouped_piecewise_linear": f"{grouped.zanardi:.12f}",
                 "kolkata_grouped_piecewise_linear": f"{grouped.kolkata:.12f}",
@@ -551,7 +563,12 @@ def metadata_match_score(
 
 def source_preference_key(point: GiniPoint, metadata_score: int, row_count: int) -> tuple[int, int, int]:
     source_table_id = point.source_table_id.lower()
-    bracket_like = int("faixas" in source_table_id or "intervalos" in source_table_id)
+    bracket_like = int(
+        "faixas" in source_table_id
+        or "intervalos" in source_table_id
+        or "brackets" in source_table_id
+        or "geographically_adjusted" in source_table_id
+    )
     return (metadata_score, bracket_like, row_count)
 
 
@@ -641,7 +658,9 @@ def make_all_available_gini_point(
         f"from the source column {income_field}. This all-available series changes income concept over time; "
         "use it for coverage, not as a fully comparable net-income trend."
     )
-    if geographic_scope and geographic_scope.lower() != "brazil":
+    if "geographically extrapolated" in geographic_scope.lower():
+        note += " National estimate obtained by geographic extrapolation; not a directly published Brazil distribution."
+    elif geographic_scope and geographic_scope.lower() != "brazil":
         note += f" Regional/local series: {geographic_scope}."
     if len(note) > 620:
         note = note[:617].rstrip() + "..."
@@ -882,7 +901,7 @@ def write_svg(path: Path, points: list[GiniPoint]) -> None:
         svg_text(
             50,
             116,
-            "Gini = A / (A + B), with A + B = 0.5. Main line uses grouped trapezoids from published Lorenz points.",
+            "Gini = A / (A + B), with A + B = 0.5. Main line uses grouped trapezoids from cumulative Lorenz points.",
             class_="subtitle",
         ),
     ]
@@ -902,7 +921,7 @@ def write_svg(path: Path, points: list[GiniPoint]) -> None:
     legend_x = PLOT_LEFT + 18
     legend_y = PLOT_TOP + 34
     legend_index = 0
-    for scope in ["Brazil", "Distrito Federal", "Guanabara"]:
+    for scope in ["Brazil (geographically extrapolated)", "Brazil", "Distrito Federal", "Guanabara"]:
         if scope not in grouped:
             continue
         style = scope_style(scope)
@@ -960,7 +979,8 @@ def write_svg(path: Path, points: list[GiniPoint]) -> None:
     )
     note = (
         "Compatible net-income series only. Lines connect adjacent available years within the same geographic scope. "
-        "Regional series are not directly comparable with Brazil. PCHIP-smoothed Gini values are included in the CSV."
+        "Brazil estimate denotes geographic extrapolation, not directly published national totals. Regional series are "
+        "not directly comparable with Brazil. PCHIP-smoothed Gini values are included in the CSV."
     )
     for index, line in enumerate(textwrap.wrap(note, width=130, break_long_words=False)):
         parts.append(svg_text(50, SVG_HEIGHT - 58 + index * 32, line, class_="note"))
@@ -994,7 +1014,7 @@ def draw_pdf_chart(pdf: canvas.Canvas, points: list[GiniPoint], page_width: floa
     pdf.drawString(
         34,
         page_height - 58,
-        "Gini = A / (A + B), with A + B = 0.5. Main line uses grouped trapezoids from published Lorenz points.",
+        "Gini = A / (A + B), with A + B = 0.5. Main line uses grouped trapezoids from cumulative Lorenz points.",
     )
 
     pdf.setStrokeColorRGB(0.84, 0.86, 0.89)
@@ -1018,7 +1038,7 @@ def draw_pdf_chart(pdf: canvas.Canvas, points: list[GiniPoint], page_width: floa
     legend_x = left + 12
     legend_y = frame_top - 18
     legend_index = 0
-    for scope in ["Brazil", "Distrito Federal", "Guanabara"]:
+    for scope in ["Brazil (geographically extrapolated)", "Brazil", "Distrito Federal", "Guanabara"]:
         if scope not in grouped:
             continue
         style = scope_style(scope)
@@ -1074,7 +1094,8 @@ def draw_pdf_chart(pdf: canvas.Canvas, points: list[GiniPoint], page_width: floa
 
     note = (
         "Compatible net-income series only. Lines connect adjacent available years within the same geographic scope. "
-        "Regional series are not directly comparable with Brazil. PCHIP-smoothed Gini values are included in the CSV."
+        "Brazil estimate denotes geographic extrapolation, not directly published national totals. Regional series are "
+        "not directly comparable with Brazil. PCHIP-smoothed Gini values are included in the CSV."
     )
     pdf.setFillColorRGB(0.29, 0.31, 0.34)
     pdf.setFont("Helvetica", 8.3)
@@ -1445,9 +1466,9 @@ def write_inequality_svg(path: Path, points: list[GiniPoint], *, all_available: 
         else "IRPF inequality indices - compatible net-income series"
     )
     subtitle = (
-        "Grouped estimates from published brackets. Income-concept changes are methodological breaks."
+        "Grouped estimates from source-published or geographically extrapolated brackets. Income-concept changes are methodological breaks."
         if all_available
-        else "Grouped estimates from published brackets; interpolation-based estimates are retained in the CSV."
+        else "Grouped estimates from source-published or geographically extrapolated brackets; interpolation-based estimates are retained in the CSV."
     )
     parts = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -1602,7 +1623,7 @@ def write_inequality_svg(path: Path, points: list[GiniPoint], *, all_available: 
         parts.append(svg_text(legend_x + 112, item_y + 7, label, class_="small"))
     note_y = legend_y + 340
     notes = [
-        "Primary estimates use straight segments between published Lorenz points.",
+        "Primary estimates use straight segments between grouped Lorenz points.",
         "The PDF contains numbered methodological endnotes and references.",
         "The CSV also reports PCHIP-interpolated sensitivity estimates.",
     ]
@@ -1756,7 +1777,7 @@ def draw_inequality_pdf_legend(
         note_y = y + height - 195
         notes = [
             "Primary estimator: piecewise linear integration",
-            "between the published cumulative points.",
+            "between the grouped cumulative points.",
             "PCHIP estimates are retained in the CSV",
             "as a sensitivity analysis.",
             "See the next page for definitions and references.",
@@ -1804,7 +1825,7 @@ def draw_inequality_endnotes(pdf: canvas.Canvas, page_width: float, page_height:
         ),
         (
             "[6] Estimation from grouped IRPF tables",
-            "The primary estimates connect the cumulative points published by each source with straight segments. "
+            "The primary estimates connect the grouped cumulative points with straight segments. "
             "They are grouped-data approximations and do not recover inequality within an income bracket. "
             "The accompanying CSV includes secondary estimates from the shape-preserving PCHIP-style curve.",
         ),
@@ -1859,7 +1880,7 @@ def write_inequality_pdf(
     subtitle = (
         "Grouped estimates; income-concept changes are methodological breaks."
         if all_available
-        else "Grouped estimates from the cumulative points published in each source table."
+        else "Grouped estimates from source-published or geographically extrapolated cumulative points."
     )
     pdf.setTitle(title if include_endnotes else f"{title} - one-page figure")
     pdf.setAuthor("Bruno Freitas Lima")

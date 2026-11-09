@@ -6,6 +6,8 @@ on:
     paths:
       - "src/stage_02_build_trusted_irpf.py"
       - "src/build_adjusted_usd_tables.py"
+      - "src/build_historical_geographic_adjustments.py"
+      - "src/build_irpf_analysis_inputs.py"
       - "src/filter_income_concept_compatibility.py"
       - "data/auxiliary/**"
       - "data/metadata/**"
@@ -17,6 +19,8 @@ on:
     paths:
       - "src/stage_02_build_trusted_irpf.py"
       - "src/build_adjusted_usd_tables.py"
+      - "src/build_historical_geographic_adjustments.py"
+      - "src/build_irpf_analysis_inputs.py"
       - "src/filter_income_concept_compatibility.py"
       - "data/auxiliary/**"
       - "data/metadata/**"

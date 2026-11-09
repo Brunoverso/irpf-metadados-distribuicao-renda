@@ -29,6 +29,13 @@ This directory contains the analysis-ready tables generated from the refined tra
 
 These are derived estimates, not directly published national distributions. The original regional transcriptions remain in `../refined/extractions/`.
 
+## Analytical inputs
+
+- `irpf_distribution_brackets_analysis_net_income.csv` is the main concept-compatible input for CCDF, Lorenz, Gini, and related inequality analyses.
+- `irpf_distribution_brackets_analysis_all_income_concepts.csv` retains all usable income concepts for coverage figures and histograms.
+- `irpf_distribution_bracket_values_usd_2024_analysis_net_income.csv` adds nominal and 2024 U.S. dollar values to the main analytical input.
+- For calendar years 1927-1943, these files replace the regional analytical rows with the explicitly labeled geographically extrapolated Brazil estimates. They do not alter the source tables or the compatible-source subset.
+
 Stage 02 rebuilds this layer:
 
 ```bash

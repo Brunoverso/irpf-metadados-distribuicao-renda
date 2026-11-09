@@ -36,7 +36,7 @@ from build_irpf_ccdfs import (
 )
 
 
-DEFAULT_INPUT = ROOT / "data" / "trusted" / "irpf_distribution_brackets_renda_liquida_compatible.csv"
+DEFAULT_INPUT = ROOT / "data" / "trusted" / "irpf_distribution_brackets_analysis_net_income.csv"
 DEFAULT_OUTPUT_DIR = ROOT / "assets" / "figures_analysis_trusted" / "lorenz"
 DEFAULT_TABLES_DIR = ROOT / "assets" / "tables_analysis_trusted" / "lorenz"
 DEFAULT_MANIFEST = DEFAULT_TABLES_DIR / "irpf_lorenz_manifest.csv"
@@ -58,6 +58,8 @@ INTERPOLATION_SAMPLES_PER_INTERVAL = 24
 INTERPOLATION_TOLERANCE = 1e-9
 
 INCOME_FIELDS = [
+    ("estimated_brazil_net_income_total", "Estimated net income total"),
+    ("net_income_total_cr_thousand", "Net income total"),
     ("renda_liquida_total_cr_mil", "Net income total"),
     ("renda_liquida_declarada_cr_mil", "Declared net income"),
     ("renda_liquida_cr_mil", "Net income"),
@@ -359,6 +361,11 @@ def make_lorenz_spec(rows: list[dict[str, str]], output_dir: Path) -> tuple[Lore
     income_field, income_label = income
 
     label_field = choose_bracket_label_field(rows)
+    bracket_point_type = (
+        "geographically_extrapolated_bracket"
+        if first_present(rows, "estimation_status")
+        else "published_bracket"
+    )
     prepared: list[tuple[dict[str, str], str, float, float]] = []
     for row in sorted(rows, key=sort_key):
         frequency_count = number_or_none(row.get(frequency_field))
@@ -414,7 +421,7 @@ def make_lorenz_spec(rows: list[dict[str, str]], output_dir: Path) -> tuple[Lore
                 total_income=total_income,
                 population_share=cumulative_count / total_count,
                 income_share=cumulative_income / total_income,
-                point_type="published_bracket",
+                point_type=bracket_point_type,
             )
         )
 
@@ -437,15 +444,28 @@ def make_lorenz_spec(rows: list[dict[str, str]], output_dir: Path) -> tuple[Lore
     gini_grouped = gini_from_lorenz(points)
     interpolated_points = shape_preserving_cubic_samples(points)
     interpolation_diagnostic = interpolation_status(interpolated_points)
+    is_geographic_estimate = "geographically extrapolated" in scope.lower()
+    source_description = (
+        "geographically extrapolated grouped brackets derived from the published regional table"
+        if is_geographic_estimate
+        else "published grouped brackets"
+    )
+    point_description = "estimated bracket points" if is_geographic_estimate else "source-table points"
+    estimate_note = (
+        "The national level is an explicit geographic estimate, not a directly published Brazil distribution. "
+        if is_geographic_estimate
+        else ""
+    )
     note = (
-        "Lorenz curve built directly from the published grouped brackets. Markers show the cumulative points "
-        f"from the source table. The displayed line uses {INTERPOLATION_METHOD_LABEL} interpolation: "
+        f"Lorenz curve built from {source_description}. Markers show the cumulative {point_description}. "
+        f"{estimate_note}"
+        f"The displayed line uses {INTERPOLATION_METHOD_LABEL} interpolation: "
         f"x is the cumulative share of {frequency_label.lower()}, and y is the cumulative share of net income "
         f"from the source column {income_field}. Currency conversion is not used because income shares are "
         "invariant to a uniform currency multiplier. The reported Gini is a grouped trapezoid approximation, "
         "not a microdata estimate."
     )
-    if scope and scope.lower() != "brazil":
+    if not is_geographic_estimate and scope and scope.lower() != "brazil":
         note += f" Regional/local series: {scope}."
     if len(note) > 620:
         note = note[:617].rstrip() + "..."

@@ -11,6 +11,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 import build_adjusted_usd_tables as adjusted  # noqa: E402
 import build_irpf_ccdfs as ccdfs  # noqa: E402
+import build_irpf_analysis_inputs as analysis_inputs  # noqa: E402
 import filter_income_concept_compatibility as compatibility  # noqa: E402
 
 
@@ -30,6 +31,7 @@ class UsdTargetYearConfigurationTest(unittest.TestCase):
             ccdfs.DEFAULT_VALUES,
             ccdfs.DEFAULT_POINTS,
             ccdfs.DEFAULT_PDF,
+            analysis_inputs.DEFAULT_NET_INCOME_VALUES,
         )
         for path in paths:
             with self.subTest(path=path):
@@ -50,6 +52,10 @@ class UsdTargetYearConfigurationTest(unittest.TestCase):
             adjusted.infer_multiplier("lower_bound_cr_thousand", row), Decimal("1000")
         )
         self.assertIsNone(adjusted.infer_multiplier("taxpayers", row))
+        self.assertEqual(
+            adjusted.infer_multiplier("estimated_brazil_net_income_total", row),
+            Decimal("1000"),
+        )
 
 
 if __name__ == "__main__":

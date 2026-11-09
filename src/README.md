@@ -25,7 +25,7 @@ Income concepts are never silently harmonized. The strict comparable series uses
 
 The published distributions for 1927-1928 and 1933-1942 cover the Federal District rather than Brazil. `build_historical_geographic_adjustments.py` reproduces the procedure documented by Souza: each published bracket is divided by the Federal District share of national income-tax collection in the corresponding tax-return year. For calendar year 1943, the builder first sums the published distributions for Sao Paulo, the Federal District, Rio Grande do Sul, and Minas Gerais and then applies the reported geographic factor.
 
-These products are explicitly labeled as geographically extrapolated estimates. They do not overwrite or replace the source transcriptions. The factor metadata records both the source-recomputed 1943 collection share and the different rounded factor reported by Souza.
+These products are explicitly labeled as geographically extrapolated estimates. They do not overwrite or replace the source transcriptions. The factor metadata records both the source-recomputed 1943 collection share and the different rounded factor reported by Souza. `build_irpf_analysis_inputs.py` inserts these estimates into separate downstream analytical inputs while retaining the original regional rows in the source and compatibility tables.
 
 ## Execution
 
@@ -42,7 +42,7 @@ python src/stage_05_publication.py
 python src/build_release_manifest.py
 ```
 
-Individual builders remain callable for focused reconstruction, including `build_historical_geographic_adjustments.py`, `build_irpf_histograms.py`, `build_irpf_ccdfs.py`, `build_irpf_lorenz.py`, `build_irpf_gini_series.py`, and `build_metadata_reference_table.py`.
+Individual builders remain callable for focused reconstruction, including `build_historical_geographic_adjustments.py`, `build_irpf_analysis_inputs.py`, `build_irpf_histograms.py`, `build_irpf_ccdfs.py`, `build_irpf_lorenz.py`, `build_irpf_gini_series.py`, and `build_metadata_reference_table.py`.
 
 ## Automated workflows
 

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
+.title{font-size:48px;font-weight:700}
+.subtitle{font-size:30px;fill:#4a4f55}
+.axis{font-size:34px;fill:#30343a}
+.tick{font-size:28px;fill:#4a4f55}
+.note{font-size:27px;fill:#4a4f55}
+.line{fill:none;stroke:#2f6f9f;stroke-width:5;stroke-linejoin:round;stroke-linecap:round}
+.point{fill:#2f6f9f;stroke:#ffffff;stroke-width:2}
+.grid{stroke:#d8dde3;stroke-width:1}
+.frame{stroke:#7f8790;stroke-width:1;fill:none}
+</style>
+<rect x="0" y="0" width="1800" height="1300" fill="#ffffff"/>
+<text x="50.0" y="66.0" class="title">CCDF IRPF 1936 - Brazil (geographically extrapolated) - Net income</text>
+<text x="50.0" y="110.0" class="subtitle">Brasil. Instituto Brasileiro de Geografia e Estatistica. Anuario Estatistico do Brasil 1941-1945. Rio de</text>
+<text x="50.0" y="148.0" class="subtitle">Janeiro: IBGE, 1946, p. 496-497, tabela beta.</text>
+<line x1="180.0" y1="180" x2="180.0" y2="1060" class="grid"/>
+<text x="180.0" y="1098.0" class="tick" text-anchor="middle">10</text>
+<line x1="562.5" y1="180" x2="562.5" y2="1060" class="grid"/>
+<text x="562.5" y="1098.0" class="tick" text-anchor="middle">11</text>
+<line x1="945.0" y1="180" x2="945.0" y2="1060" class="grid"/>
+<text x="945.0" y="1098.0" class="tick" text-anchor="middle">12</text>
+<line x1="1327.5" y1="180" x2="1327.5" y2="1060" class="grid"/>
+<text x="1327.5" y="1098.0" class="tick" text-anchor="middle">13</text>
+<line x1="1710.0" y1="180" x2="1710.0" y2="1060" class="grid"/>
+<text x="1710.0" y="1098.0" class="tick" text-anchor="middle">14</text>
+<line x1="180" y1="1060.0" x2="1710" y2="1060.0" class="grid"/>
+<text x="162.0" y="1069.0" class="tick" text-anchor="end">-7</text>
+<line x1="180" y1="934.3" x2="1710" y2="934.3" class="grid"/>
+<text x="162.0" y="943.3" class="tick" text-anchor="end">-6</text>
+<line x1="180" y1="808.6" x2="1710" y2="808.6" class="grid"/>
+<text x="162.0" y="817.6" class="tick" text-anchor="end">-5</text>
+<line x1="180" y1="682.9" x2="1710" y2="682.9" class="grid"/>
+<text x="162.0" y="691.9" class="tick" text-anchor="end">-4</text>
+<line x1="180" y1="557.1" x2="1710" y2="557.1" class="grid"/>
+<text x="162.0" y="566.1" class="tick" text-anchor="end">-3</text>
+<line x1="180" y1="431.4" x2="1710" y2="431.4" class="grid"/>
+<text x="162.0" y="440.4" class="tick" text-anchor="end">-2</text>
+<line x1="180" y1="305.7" x2="1710" y2="305.7" class="grid"/>
+<text x="162.0" y="314.7" class="tick" text-anchor="end">-1</text>
+<line x1="180" y1="180.0" x2="1710" y2="180.0" class="grid"/>
+<text x="162.0" y="189.0" class="tick" text-anchor="end">0</text>
+<rect x="180" y="180" width="1530" height="880" class="frame"/>
+<path d="M 196.9,180.0 L 392.3,261.5 L 547.4,324.6 L 812.5,451.8 L 967.6,535.7 L 1077.7,605.5 L 1163.0,655.0 L 1273.1,724.0 L 1358.4,766.5 L 1428.1,817.8 L 1538.2,896.6 L 1623.5,970.5" class="line"/>
+<circle class="point" cx="196.9" cy="180.0" r="7"><title>De mais de 12 a 20: 42.695,16 (100%) &gt;= US$ 23k; plotted x = US$ 23k; ln x = 10.0442; ln P = 0.0000</title></circle>
+<circle class="point" cx="392.3" cy="261.5" r="7"><title>De mais de 20 a 30: 22.330,49 (52%) &gt;= US$ 38k; plotted x = US$ 38k; ln x = 10.5551; ln P = -0.6481</title></circle>
+<circle class="point" cx="547.4" cy="324.6" r="7"><title>De mais de 30 a 60: 13.517,35 (32%) &gt;= US$ 58k; plotted x = US$ 58k; ln x = 10.9605; ln P = -1.1501</title></circle>
+<circle class="point" cx="812.5" cy="451.8" r="7"><title>De mais de 60 a 90: 4.913,24 (12%) &gt;= US$ 115k; plotted x = US$ 115k; ln x = 11.6537; ln P = -2.1622</title></circle>
+<circle class="point" cx="967.6" cy="535.7" r="7"><title>De mais de 90 a 120: 2.521,44 (5.9%) &gt;= US$ 173k; plotted x = US$ 173k; ln x = 12.0591; ln P = -2.8293</title></circle>
+<circle class="point" cx="1077.7" cy="605.5" r="7"><title>De mais de 120 a 150: 1.447,25 (3.4%) &gt;= US$ 230k; plotted x = US$ 230k; ln x = 12.3468; ln P = -3.3844</title></circle>
+<circle class="point" cx="1163.0" cy="655.0" r="7"><title>De mais de 150 a 200: 976,30 (2.3%) &gt;= US$ 288k; plotted x = US$ 288k; ln x = 12.5700; ln P = -3.7781</title></circle>
+<circle class="point" cx="1273.1" cy="724.0" r="7"><title>De mais de 200 a 250: 563,55 (1.3%) &gt;= US$ 384k; plotted x = US$ 384k; ln x = 12.8576; ln P = -4.3276</title></circle>
+<circle class="point" cx="1358.4" cy="766.5" r="7"><title>De mais de 250 a 300: 402,16 (0.94%) &gt;= US$ 480k; plotted x = US$ 480k; ln x = 13.0808; ln P = -4.6650</title></circle>
+<circle class="point" cx="1428.1" cy="817.8" r="7"><title>De mais de 300 a 400: 267,23 (0.63%) &gt;= US$ 576k; plotted x = US$ 576k; ln x = 13.2631; ln P = -5.0737</title></circle>
+<circle class="point" cx="1538.2" cy="896.6" r="7"><title>De mais de 400 a 500: 142,87 (0.33%) &gt;= US$ 767k; plotted x = US$ 767k; ln x = 13.5508; ln P = -5.6999</title></circle>
+<circle class="point" cx="1623.5" cy="970.5" r="7"><title>Mais de 500: 79,37 (0.19%) &gt;= US$ 959k; plotted x = US$ 959k; ln x = 13.7739; ln P = -6.2877</title></circle>
+<text x="945.0" y="1165.0" class="axis" text-anchor="middle">ln(plotted lower bracket threshold in 2024 USD)</text>
+<text class="axis" transform="translate(56,620.0) rotate(-90)" text-anchor="middle">ln P(X &gt;= x)</text>
+<text x="50.0" y="1218.0" class="note">Endnote [6] is listed in the PDF endnotes and manifest.</text>
+</svg>

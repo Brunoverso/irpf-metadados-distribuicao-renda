@@ -15,9 +15,9 @@ from reportlab.pdfgen import canvas
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_BRACKETS = ROOT / "data" / "trusted" / "irpf_distribution_brackets_renda_liquida_compatible.csv"
+DEFAULT_BRACKETS = ROOT / "data" / "trusted" / "irpf_distribution_brackets_analysis_net_income.csv"
 DEFAULT_VALUES = (
-    ROOT / "data" / "trusted" / "irpf_distribution_bracket_values_usd_2024_renda_liquida_compatible.csv"
+    ROOT / "data" / "trusted" / "irpf_distribution_bracket_values_usd_2024_analysis_net_income.csv"
 )
 DEFAULT_OUTPUT_DIR = ROOT / "assets" / "figures_analysis_trusted" / "ccdfs"
 DEFAULT_TABLES_DIR = ROOT / "assets" / "tables_analysis_trusted" / "ccdfs"
@@ -36,6 +36,8 @@ PDF_GRID_ROWS = 2
 ZERO_LOWER_LIMIT_PLOT_FRACTION = 0.01
 
 FREQUENCY_FIELDS = [
+    ("estimated_brazil_taxpayers", "Estimated taxpayers"),
+    ("taxpayers", "Taxpayers"),
     ("pessoas_fisicas_notificadas", "Notified individuals"),
     ("contribuintes_total", "Taxpayers"),
     ("declarantes", "Filers"),
@@ -46,6 +48,7 @@ FREQUENCY_FIELDS = [
 ]
 
 BRACKET_LABEL_FIELDS = [
+    "published_bracket_label",
     "faixa_renda_liquida_ncr_mil",
     "faixa_renda_liquida_ncr",
     "faixa_renda_liquida_cr_mil",
@@ -54,6 +57,7 @@ BRACKET_LABEL_FIELDS = [
 ]
 
 LOWER_LIMIT_FIELDS = [
+    "lower_bound",
     "limite_inferior_ncr_mil",
     "limite_inferior_ncr",
     "limite_inferior_cr_mil",
@@ -62,6 +66,7 @@ LOWER_LIMIT_FIELDS = [
 ]
 
 UPPER_LIMIT_FIELDS = [
+    "upper_bound",
     "limite_superior_ncr_mil",
     "limite_superior_ncr",
     "limite_superior_cr_mil",
@@ -239,6 +244,8 @@ def row_key(row: dict[str, str]) -> tuple[str, str, str]:
 def sort_key(row: dict[str, str]) -> tuple[float, float]:
     order = number_or_none(row.get("ordem_faixa"))
     if order is None:
+        order = number_or_none(row.get("bracket_order"))
+    if order is None:
         order = number_or_none(row.get("ordem_corte"))
     if order is None:
         order = number_or_none(row.get("source_row_number")) or 0
@@ -268,7 +275,7 @@ def fallback_bracket_label(row: dict[str, str]) -> str:
     upper = first_nonempty(row, UPPER_LIMIT_FIELDS)
     if lower and upper:
         return f"{lower}-{upper}"
-    if lower and clean(row.get("faixa_topo_aberta")) == "1":
+    if lower and clean(row.get("faixa_topo_aberta") or row.get("open_top_bracket")) == "1":
         return f">{lower}"
     if lower:
         return lower
@@ -564,7 +571,9 @@ def make_ccdf_spec(
             f"{ZERO_LOWER_LIMIT_PLOT_FRACTION:g} of the series minimum positive threshold; the source threshold "
             "remains zero in the point-level data."
         )
-    if scope and scope.lower() != "brazil":
+    if "geographically extrapolated" in scope.lower():
+        note += " National estimate obtained by geographic extrapolation; not a directly published Brazil distribution."
+    elif scope and scope.lower() != "brazil":
         note += f" Regional/local series: {scope}."
     statuses = sorted({point.conversion_status for point in plotted_points if point.conversion_status})
     if any("partial" in status for status in statuses):

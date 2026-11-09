@@ -50,5 +50,5 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
 <circle class="point" cx="1597.0" cy="443.4" r="7"><title>Acima de 1.000.000: 4.661.286 (74%) &gt;= US$ 2.1M; plotted x = US$ 2.1M; ln x = 14.5570; ln P = -0.2993</title></circle>
 <text x="945.0" y="1165.0" class="axis" text-anchor="middle">ln(plotted lower bracket threshold in 2024 USD)</text>
 <text class="axis" transform="translate(56,620.0) rotate(-90)" text-anchor="middle">ln P(X &gt;= x)</text>
-<text x="50.0" y="1218.0" class="note">Endnote [34] is listed in the PDF endnotes and manifest.</text>
+<text x="50.0" y="1218.0" class="note">Endnote [35] is listed in the PDF endnotes and manifest.</text>
 </svg>

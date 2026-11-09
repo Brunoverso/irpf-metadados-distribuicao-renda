@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
+.title{font-size:48px;font-weight:700}
+.subtitle{font-size:30px;fill:#4a4f55}
+.axis{font-size:34px;fill:#30343a}
+.tick{font-size:30px;fill:#4a4f55}
+.note{font-size:27px;fill:#4a4f55}
+.bar{fill:#2f6f9f}
+.bar:hover{fill:#c85a28}
+.grid{stroke:#d8dde3;stroke-width:1}
+.frame{stroke:#7f8790;stroke-width:1;fill:none}
+</style>
+<rect x="0" y="0" width="1800" height="1300" fill="#ffffff"/>
+<text x="50.0" y="66.0" class="title">IRPF 1939 - Brazil (geographically extrapolated) - Net income</text>
+<text x="50.0" y="110.0" class="subtitle">Brasil. Instituto Brasileiro de Geografia e Estatistica. Anuario Estatistico do Brasil 1941-1945. Rio de</text>
+<text x="50.0" y="148.0" class="subtitle">Janeiro: IBGE, 1946, p. 496-497, tabela beta.</text>
+<line x1="150" y1="710.0" x2="1540" y2="710.0" class="grid"/>
+<text x="132.0" y="720.0" class="tick" text-anchor="end">0</text>
+<line x1="150" y1="577.5" x2="1540" y2="577.5" class="grid"/>
+<text x="132.0" y="587.5" class="tick" text-anchor="end">10k</text>
+<line x1="150" y1="445.0" x2="1540" y2="445.0" class="grid"/>
+<text x="132.0" y="455.0" class="tick" text-anchor="end">20k</text>
+<line x1="150" y1="312.5" x2="1540" y2="312.5" class="grid"/>
+<text x="132.0" y="322.5" class="tick" text-anchor="end">30k</text>
+<line x1="150" y1="180.0" x2="1540" y2="180.0" class="grid"/>
+<text x="132.0" y="190.0" class="tick" text-anchor="end">40k</text>
+<rect x="150" y="180" width="1390" height="530" class="frame"/>
+<rect class="bar" x="152.5" y="257.2" width="110.8" height="452.8"><title>De mais de 12 a 20: 34.176,01</title></rect>
+<text class="tick" transform="translate(207.9,752.0) rotate(58)" text-anchor="start">De mais de 12 a 20</text>
+<rect class="bar" x="268.3" y="478.7" width="110.8" height="231.3"><title>De mais de 20 a 30: 17.453,12</title></rect>
+<text class="tick" transform="translate(323.8,752.0) rotate(58)" text-anchor="start">De mais de 20 a 30</text>
+<rect class="bar" x="384.2" y="500.9" width="110.8" height="209.1"><title>De mais de 30 a 60: 15.779,87</title></rect>
+<text class="tick" transform="translate(439.6,752.0) rotate(58)" text-anchor="start">De mais de 30 a 60</text>
+<rect class="bar" x="500.0" y="655.2" width="110.8" height="54.8"><title>De mais de 60 a 90: 4.137,20</title></rect>
+<text class="tick" transform="translate(555.4,752.0) rotate(58)" text-anchor="start">De mais de 60 a 90</text>
+<rect class="bar" x="615.8" y="686.7" width="110.8" height="23.3"><title>De mais de 90 a 120: 1.757,89</title></rect>
+<text class="tick" transform="translate(671.2,752.0) rotate(58)" text-anchor="start">De mais de 90 a 120</text>
+<rect class="bar" x="731.7" y="695.9" width="110.8" height="14.1"><title>De mais de 120 a 150: 1.061,50</title></rect>
+<text class="tick" transform="translate(787.1,752.0) rotate(58)" text-anchor="start">De mais de 120 a 150</text>
+<rect class="bar" x="847.5" y="697.7" width="110.8" height="12.3"><title>De mais de 150 a 200: 930,93</title></rect>
+<text class="tick" transform="translate(902.9,752.0) rotate(58)" text-anchor="start">De mais de 150 a 200</text>
+<rect class="bar" x="963.3" y="703.3" width="110.8" height="6.7"><title>De mais de 200 a 250: 505,36</title></rect>
+<text class="tick" transform="translate(1018.7,752.0) rotate(58)" text-anchor="start">De mais de 200 a 250</text>
+<rect class="bar" x="1079.2" y="706.5" width="110.8" height="3.5"><title>De mais de 250 a 300: 263,56</title></rect>
+<text class="tick" transform="translate(1134.6,752.0) rotate(58)" text-anchor="start">De mais de 250 a 300</text>
+<rect class="bar" x="1195.0" y="705.7" width="110.8" height="4.3"><title>De mais de 300 a 400: 324,01</title></rect>
+<text class="tick" transform="translate(1250.4,752.0) rotate(58)" text-anchor="start">De mais de 300 a 400</text>
+<rect class="bar" x="1310.8" y="707.8" width="110.8" height="2.2"><title>De mais de 400 a 500: 164,42</title></rect>
+<text class="tick" transform="translate(1366.2,752.0) rotate(58)" text-anchor="start">De mais de 400 a 500</text>
+<rect class="bar" x="1426.7" y="706.7" width="110.8" height="3.3"><title>Mais de 500: 251,47</title></rect>
+<text class="tick" transform="translate(1482.1,752.0) rotate(58)" text-anchor="start">Mais de 500</text>
+<text x="845.0" y="1055.0" class="axis" text-anchor="middle">Published income brackets (Cr$ 1.000)</text>
+<text class="axis" transform="translate(48,445.0) rotate(-90)" text-anchor="middle">Estimated taxpayers</text>
+<text x="50.0" y="1162.0" class="note">Endnote [9] is listed in the PDF endnotes and manifest.</text>
+</svg>

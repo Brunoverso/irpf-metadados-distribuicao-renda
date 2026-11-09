@@ -172,20 +172,20 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
 <text x="137.0" y="160.0" class="tick" text-anchor="end">0.750</text>
 <rect x="155" y="150" width="1545" height="720" class="frame"/>
 <path d="M 184.4,227.1 L 199.1,232.4" fill="none" stroke="#2f6f9f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 272.7,624.7 L 287.4,621.2 L 302.1,590.3 L 316.9,641.9 L 331.6,569.9 L 346.3,633.1 L 361.0,611.4 L 375.7,571.6 L 390.4,460.7 L 405.1,382.7 L 419.9,402.8" fill="none" stroke="#2f6f9f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="184.4" cy="227.1" r="8.0" fill="#2f6f9f"><title>1927 Distrito Federal: grouped Gini = 0.701825; Net income</title></circle>
-<circle cx="199.1" cy="232.4" r="8.0" fill="#2f6f9f"><title>1928 Distrito Federal: grouped Gini = 0.698469; Net income</title></circle>
-<circle cx="272.7" cy="624.7" r="8.0" fill="#2f6f9f"><title>1933 Distrito Federal: grouped Gini = 0.453306; Net income total</title></circle>
-<circle cx="287.4" cy="621.2" r="8.0" fill="#2f6f9f"><title>1934 Distrito Federal: grouped Gini = 0.455509; Net income total</title></circle>
-<circle cx="302.1" cy="590.3" r="8.0" fill="#2f6f9f"><title>1935 Distrito Federal: grouped Gini = 0.474842; Net income total</title></circle>
-<circle cx="316.9" cy="641.9" r="8.0" fill="#2f6f9f"><title>1936 Distrito Federal: grouped Gini = 0.442584; Net income total</title></circle>
-<circle cx="331.6" cy="569.9" r="8.0" fill="#2f6f9f"><title>1937 Distrito Federal: grouped Gini = 0.487567; Net income total</title></circle>
-<circle cx="346.3" cy="633.1" r="8.0" fill="#2f6f9f"><title>1938 Distrito Federal: grouped Gini = 0.448078; Net income total</title></circle>
-<circle cx="361.0" cy="611.4" r="8.0" fill="#2f6f9f"><title>1939 Distrito Federal: grouped Gini = 0.461641; Net income total</title></circle>
-<circle cx="375.7" cy="571.6" r="8.0" fill="#2f6f9f"><title>1940 Distrito Federal: grouped Gini = 0.486486; Net income total</title></circle>
-<circle cx="390.4" cy="460.7" r="8.0" fill="#2f6f9f"><title>1941 Distrito Federal: grouped Gini = 0.555789; Net income total</title></circle>
-<circle cx="405.1" cy="382.7" r="8.0" fill="#2f6f9f"><title>1942 Distrito Federal: grouped Gini = 0.604572; Net income total</title></circle>
-<circle cx="419.9" cy="402.8" r="8.0" fill="#2f6f9f"><title>1943 Distrito Federal: grouped Gini = 0.592010; Net income total</title></circle>
+<path d="M 272.7,624.7 L 287.4,621.2 L 302.1,590.3 L 316.9,641.9 L 331.6,569.9 L 346.3,633.1 L 361.0,611.4 L 375.7,571.6 L 390.4,460.7 L 405.1,382.7 L 419.9,414.5" fill="none" stroke="#2f6f9f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="184.4" cy="227.1" r="8.0" fill="#2f6f9f"><title>1927 Brazil (geographically extrapolated): grouped Gini = 0.701825; Estimated net income total</title></circle>
+<circle cx="199.1" cy="232.4" r="8.0" fill="#2f6f9f"><title>1928 Brazil (geographically extrapolated): grouped Gini = 0.698469; Estimated net income total</title></circle>
+<circle cx="272.7" cy="624.7" r="8.0" fill="#2f6f9f"><title>1933 Brazil (geographically extrapolated): grouped Gini = 0.453306; Estimated net income total</title></circle>
+<circle cx="287.4" cy="621.2" r="8.0" fill="#2f6f9f"><title>1934 Brazil (geographically extrapolated): grouped Gini = 0.455509; Estimated net income total</title></circle>
+<circle cx="302.1" cy="590.3" r="8.0" fill="#2f6f9f"><title>1935 Brazil (geographically extrapolated): grouped Gini = 0.474842; Estimated net income total</title></circle>
+<circle cx="316.9" cy="641.9" r="8.0" fill="#2f6f9f"><title>1936 Brazil (geographically extrapolated): grouped Gini = 0.442584; Estimated net income total</title></circle>
+<circle cx="331.6" cy="569.9" r="8.0" fill="#2f6f9f"><title>1937 Brazil (geographically extrapolated): grouped Gini = 0.487567; Estimated net income total</title></circle>
+<circle cx="346.3" cy="633.1" r="8.0" fill="#2f6f9f"><title>1938 Brazil (geographically extrapolated): grouped Gini = 0.448078; Estimated net income total</title></circle>
+<circle cx="361.0" cy="611.4" r="8.0" fill="#2f6f9f"><title>1939 Brazil (geographically extrapolated): grouped Gini = 0.461641; Estimated net income total</title></circle>
+<circle cx="375.7" cy="571.6" r="8.0" fill="#2f6f9f"><title>1940 Brazil (geographically extrapolated): grouped Gini = 0.486486; Estimated net income total</title></circle>
+<circle cx="390.4" cy="460.7" r="8.0" fill="#2f6f9f"><title>1941 Brazil (geographically extrapolated): grouped Gini = 0.555789; Estimated net income total</title></circle>
+<circle cx="405.1" cy="382.7" r="8.0" fill="#2f6f9f"><title>1942 Brazil (geographically extrapolated): grouped Gini = 0.604572; Estimated net income total</title></circle>
+<circle cx="419.9" cy="414.5" r="8.0" fill="#2f6f9f"><title>1943 Brazil (geographically extrapolated): grouped Gini = 0.584686; Estimated net income total</title></circle>
 <path d="M 464.0,574.6 L 478.7,601.7 L 493.4,613.1 L 508.1,627.4 L 522.9,603.7 L 537.6,584.9 L 552.3,603.6 L 567.0,563.5 L 581.7,603.6 L 596.4,621.9 L 611.1,678.7 L 625.9,679.8 L 640.6,712.0 L 655.3,710.2 L 670.0,789.2" fill="none" stroke="#2f6f9f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 714.1,798.5 L 728.9,688.8 L 743.6,576.0" fill="none" stroke="#2f6f9f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 773.0,540.0 L 787.7,334.7 L 802.4,346.8 L 817.1,372.0 L 831.9,303.9 L 846.6,304.9" fill="none" stroke="#2f6f9f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>

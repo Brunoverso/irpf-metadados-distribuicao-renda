@@ -706,6 +706,12 @@ def infer_multiplier(field: str, row: dict[str, str]) -> Decimal | None:
     if field in {"renda_liquida_media", "renda_media_tributavel_rs_torres_calculada"}:
         return Decimal("1")
 
+    if field in {"estimated_brazil_net_income_total", "published_net_income_total"}:
+        return unit_multiplier_from_unit_text(
+            clean(row.get("unidade_monetaria_agregados"))
+            or clean(row.get("aggregate_unit"))
+        )
+
     return None
 
 

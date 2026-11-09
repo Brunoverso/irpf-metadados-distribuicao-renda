@@ -14,7 +14,7 @@
 </style>
 <rect x="0" y="0" width="2400" height="1600" fill="#ffffff"/>
 <text x="70.0" y="70.0" class="title">IRPF inequality indices - compatible net-income series</text>
-<text x="70.0" y="118.0" class="subtitle">Grouped estimates from published brackets; interpolation-based estimates are retained in the CSV.</text>
+<text x="70.0" y="118.0" class="subtitle">Grouped estimates from source-published or geographically extrapolated brackets; interpolation-based estimates are retained in the CSV.</text>
 <text x="78.0" y="221.0" class="panel-title">Gini coefficient [1]</text>
 <line x1="158.0" y1="248.0" x2="158.0" y2="742.0" class="grid-major"/>
 <text x="156.0" y="770.0" class="tick" text-anchor="end" transform="rotate(-55 156.0 770.0)">1925</text>
@@ -174,7 +174,7 @@
 <line x1="158.0" y1="330.3" x2="779.0" y2="330.3" class="grid-minor"/>
 <line x1="158.0" y1="275.4" x2="779.0" y2="275.4" class="grid-minor"/>
 <rect x="158.0" y="248.0" width="621.0" height="494.0" class="frame"/>
-<path d="M 282.2,539.3 L 288.1,557.9 L 294.0,565.7 L 299.9,575.5 L 305.9,559.3 L 311.8,546.4 L 317.7,559.2 L 323.6,531.7 L 329.5,559.2 L 335.4,571.7 L 341.3,610.7 L 347.3,611.5 L 353.2,633.6 L 359.1,632.4 L 365.0,686.6" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 282.2,539.3 L 288.1,557.9 L 294.0,565.7 L 299.9,575.5 L 305.9,559.3 L 311.8,546.4 L 317.7,559.2 L 323.6,531.7 L 329.5,559.2 L 335.4,571.7 L 341.3,610.7 L 347.3,611.5 L 353.2,633.6 L 359.1,632.4 L 365.0,686.6 L 365.0,686.6" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 382.7,692.9 L 388.7,617.7 L 394.6,540.3" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 406.4,515.6 L 412.3,374.7 L 418.2,383.0 L 424.1,400.3 L 430.1,353.6 L 436.0,354.3" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 447.8,285.7 L 453.7,492.2 L 459.6,506.5 L 465.5,510.2" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -192,6 +192,7 @@
 <circle cx="347.3" cy="611.5" r="4.5" fill="#2f6f9f"><title>1957 | Brazil | Declared net income | gini = 0.418871</title></circle>
 <circle cx="353.2" cy="633.6" r="4.5" fill="#2f6f9f"><title>1958 | Brazil | Declared net income | gini = 0.398763</title></circle>
 <circle cx="359.1" cy="632.4" r="4.5" fill="#2f6f9f"><title>1959 | Brazil | Declared net income | gini = 0.399874</title></circle>
+<circle cx="365.0" cy="686.6" r="4.5" fill="#2f6f9f"><title>1960 | Brazil | Declared net income | gini = 0.350475</title></circle>
 <circle cx="365.0" cy="686.6" r="4.5" fill="#2f6f9f"><title>1960 | Brazil | Net income | gini = 0.350475</title></circle>
 <circle cx="382.7" cy="692.9" r="4.5" fill="#2f6f9f"><title>1963 | Brazil | Net income | gini = 0.344689</title></circle>
 <circle cx="388.7" cy="617.7" r="4.5" fill="#2f6f9f"><title>1964 | Brazil | Net income | gini = 0.413228</title></circle>
@@ -206,21 +207,21 @@
 <circle cx="453.7" cy="492.2" r="4.5" fill="#2f6f9f"><title>1975 | Brazil | Net income | gini = 0.527516</title></circle>
 <circle cx="459.6" cy="506.5" r="4.5" fill="#2f6f9f"><title>1976 | Brazil | Net income | gini = 0.514480</title></circle>
 <circle cx="465.5" cy="510.2" r="4.5" fill="#2f6f9f"><title>1977 | Brazil | Net income | gini = 0.511142</title></circle>
-<path d="M 169.8,300.9 L 175.7,304.6" fill="none" stroke="#bf5928" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 10"/>
-<path d="M 205.3,573.7 L 211.2,571.3 L 217.1,550.1 L 223.1,585.5 L 229.0,536.1 L 234.9,579.4 L 240.8,564.6 L 246.7,537.3 L 252.6,461.2 L 258.5,407.6 L 264.5,421.4" fill="none" stroke="#bf5928" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 10"/>
-<rect x="165.3" y="296.4" width="9.0" height="9.0" fill="#bf5928"><title>1927 | Distrito Federal | Net income | gini = 0.701825</title></rect>
-<rect x="171.2" y="300.1" width="9.0" height="9.0" fill="#bf5928"><title>1928 | Distrito Federal | Net income | gini = 0.698469</title></rect>
-<rect x="200.8" y="569.2" width="9.0" height="9.0" fill="#bf5928"><title>1933 | Distrito Federal | Net income total | gini = 0.453306</title></rect>
-<rect x="206.7" y="566.8" width="9.0" height="9.0" fill="#bf5928"><title>1934 | Distrito Federal | Net income total | gini = 0.455509</title></rect>
-<rect x="212.6" y="545.6" width="9.0" height="9.0" fill="#bf5928"><title>1935 | Distrito Federal | Net income total | gini = 0.474842</title></rect>
-<rect x="218.6" y="581.0" width="9.0" height="9.0" fill="#bf5928"><title>1936 | Distrito Federal | Net income total | gini = 0.442584</title></rect>
-<rect x="224.5" y="531.6" width="9.0" height="9.0" fill="#bf5928"><title>1937 | Distrito Federal | Net income total | gini = 0.487567</title></rect>
-<rect x="230.4" y="574.9" width="9.0" height="9.0" fill="#bf5928"><title>1938 | Distrito Federal | Net income total | gini = 0.448078</title></rect>
-<rect x="236.3" y="560.1" width="9.0" height="9.0" fill="#bf5928"><title>1939 | Distrito Federal | Net income total | gini = 0.461641</title></rect>
-<rect x="242.2" y="532.8" width="9.0" height="9.0" fill="#bf5928"><title>1940 | Distrito Federal | Net income total | gini = 0.486486</title></rect>
-<rect x="248.1" y="456.7" width="9.0" height="9.0" fill="#bf5928"><title>1941 | Distrito Federal | Net income total | gini = 0.555789</title></rect>
-<rect x="254.0" y="403.1" width="9.0" height="9.0" fill="#bf5928"><title>1942 | Distrito Federal | Net income total | gini = 0.604572</title></rect>
-<rect x="260.0" y="416.9" width="9.0" height="9.0" fill="#bf5928"><title>1943 | Distrito Federal | Net income total | gini = 0.592010</title></rect>
+<path d="M 169.8,300.9 L 175.7,304.6" fill="none" stroke="#6b5c9e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 7"/>
+<path d="M 205.3,573.7 L 211.2,571.3 L 217.1,550.1 L 223.1,585.5 L 229.0,536.1 L 234.9,579.4 L 240.8,564.6 L 246.7,537.3 L 252.6,461.2 L 258.5,407.6 L 264.5,429.5" fill="none" stroke="#6b5c9e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 7"/>
+<polygon points="169.8,296.4 174.3,305.4 165.3,305.4" fill="#6b5c9e"><title>1927 | Brazil (geographically extrapolated) | Estimated net income total | gini = 0.701825</title></polygon>
+<polygon points="175.7,300.1 180.2,309.1 171.2,309.1" fill="#6b5c9e"><title>1928 | Brazil (geographically extrapolated) | Estimated net income total | gini = 0.698469</title></polygon>
+<polygon points="205.3,569.2 209.8,578.2 200.8,578.2" fill="#6b5c9e"><title>1933 | Brazil (geographically extrapolated) | Estimated net income total | gini = 0.453306</title></polygon>
+<polygon points="211.2,566.8 215.7,575.8 206.7,575.8" fill="#6b5c9e"><title>1934 | Brazil (geographically extrapolated) | Estimated net income total | gini = 0.455509</title></polygon>
+<polygon points="217.1,545.6 221.6,554.6 212.6,554.6" fill="#6b5c9e"><title>1935 | Brazil (geographically extrapolated) | Estimated net income total | gini = 0.474842</title></polygon>
+<polygon points="223.1,581.0 227.6,590.0 218.6,590.0" fill="#6b5c9e"><title>1936 | Brazil (geographically extrapolated) | Estimated net income total | gini = 0.442584</title></polygon>
+<polygon points="229.0,531.6 233.5,540.6 224.5,540.6" fill="#6b5c9e"><title>1937 | Brazil (geographically extrapolated) | Estimated net income total | gini = 0.487567</title></polygon>
+<polygon points="234.9,574.9 239.4,583.9 230.4,583.9" fill="#6b5c9e"><title>1938 | Brazil (geographically extrapolated) | Estimated net income total | gini = 0.448078</title></polygon>
+<polygon points="240.8,560.1 245.3,569.1 236.3,569.1" fill="#6b5c9e"><title>1939 | Brazil (geographically extrapolated) | Estimated net income total | gini = 0.461641</title></polygon>
+<polygon points="246.7,532.8 251.2,541.8 242.2,541.8" fill="#6b5c9e"><title>1940 | Brazil (geographically extrapolated) | Estimated net income total | gini = 0.486486</title></polygon>
+<polygon points="252.6,456.7 257.1,465.7 248.1,465.7" fill="#6b5c9e"><title>1941 | Brazil (geographically extrapolated) | Estimated net income total | gini = 0.555789</title></polygon>
+<polygon points="258.5,403.1 263.0,412.1 254.0,412.1" fill="#6b5c9e"><title>1942 | Brazil (geographically extrapolated) | Estimated net income total | gini = 0.604572</title></polygon>
+<polygon points="264.5,425.0 269.0,434.0 260.0,434.0" fill="#6b5c9e"><title>1943 | Brazil (geographically extrapolated) | Estimated net income total | gini = 0.584686</title></polygon>
 <polygon points="400.5,539.2 405.0,543.7 400.5,548.2 396.0,543.7" fill="#397f47"><title>1966 | Guanabara | Net income | gini = 0.480645</title></polygon>
 <text x="468.5" y="816.0" class="axis" text-anchor="middle">Calendar year</text>
 <text x="849.0" y="221.0" class="panel-title">Zanardi asymmetry index [2]</text>
@@ -373,7 +374,7 @@
 <line x1="929.0" y1="371.5" x2="1550.0" y2="371.5" class="grid-minor"/>
 <line x1="929.0" y1="289.2" x2="1550.0" y2="289.2" class="grid-minor"/>
 <rect x="929.0" y="248.0" width="621.0" height="494.0" class="frame"/>
-<path d="M 1053.2,365.6 L 1059.1,360.6 L 1065.0,361.0 L 1070.9,348.2 L 1076.9,376.6 L 1082.8,397.3 L 1088.7,387.0 L 1094.6,387.9 L 1100.5,428.8 L 1106.4,416.9 L 1112.3,387.5 L 1118.3,422.1 L 1124.2,374.7 L 1130.1,404.0 L 1136.0,371.1" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1053.2,365.6 L 1059.1,360.6 L 1065.0,361.0 L 1070.9,348.2 L 1076.9,376.6 L 1082.8,397.3 L 1088.7,387.0 L 1094.6,387.9 L 1100.5,428.8 L 1106.4,416.9 L 1112.3,387.5 L 1118.3,422.1 L 1124.2,374.7 L 1130.1,404.0 L 1136.0,371.1 L 1136.0,371.1" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 1153.7,397.4 L 1159.7,536.2 L 1165.6,599.8" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 1177.4,663.6 L 1183.3,539.1 L 1189.2,447.8 L 1195.1,416.5 L 1201.1,436.5 L 1207.0,421.1" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 1218.8,471.6 L 1224.7,451.4 L 1230.6,437.2 L 1236.5,431.3" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -391,6 +392,7 @@
 <circle cx="1118.3" cy="422.1" r="4.5" fill="#2f6f9f"><title>1957 | Brazil | Declared net income | zanardi = 0.188588</title></circle>
 <circle cx="1124.2" cy="374.7" r="4.5" fill="#2f6f9f"><title>1958 | Brazil | Declared net income | zanardi = 0.246088</title></circle>
 <circle cx="1130.1" cy="404.0" r="4.5" fill="#2f6f9f"><title>1959 | Brazil | Declared net income | zanardi = 0.210584</title></circle>
+<circle cx="1136.0" cy="371.1" r="4.5" fill="#2f6f9f"><title>1960 | Brazil | Declared net income | zanardi = 0.250498</title></circle>
 <circle cx="1136.0" cy="371.1" r="4.5" fill="#2f6f9f"><title>1960 | Brazil | Net income | zanardi = 0.250498</title></circle>
 <circle cx="1153.7" cy="397.4" r="4.5" fill="#2f6f9f"><title>1963 | Brazil | Net income | zanardi = 0.218495</title></circle>
 <circle cx="1159.7" cy="536.2" r="4.5" fill="#2f6f9f"><title>1964 | Brazil | Net income | zanardi = 0.049948</title></circle>
@@ -405,21 +407,21 @@
 <circle cx="1224.7" cy="451.4" r="4.5" fill="#2f6f9f"><title>1975 | Brazil | Net income | zanardi = 0.152909</title></circle>
 <circle cx="1230.6" cy="437.2" r="4.5" fill="#2f6f9f"><title>1976 | Brazil | Net income | zanardi = 0.170224</title></circle>
 <circle cx="1236.5" cy="431.3" r="4.5" fill="#2f6f9f"><title>1977 | Brazil | Net income | zanardi = 0.177383</title></circle>
-<path d="M 940.8,577.3 L 946.7,567.6" fill="none" stroke="#bf5928" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 10"/>
-<path d="M 976.3,330.7 L 982.2,366.4 L 988.1,374.4 L 994.1,382.9 L 1000.0,376.4 L 1005.9,350.5 L 1011.8,355.0 L 1017.7,352.9 L 1023.6,384.5 L 1029.5,420.1 L 1035.5,419.7" fill="none" stroke="#bf5928" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 10"/>
-<rect x="936.3" y="572.8" width="9.0" height="9.0" fill="#bf5928"><title>1927 | Distrito Federal | Net income | zanardi = 0.000000</title></rect>
-<rect x="942.2" y="563.1" width="9.0" height="9.0" fill="#bf5928"><title>1928 | Distrito Federal | Net income | zanardi = 0.011818</title></rect>
-<rect x="971.8" y="326.2" width="9.0" height="9.0" fill="#bf5928"><title>1933 | Distrito Federal | Net income total | zanardi = 0.299557</title></rect>
-<rect x="977.7" y="361.9" width="9.0" height="9.0" fill="#bf5928"><title>1934 | Distrito Federal | Net income total | zanardi = 0.256238</title></rect>
-<rect x="983.6" y="369.9" width="9.0" height="9.0" fill="#bf5928"><title>1935 | Distrito Federal | Net income total | zanardi = 0.246525</title></rect>
-<rect x="989.6" y="378.4" width="9.0" height="9.0" fill="#bf5928"><title>1936 | Distrito Federal | Net income total | zanardi = 0.236183</title></rect>
-<rect x="995.5" y="371.9" width="9.0" height="9.0" fill="#bf5928"><title>1937 | Distrito Federal | Net income total | zanardi = 0.244012</title></rect>
-<rect x="1001.4" y="346.0" width="9.0" height="9.0" fill="#bf5928"><title>1938 | Distrito Federal | Net income total | zanardi = 0.275554</title></rect>
-<rect x="1007.3" y="350.5" width="9.0" height="9.0" fill="#bf5928"><title>1939 | Distrito Federal | Net income total | zanardi = 0.270033</title></rect>
-<rect x="1013.2" y="348.4" width="9.0" height="9.0" fill="#bf5928"><title>1940 | Distrito Federal | Net income total | zanardi = 0.272588</title></rect>
-<rect x="1019.1" y="380.0" width="9.0" height="9.0" fill="#bf5928"><title>1941 | Distrito Federal | Net income total | zanardi = 0.234226</title></rect>
-<rect x="1025.0" y="415.6" width="9.0" height="9.0" fill="#bf5928"><title>1942 | Distrito Federal | Net income total | zanardi = 0.190948</title></rect>
-<rect x="1031.0" y="415.2" width="9.0" height="9.0" fill="#bf5928"><title>1943 | Distrito Federal | Net income total | zanardi = 0.191397</title></rect>
+<path d="M 940.8,577.3 L 946.7,567.6" fill="none" stroke="#6b5c9e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 7"/>
+<path d="M 976.3,330.7 L 982.2,366.4 L 988.1,374.4 L 994.1,382.9 L 1000.0,376.4 L 1005.9,350.5 L 1011.8,355.0 L 1017.7,352.9 L 1023.6,384.5 L 1029.5,420.1 L 1035.5,425.3" fill="none" stroke="#6b5c9e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 7"/>
+<polygon points="940.8,572.8 945.3,581.8 936.3,581.8" fill="#6b5c9e"><title>1927 | Brazil (geographically extrapolated) | Estimated net income total | zanardi = 0.000000</title></polygon>
+<polygon points="946.7,563.1 951.2,572.1 942.2,572.1" fill="#6b5c9e"><title>1928 | Brazil (geographically extrapolated) | Estimated net income total | zanardi = 0.011818</title></polygon>
+<polygon points="976.3,326.2 980.8,335.2 971.8,335.2" fill="#6b5c9e"><title>1933 | Brazil (geographically extrapolated) | Estimated net income total | zanardi = 0.299557</title></polygon>
+<polygon points="982.2,361.9 986.7,370.9 977.7,370.9" fill="#6b5c9e"><title>1934 | Brazil (geographically extrapolated) | Estimated net income total | zanardi = 0.256238</title></polygon>
+<polygon points="988.1,369.9 992.6,378.9 983.6,378.9" fill="#6b5c9e"><title>1935 | Brazil (geographically extrapolated) | Estimated net income total | zanardi = 0.246525</title></polygon>
+<polygon points="994.1,378.4 998.6,387.4 989.6,387.4" fill="#6b5c9e"><title>1936 | Brazil (geographically extrapolated) | Estimated net income total | zanardi = 0.236183</title></polygon>
+<polygon points="1000.0,371.9 1004.5,380.9 995.5,380.9" fill="#6b5c9e"><title>1937 | Brazil (geographically extrapolated) | Estimated net income total | zanardi = 0.244012</title></polygon>
+<polygon points="1005.9,346.0 1010.4,355.0 1001.4,355.0" fill="#6b5c9e"><title>1938 | Brazil (geographically extrapolated) | Estimated net income total | zanardi = 0.275554</title></polygon>
+<polygon points="1011.8,350.5 1016.3,359.5 1007.3,359.5" fill="#6b5c9e"><title>1939 | Brazil (geographically extrapolated) | Estimated net income total | zanardi = 0.270033</title></polygon>
+<polygon points="1017.7,348.4 1022.2,357.4 1013.2,357.4" fill="#6b5c9e"><title>1940 | Brazil (geographically extrapolated) | Estimated net income total | zanardi = 0.272588</title></polygon>
+<polygon points="1023.6,380.0 1028.1,389.0 1019.1,389.0" fill="#6b5c9e"><title>1941 | Brazil (geographically extrapolated) | Estimated net income total | zanardi = 0.234226</title></polygon>
+<polygon points="1029.5,415.6 1034.0,424.6 1025.0,424.6" fill="#6b5c9e"><title>1942 | Brazil (geographically extrapolated) | Estimated net income total | zanardi = 0.190948</title></polygon>
+<polygon points="1035.5,420.8 1040.0,429.8 1031.0,429.8" fill="#6b5c9e"><title>1943 | Brazil (geographically extrapolated) | Estimated net income total | zanardi = 0.184668</title></polygon>
 <polygon points="1171.5,602.4 1176.0,606.9 1171.5,611.4 1167.0,606.9" fill="#397f47"><title>1966 | Guanabara | Net income | zanardi = -0.035855</title></polygon>
 <text x="1239.5" y="816.0" class="axis" text-anchor="middle">Calendar year</text>
 <text x="1620.0" y="221.0" class="panel-title">Kolkata index k [3]</text>
@@ -575,7 +577,7 @@
 <line x1="1700.0" y1="353.9" x2="2321.0" y2="353.9" class="grid-minor"/>
 <line x1="1700.0" y1="283.3" x2="2321.0" y2="283.3" class="grid-minor"/>
 <rect x="1700.0" y="248.0" width="621.0" height="494.0" class="frame"/>
-<path d="M 1824.2,554.4 L 1830.1,564.4 L 1836.0,566.2 L 1841.9,571.5 L 1847.9,564.9 L 1853.8,550.2 L 1859.7,562.0 L 1865.6,547.1 L 1871.5,567.9 L 1877.4,573.3 L 1883.3,596.4 L 1889.3,598.5 L 1895.2,608.6 L 1901.1,608.1 L 1907.0,635.1" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1824.2,554.4 L 1830.1,564.4 L 1836.0,566.2 L 1841.9,571.5 L 1847.9,564.9 L 1853.8,550.2 L 1859.7,562.0 L 1865.6,547.1 L 1871.5,567.9 L 1877.4,573.3 L 1883.3,596.4 L 1889.3,598.5 L 1895.2,608.6 L 1901.1,608.1 L 1907.0,635.1 L 1907.0,635.1" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 1924.7,635.9 L 1930.7,599.8 L 1936.6,562.5" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 1948.4,563.3 L 1954.3,449.5 L 1960.2,433.0 L 1966.1,435.2 L 1972.1,404.5 L 1978.0,401.6" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 1989.8,356.8 L 1995.7,519.3 L 2001.6,524.5 L 2007.5,527.9" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -593,6 +595,7 @@
 <circle cx="1889.3" cy="598.5" r="4.5" fill="#2f6f9f"><title>1957 | Brazil | Declared net income | kolkata = 0.651678</title></circle>
 <circle cx="1895.2" cy="608.6" r="4.5" fill="#2f6f9f"><title>1958 | Brazil | Declared net income | kolkata = 0.644482</title></circle>
 <circle cx="1901.1" cy="608.1" r="4.5" fill="#2f6f9f"><title>1959 | Brazil | Declared net income | kolkata = 0.644900</title></circle>
+<circle cx="1907.0" cy="635.1" r="4.5" fill="#2f6f9f"><title>1960 | Brazil | Declared net income | kolkata = 0.625714</title></circle>
 <circle cx="1907.0" cy="635.1" r="4.5" fill="#2f6f9f"><title>1960 | Brazil | Net income | kolkata = 0.625714</title></circle>
 <circle cx="1924.7" cy="635.9" r="4.5" fill="#2f6f9f"><title>1963 | Brazil | Net income | kolkata = 0.625201</title></circle>
 <circle cx="1930.7" cy="599.8" r="4.5" fill="#2f6f9f"><title>1964 | Brazil | Net income | kolkata = 0.650757</title></circle>
@@ -607,21 +610,21 @@
 <circle cx="1995.7" cy="519.3" r="4.5" fill="#2f6f9f"><title>1975 | Brazil | Net income | kolkata = 0.707756</title></circle>
 <circle cx="2001.6" cy="524.5" r="4.5" fill="#2f6f9f"><title>1976 | Brazil | Net income | kolkata = 0.704133</title></circle>
 <circle cx="2007.5" cy="527.9" r="4.5" fill="#2f6f9f"><title>1977 | Brazil | Net income | kolkata = 0.701667</title></circle>
-<path d="M 1711.8,455.6 L 1717.7,457.5" fill="none" stroke="#bf5928" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 10"/>
-<path d="M 1747.3,572.9 L 1753.2,569.0 L 1759.1,555.8 L 1765.1,574.5 L 1771.0,550.4 L 1776.9,573.4 L 1782.8,565.4 L 1788.7,554.5 L 1794.6,522.2 L 1800.5,491.7 L 1806.5,498.5" fill="none" stroke="#bf5928" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 10"/>
-<rect x="1707.3" y="451.1" width="9.0" height="9.0" fill="#bf5928"><title>1927 | Distrito Federal | Net income | kolkata = 0.752947</title></rect>
-<rect x="1713.2" y="453.0" width="9.0" height="9.0" fill="#bf5928"><title>1928 | Distrito Federal | Net income | kolkata = 0.751592</title></rect>
-<rect x="1742.8" y="568.4" width="9.0" height="9.0" fill="#bf5928"><title>1933 | Distrito Federal | Net income total | kolkata = 0.669780</title></rect>
-<rect x="1748.7" y="564.5" width="9.0" height="9.0" fill="#bf5928"><title>1934 | Distrito Federal | Net income total | kolkata = 0.672582</title></rect>
-<rect x="1754.6" y="551.3" width="9.0" height="9.0" fill="#bf5928"><title>1935 | Distrito Federal | Net income total | kolkata = 0.681906</title></rect>
-<rect x="1760.6" y="570.0" width="9.0" height="9.0" fill="#bf5928"><title>1936 | Distrito Federal | Net income total | kolkata = 0.668645</title></rect>
-<rect x="1766.5" y="545.9" width="9.0" height="9.0" fill="#bf5928"><title>1937 | Distrito Federal | Net income total | kolkata = 0.685765</title></rect>
-<rect x="1772.4" y="568.9" width="9.0" height="9.0" fill="#bf5928"><title>1938 | Distrito Federal | Net income total | kolkata = 0.669435</title></rect>
-<rect x="1778.3" y="560.9" width="9.0" height="9.0" fill="#bf5928"><title>1939 | Distrito Federal | Net income total | kolkata = 0.675138</title></rect>
-<rect x="1784.2" y="550.0" width="9.0" height="9.0" fill="#bf5928"><title>1940 | Distrito Federal | Net income total | kolkata = 0.682817</title></rect>
-<rect x="1790.1" y="517.7" width="9.0" height="9.0" fill="#bf5928"><title>1941 | Distrito Federal | Net income total | kolkata = 0.705714</title></rect>
-<rect x="1796.0" y="487.2" width="9.0" height="9.0" fill="#bf5928"><title>1942 | Distrito Federal | Net income total | kolkata = 0.727345</title></rect>
-<rect x="1802.0" y="494.0" width="9.0" height="9.0" fill="#bf5928"><title>1943 | Distrito Federal | Net income total | kolkata = 0.722498</title></rect>
+<path d="M 1711.8,455.6 L 1717.7,457.5" fill="none" stroke="#6b5c9e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 7"/>
+<path d="M 1747.3,572.9 L 1753.2,569.0 L 1759.1,555.8 L 1765.1,574.5 L 1771.0,550.4 L 1776.9,573.4 L 1782.8,565.4 L 1788.7,554.5 L 1794.6,522.2 L 1800.5,491.7 L 1806.5,500.4" fill="none" stroke="#6b5c9e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 7"/>
+<polygon points="1711.8,451.1 1716.3,460.1 1707.3,460.1" fill="#6b5c9e"><title>1927 | Brazil (geographically extrapolated) | Estimated net income total | kolkata = 0.752947</title></polygon>
+<polygon points="1717.7,453.0 1722.2,462.0 1713.2,462.0" fill="#6b5c9e"><title>1928 | Brazil (geographically extrapolated) | Estimated net income total | kolkata = 0.751592</title></polygon>
+<polygon points="1747.3,568.4 1751.8,577.4 1742.8,577.4" fill="#6b5c9e"><title>1933 | Brazil (geographically extrapolated) | Estimated net income total | kolkata = 0.669780</title></polygon>
+<polygon points="1753.2,564.5 1757.7,573.5 1748.7,573.5" fill="#6b5c9e"><title>1934 | Brazil (geographically extrapolated) | Estimated net income total | kolkata = 0.672582</title></polygon>
+<polygon points="1759.1,551.3 1763.6,560.3 1754.6,560.3" fill="#6b5c9e"><title>1935 | Brazil (geographically extrapolated) | Estimated net income total | kolkata = 0.681906</title></polygon>
+<polygon points="1765.1,570.0 1769.6,579.0 1760.6,579.0" fill="#6b5c9e"><title>1936 | Brazil (geographically extrapolated) | Estimated net income total | kolkata = 0.668645</title></polygon>
+<polygon points="1771.0,545.9 1775.5,554.9 1766.5,554.9" fill="#6b5c9e"><title>1937 | Brazil (geographically extrapolated) | Estimated net income total | kolkata = 0.685765</title></polygon>
+<polygon points="1776.9,568.9 1781.4,577.9 1772.4,577.9" fill="#6b5c9e"><title>1938 | Brazil (geographically extrapolated) | Estimated net income total | kolkata = 0.669435</title></polygon>
+<polygon points="1782.8,560.9 1787.3,569.9 1778.3,569.9" fill="#6b5c9e"><title>1939 | Brazil (geographically extrapolated) | Estimated net income total | kolkata = 0.675138</title></polygon>
+<polygon points="1788.7,550.0 1793.2,559.0 1784.2,559.0" fill="#6b5c9e"><title>1940 | Brazil (geographically extrapolated) | Estimated net income total | kolkata = 0.682817</title></polygon>
+<polygon points="1794.6,517.7 1799.1,526.7 1790.1,526.7" fill="#6b5c9e"><title>1941 | Brazil (geographically extrapolated) | Estimated net income total | kolkata = 0.705714</title></polygon>
+<polygon points="1800.5,487.2 1805.0,496.2 1796.0,496.2" fill="#6b5c9e"><title>1942 | Brazil (geographically extrapolated) | Estimated net income total | kolkata = 0.727345</title></polygon>
+<polygon points="1806.5,495.9 1811.0,504.9 1802.0,504.9" fill="#6b5c9e"><title>1943 | Brazil (geographically extrapolated) | Estimated net income total | kolkata = 0.721196</title></polygon>
 <polygon points="1942.5,571.4 1947.0,575.9 1942.5,580.4 1938.0,575.9" fill="#397f47"><title>1966 | Guanabara | Net income | kolkata = 0.667684</title></polygon>
 <text x="2010.5" y="816.0" class="axis" text-anchor="middle">Calendar year</text>
 <text x="78.0" y="913.0" class="panel-title">Pietra index P [4]</text>
@@ -786,7 +789,7 @@
 <line x1="158.0" y1="1014.1" x2="779.0" y2="1014.1" class="grid-minor"/>
 <line x1="158.0" y1="964.7" x2="779.0" y2="964.7" class="grid-minor"/>
 <rect x="158.0" y="940.0" width="621.0" height="494.0" class="frame"/>
-<path d="M 282.2,1261.3 L 288.1,1271.8 L 294.0,1276.8 L 299.9,1284.0 L 305.9,1273.4 L 311.8,1264.2 L 317.7,1274.5 L 323.6,1252.7 L 329.5,1281.1 L 335.4,1290.0 L 341.3,1318.8 L 347.3,1324.0 L 353.2,1337.6 L 359.1,1335.4 L 365.0,1376.7" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 282.2,1261.3 L 288.1,1271.8 L 294.0,1276.8 L 299.9,1284.0 L 305.9,1273.4 L 311.8,1264.2 L 317.7,1274.5 L 323.6,1252.7 L 329.5,1281.1 L 335.4,1290.0 L 341.3,1318.8 L 347.3,1324.0 L 353.2,1337.6 L 359.1,1335.4 L 365.0,1376.7 L 365.0,1376.7" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 382.7,1378.1 L 388.7,1333.0 L 394.6,1281.0" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 406.4,1276.4 L 412.3,1113.0 L 418.2,1093.8 L 424.1,1099.4 L 430.1,1055.5 L 436.0,1054.0" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 447.8,986.4 L 453.7,1218.0 L 459.6,1225.2 L 465.5,1229.7" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -804,6 +807,7 @@
 <circle cx="347.3" cy="1324.0" r="4.5" fill="#2f6f9f"><title>1957 | Brazil | Declared net income | pietra = 0.311331</title></circle>
 <circle cx="353.2" cy="1337.6" r="4.5" fill="#2f6f9f"><title>1958 | Brazil | Declared net income | pietra = 0.297573</title></circle>
 <circle cx="359.1" cy="1335.4" r="4.5" fill="#2f6f9f"><title>1959 | Brazil | Declared net income | pietra = 0.299779</title></circle>
+<circle cx="365.0" cy="1376.7" r="4.5" fill="#2f6f9f"><title>1960 | Brazil | Declared net income | pietra = 0.257956</title></circle>
 <circle cx="365.0" cy="1376.7" r="4.5" fill="#2f6f9f"><title>1960 | Brazil | Net income | pietra = 0.257956</title></circle>
 <circle cx="382.7" cy="1378.1" r="4.5" fill="#2f6f9f"><title>1963 | Brazil | Net income | pietra = 0.256616</title></circle>
 <circle cx="388.7" cy="1333.0" r="4.5" fill="#2f6f9f"><title>1964 | Brazil | Net income | pietra = 0.302221</title></circle>
@@ -818,21 +822,21 @@
 <circle cx="453.7" cy="1218.0" r="4.5" fill="#2f6f9f"><title>1975 | Brazil | Net income | pietra = 0.418641</title></circle>
 <circle cx="459.6" cy="1225.2" r="4.5" fill="#2f6f9f"><title>1976 | Brazil | Net income | pietra = 0.411363</title></circle>
 <circle cx="465.5" cy="1229.7" r="4.5" fill="#2f6f9f"><title>1977 | Brazil | Net income | pietra = 0.406774</title></circle>
-<path d="M 169.8,1117.5 L 175.7,1115.1" fill="none" stroke="#bf5928" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 10"/>
-<path d="M 205.3,1279.2 L 211.2,1284.2 L 217.1,1270.9 L 223.1,1294.0 L 229.0,1264.0 L 234.9,1292.4 L 240.8,1285.3 L 246.7,1270.2 L 252.6,1200.9 L 258.5,1156.5 L 264.5,1169.7" fill="none" stroke="#bf5928" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 10"/>
-<rect x="165.3" y="1113.0" width="9.0" height="9.0" fill="#bf5928"><title>1927 | Distrito Federal | Net income | pietra = 0.520378</title></rect>
-<rect x="171.2" y="1110.6" width="9.0" height="9.0" fill="#bf5928"><title>1928 | Distrito Federal | Net income | pietra = 0.522738</title></rect>
-<rect x="200.8" y="1274.7" width="9.0" height="9.0" fill="#bf5928"><title>1933 | Distrito Federal | Net income total | pietra = 0.356700</title></rect>
-<rect x="206.7" y="1279.7" width="9.0" height="9.0" fill="#bf5928"><title>1934 | Distrito Federal | Net income total | pietra = 0.351659</title></rect>
-<rect x="212.6" y="1266.4" width="9.0" height="9.0" fill="#bf5928"><title>1935 | Distrito Federal | Net income total | pietra = 0.365076</title></rect>
-<rect x="218.6" y="1289.5" width="9.0" height="9.0" fill="#bf5928"><title>1936 | Distrito Federal | Net income total | pietra = 0.341680</title></rect>
-<rect x="224.5" y="1259.5" width="9.0" height="9.0" fill="#bf5928"><title>1937 | Distrito Federal | Net income total | pietra = 0.372039</title></rect>
-<rect x="230.4" y="1287.9" width="9.0" height="9.0" fill="#bf5928"><title>1938 | Distrito Federal | Net income total | pietra = 0.343369</title></rect>
-<rect x="236.3" y="1280.8" width="9.0" height="9.0" fill="#bf5928"><title>1939 | Distrito Federal | Net income total | pietra = 0.350478</title></rect>
-<rect x="242.2" y="1265.7" width="9.0" height="9.0" fill="#bf5928"><title>1940 | Distrito Federal | Net income total | pietra = 0.365825</title></rect>
-<rect x="248.1" y="1196.4" width="9.0" height="9.0" fill="#bf5928"><title>1941 | Distrito Federal | Net income total | pietra = 0.435894</title></rect>
-<rect x="254.0" y="1152.0" width="9.0" height="9.0" fill="#bf5928"><title>1942 | Distrito Federal | Net income total | pietra = 0.480913</title></rect>
-<rect x="260.0" y="1165.2" width="9.0" height="9.0" fill="#bf5928"><title>1943 | Distrito Federal | Net income total | pietra = 0.467497</title></rect>
+<path d="M 169.8,1117.5 L 175.7,1115.1" fill="none" stroke="#6b5c9e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 7"/>
+<path d="M 205.3,1279.2 L 211.2,1284.2 L 217.1,1270.9 L 223.1,1294.0 L 229.0,1264.0 L 234.9,1292.4 L 240.8,1285.3 L 246.7,1270.2 L 252.6,1200.9 L 258.5,1156.5 L 264.5,1180.0" fill="none" stroke="#6b5c9e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 7"/>
+<polygon points="169.8,1113.0 174.3,1122.0 165.3,1122.0" fill="#6b5c9e"><title>1927 | Brazil (geographically extrapolated) | Estimated net income total | pietra = 0.520378</title></polygon>
+<polygon points="175.7,1110.6 180.2,1119.6 171.2,1119.6" fill="#6b5c9e"><title>1928 | Brazil (geographically extrapolated) | Estimated net income total | pietra = 0.522738</title></polygon>
+<polygon points="205.3,1274.7 209.8,1283.7 200.8,1283.7" fill="#6b5c9e"><title>1933 | Brazil (geographically extrapolated) | Estimated net income total | pietra = 0.356700</title></polygon>
+<polygon points="211.2,1279.7 215.7,1288.7 206.7,1288.7" fill="#6b5c9e"><title>1934 | Brazil (geographically extrapolated) | Estimated net income total | pietra = 0.351659</title></polygon>
+<polygon points="217.1,1266.4 221.6,1275.4 212.6,1275.4" fill="#6b5c9e"><title>1935 | Brazil (geographically extrapolated) | Estimated net income total | pietra = 0.365076</title></polygon>
+<polygon points="223.1,1289.5 227.6,1298.5 218.6,1298.5" fill="#6b5c9e"><title>1936 | Brazil (geographically extrapolated) | Estimated net income total | pietra = 0.341680</title></polygon>
+<polygon points="229.0,1259.5 233.5,1268.5 224.5,1268.5" fill="#6b5c9e"><title>1937 | Brazil (geographically extrapolated) | Estimated net income total | pietra = 0.372039</title></polygon>
+<polygon points="234.9,1287.9 239.4,1296.9 230.4,1296.9" fill="#6b5c9e"><title>1938 | Brazil (geographically extrapolated) | Estimated net income total | pietra = 0.343369</title></polygon>
+<polygon points="240.8,1280.8 245.3,1289.8 236.3,1289.8" fill="#6b5c9e"><title>1939 | Brazil (geographically extrapolated) | Estimated net income total | pietra = 0.350478</title></polygon>
+<polygon points="246.7,1265.7 251.2,1274.7 242.2,1274.7" fill="#6b5c9e"><title>1940 | Brazil (geographically extrapolated) | Estimated net income total | pietra = 0.365825</title></polygon>
+<polygon points="252.6,1196.4 257.1,1205.4 248.1,1205.4" fill="#6b5c9e"><title>1941 | Brazil (geographically extrapolated) | Estimated net income total | pietra = 0.435894</title></polygon>
+<polygon points="258.5,1152.0 263.0,1161.0 254.0,1161.0" fill="#6b5c9e"><title>1942 | Brazil (geographically extrapolated) | Estimated net income total | pietra = 0.480913</title></polygon>
+<polygon points="264.5,1175.5 269.0,1184.5 260.0,1184.5" fill="#6b5c9e"><title>1943 | Brazil (geographically extrapolated) | Estimated net income total | pietra = 0.457041</title></polygon>
 <polygon points="400.5,1293.4 405.0,1297.9 400.5,1302.4 396.0,1297.9" fill="#397f47"><title>1966 | Guanabara | Net income | pietra = 0.337782</title></polygon>
 <text x="468.5" y="1508.0" class="axis" text-anchor="middle">Calendar year</text>
 <text x="849.0" y="913.0" class="panel-title">Area B under the Lorenz curve [5]</text>
@@ -994,7 +998,7 @@
 <line x1="929.0" y1="1022.3" x2="1550.0" y2="1022.3" class="grid-minor"/>
 <line x1="929.0" y1="967.4" x2="1550.0" y2="967.4" class="grid-minor"/>
 <rect x="929.0" y="940.0" width="621.0" height="494.0" class="frame"/>
-<path d="M 1053.2,1142.7 L 1059.1,1124.1 L 1065.0,1116.3 L 1070.9,1106.5 L 1076.9,1122.7 L 1082.8,1135.6 L 1088.7,1122.8 L 1094.6,1150.3 L 1100.5,1122.8 L 1106.4,1110.3 L 1112.3,1071.3 L 1118.3,1070.5 L 1124.2,1048.4 L 1130.1,1049.6 L 1136.0,995.4" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1053.2,1142.7 L 1059.1,1124.1 L 1065.0,1116.3 L 1070.9,1106.5 L 1076.9,1122.7 L 1082.8,1135.6 L 1088.7,1122.8 L 1094.6,1150.3 L 1100.5,1122.8 L 1106.4,1110.3 L 1112.3,1071.3 L 1118.3,1070.5 L 1124.2,1048.4 L 1130.1,1049.6 L 1136.0,995.4 L 1136.0,995.4" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 1153.7,989.1 L 1159.7,1064.3 L 1165.6,1141.7" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 1177.4,1166.4 L 1183.3,1307.3 L 1189.2,1299.0 L 1195.1,1281.7 L 1201.1,1328.4 L 1207.0,1327.7" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 1218.8,1396.3 L 1224.7,1189.8 L 1230.6,1175.5 L 1236.5,1171.8" fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -1012,6 +1016,7 @@
 <circle cx="1118.3" cy="1070.5" r="4.5" fill="#2f6f9f"><title>1957 | Brazil | Declared net income | area_b = 0.290564</title></circle>
 <circle cx="1124.2" cy="1048.4" r="4.5" fill="#2f6f9f"><title>1958 | Brazil | Declared net income | area_b = 0.300619</title></circle>
 <circle cx="1130.1" cy="1049.6" r="4.5" fill="#2f6f9f"><title>1959 | Brazil | Declared net income | area_b = 0.300063</title></circle>
+<circle cx="1136.0" cy="995.4" r="4.5" fill="#2f6f9f"><title>1960 | Brazil | Declared net income | area_b = 0.324762</title></circle>
 <circle cx="1136.0" cy="995.4" r="4.5" fill="#2f6f9f"><title>1960 | Brazil | Net income | area_b = 0.324762</title></circle>
 <circle cx="1153.7" cy="989.1" r="4.5" fill="#2f6f9f"><title>1963 | Brazil | Net income | area_b = 0.327655</title></circle>
 <circle cx="1159.7" cy="1064.3" r="4.5" fill="#2f6f9f"><title>1964 | Brazil | Net income | area_b = 0.293386</title></circle>
@@ -1026,34 +1031,34 @@
 <circle cx="1224.7" cy="1189.8" r="4.5" fill="#2f6f9f"><title>1975 | Brazil | Net income | area_b = 0.236242</title></circle>
 <circle cx="1230.6" cy="1175.5" r="4.5" fill="#2f6f9f"><title>1976 | Brazil | Net income | area_b = 0.242760</title></circle>
 <circle cx="1236.5" cy="1171.8" r="4.5" fill="#2f6f9f"><title>1977 | Brazil | Net income | area_b = 0.244429</title></circle>
-<path d="M 940.8,1381.1 L 946.7,1377.4" fill="none" stroke="#bf5928" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 10"/>
-<path d="M 976.3,1108.3 L 982.2,1110.7 L 988.1,1131.9 L 994.1,1096.5 L 1000.0,1145.9 L 1005.9,1102.6 L 1011.8,1117.4 L 1017.7,1144.7 L 1023.6,1220.8 L 1029.5,1274.4 L 1035.5,1260.6" fill="none" stroke="#bf5928" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 10"/>
-<rect x="936.3" y="1376.6" width="9.0" height="9.0" fill="#bf5928"><title>1927 | Distrito Federal | Net income | area_b = 0.149088</title></rect>
-<rect x="942.2" y="1372.9" width="9.0" height="9.0" fill="#bf5928"><title>1928 | Distrito Federal | Net income | area_b = 0.150765</title></rect>
-<rect x="971.8" y="1103.8" width="9.0" height="9.0" fill="#bf5928"><title>1933 | Distrito Federal | Net income total | area_b = 0.273347</title></rect>
-<rect x="977.7" y="1106.2" width="9.0" height="9.0" fill="#bf5928"><title>1934 | Distrito Federal | Net income total | area_b = 0.272246</title></rect>
-<rect x="983.6" y="1127.4" width="9.0" height="9.0" fill="#bf5928"><title>1935 | Distrito Federal | Net income total | area_b = 0.262579</title></rect>
-<rect x="989.6" y="1092.0" width="9.0" height="9.0" fill="#bf5928"><title>1936 | Distrito Federal | Net income total | area_b = 0.278708</title></rect>
-<rect x="995.5" y="1141.4" width="9.0" height="9.0" fill="#bf5928"><title>1937 | Distrito Federal | Net income total | area_b = 0.256216</title></rect>
-<rect x="1001.4" y="1098.1" width="9.0" height="9.0" fill="#bf5928"><title>1938 | Distrito Federal | Net income total | area_b = 0.275961</title></rect>
-<rect x="1007.3" y="1112.9" width="9.0" height="9.0" fill="#bf5928"><title>1939 | Distrito Federal | Net income total | area_b = 0.269180</title></rect>
-<rect x="1013.2" y="1140.2" width="9.0" height="9.0" fill="#bf5928"><title>1940 | Distrito Federal | Net income total | area_b = 0.256757</title></rect>
-<rect x="1019.1" y="1216.3" width="9.0" height="9.0" fill="#bf5928"><title>1941 | Distrito Federal | Net income total | area_b = 0.222105</title></rect>
-<rect x="1025.0" y="1269.9" width="9.0" height="9.0" fill="#bf5928"><title>1942 | Distrito Federal | Net income total | area_b = 0.197714</title></rect>
-<rect x="1031.0" y="1256.1" width="9.0" height="9.0" fill="#bf5928"><title>1943 | Distrito Federal | Net income total | area_b = 0.203995</title></rect>
+<path d="M 940.8,1381.1 L 946.7,1377.4" fill="none" stroke="#6b5c9e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 7"/>
+<path d="M 976.3,1108.3 L 982.2,1110.7 L 988.1,1131.9 L 994.1,1096.5 L 1000.0,1145.9 L 1005.9,1102.6 L 1011.8,1117.4 L 1017.7,1144.7 L 1023.6,1220.8 L 1029.5,1274.4 L 1035.5,1252.5" fill="none" stroke="#6b5c9e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 7"/>
+<polygon points="940.8,1376.6 945.3,1385.6 936.3,1385.6" fill="#6b5c9e"><title>1927 | Brazil (geographically extrapolated) | Estimated net income total | area_b = 0.149088</title></polygon>
+<polygon points="946.7,1372.9 951.2,1381.9 942.2,1381.9" fill="#6b5c9e"><title>1928 | Brazil (geographically extrapolated) | Estimated net income total | area_b = 0.150765</title></polygon>
+<polygon points="976.3,1103.8 980.8,1112.8 971.8,1112.8" fill="#6b5c9e"><title>1933 | Brazil (geographically extrapolated) | Estimated net income total | area_b = 0.273347</title></polygon>
+<polygon points="982.2,1106.2 986.7,1115.2 977.7,1115.2" fill="#6b5c9e"><title>1934 | Brazil (geographically extrapolated) | Estimated net income total | area_b = 0.272246</title></polygon>
+<polygon points="988.1,1127.4 992.6,1136.4 983.6,1136.4" fill="#6b5c9e"><title>1935 | Brazil (geographically extrapolated) | Estimated net income total | area_b = 0.262579</title></polygon>
+<polygon points="994.1,1092.0 998.6,1101.0 989.6,1101.0" fill="#6b5c9e"><title>1936 | Brazil (geographically extrapolated) | Estimated net income total | area_b = 0.278708</title></polygon>
+<polygon points="1000.0,1141.4 1004.5,1150.4 995.5,1150.4" fill="#6b5c9e"><title>1937 | Brazil (geographically extrapolated) | Estimated net income total | area_b = 0.256216</title></polygon>
+<polygon points="1005.9,1098.1 1010.4,1107.1 1001.4,1107.1" fill="#6b5c9e"><title>1938 | Brazil (geographically extrapolated) | Estimated net income total | area_b = 0.275961</title></polygon>
+<polygon points="1011.8,1112.9 1016.3,1121.9 1007.3,1121.9" fill="#6b5c9e"><title>1939 | Brazil (geographically extrapolated) | Estimated net income total | area_b = 0.269180</title></polygon>
+<polygon points="1017.7,1140.2 1022.2,1149.2 1013.2,1149.2" fill="#6b5c9e"><title>1940 | Brazil (geographically extrapolated) | Estimated net income total | area_b = 0.256757</title></polygon>
+<polygon points="1023.6,1216.3 1028.1,1225.3 1019.1,1225.3" fill="#6b5c9e"><title>1941 | Brazil (geographically extrapolated) | Estimated net income total | area_b = 0.222105</title></polygon>
+<polygon points="1029.5,1269.9 1034.0,1278.9 1025.0,1278.9" fill="#6b5c9e"><title>1942 | Brazil (geographically extrapolated) | Estimated net income total | area_b = 0.197714</title></polygon>
+<polygon points="1035.5,1248.0 1040.0,1257.0 1031.0,1257.0" fill="#6b5c9e"><title>1943 | Brazil (geographically extrapolated) | Estimated net income total | area_b = 0.207657</title></polygon>
 <polygon points="1171.5,1133.8 1176.0,1138.3 1171.5,1142.8 1167.0,1138.3" fill="#397f47"><title>1966 | Guanabara | Net income | area_b = 0.259678</title></polygon>
 <text x="1239.5" y="1508.0" class="axis" text-anchor="middle">Calendar year</text>
 <text x="1632.0" y="927.0" class="legend-title">Series key</text>
 <line x1="1634.0" y1="976.0" x2="1706.0" y2="976.0" stroke="#2f6f9f" stroke-width="4"/>
 <circle cx="1670.0" cy="976.0" r="6.0" fill="#2f6f9f"></circle>
 <text x="1724.0" y="983.0" class="small">Brazil</text>
-<line x1="1634.0" y1="1030.0" x2="1706.0" y2="1030.0" stroke="#bf5928" stroke-width="4" stroke-dasharray="18 10"/>
-<rect x="1664.0" y="1024.0" width="12.0" height="12.0" fill="#bf5928"></rect>
-<text x="1724.0" y="1037.0" class="small">Distrito Federal</text>
+<line x1="1634.0" y1="1030.0" x2="1706.0" y2="1030.0" stroke="#6b5c9e" stroke-width="4" stroke-dasharray="12 7"/>
+<polygon points="1670.0,1024.0 1676.0,1036.0 1664.0,1036.0" fill="#6b5c9e"></polygon>
+<text x="1724.0" y="1037.0" class="small">Brazil estimate</text>
 <line x1="1634.0" y1="1084.0" x2="1706.0" y2="1084.0" stroke="#397f47" stroke-width="4" stroke-dasharray="18 8 3 8"/>
 <polygon points="1670.0,1078.0 1676.0,1084.0 1670.0,1090.0 1664.0,1084.0" fill="#397f47"></polygon>
 <text x="1724.0" y="1091.0" class="small">Guanabara</text>
-<text x="1632.0" y="1222.0" class="small">Primary estimates use straight segments between published Lorenz points.</text>
+<text x="1632.0" y="1222.0" class="small">Primary estimates use straight segments between grouped Lorenz points.</text>
 <text x="1632.0" y="1254.0" class="small">The PDF contains numbered methodological endnotes and references.</text>
 <text x="1632.0" y="1286.0" class="small">The CSV also reports PCHIP-interpolated sensitivity estimates.</text>
 </svg>

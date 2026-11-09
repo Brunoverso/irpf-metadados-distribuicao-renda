@@ -15,7 +15,9 @@ from reportlab.pdfgen import canvas
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_INPUT = ROOT / "data" / "trusted" / "irpf_distribution_brackets_all_sources.csv"
+DEFAULT_INPUT = (
+    ROOT / "data" / "trusted" / "irpf_distribution_brackets_analysis_all_income_concepts.csv"
+)
 DEFAULT_OUTPUT_DIR = ROOT / "assets" / "figures_analysis_trusted" / "histograms"
 DEFAULT_MANIFEST = ROOT / "assets" / "tables_analysis_trusted" / "histograms" / "irpf_histogram_manifest.csv"
 DEFAULT_PDF = DEFAULT_OUTPUT_DIR / "irpf_distribution_histograms_grid.pdf"
@@ -31,6 +33,8 @@ PDF_GRID_COLUMNS = 3
 PDF_GRID_ROWS = 2
 
 FREQUENCY_FIELDS = [
+    ("estimated_brazil_taxpayers", "Estimated taxpayers"),
+    ("taxpayers", "Taxpayers"),
     ("pessoas_fisicas_notificadas", "Notified individuals"),
     ("contribuintes_total", "Taxpayers"),
     ("declarantes", "Filers"),
@@ -41,6 +45,7 @@ FREQUENCY_FIELDS = [
 ]
 
 BRACKET_LABEL_FIELDS = [
+    "published_bracket_label",
     "faixa_rendimento_total_sm_mensal_normalizada",
     "faixa_rendimento_total_sm_mensal_publicada",
     "faixa_renda_mensal_publicada",
@@ -59,6 +64,7 @@ BRACKET_LABEL_FIELDS = [
 ]
 
 LIMIT_PAIRS = [
+    ("lower_bound", "upper_bound"),
     ("limite_inferior_sm_mensal", "limite_superior_sm_mensal"),
     ("limite_inferior_mensal_rs", "limite_superior_mensal_rs"),
     ("limite_inferior_anual_rs", "limite_superior_anual_rs"),
@@ -202,6 +208,8 @@ def group_key(row: dict[str, str]) -> tuple[str, str, str, str]:
 def sort_key(row: dict[str, str]) -> tuple[float, float]:
     order = number_or_none(row.get("ordem_faixa"))
     if order is None:
+        order = number_or_none(row.get("bracket_order"))
+    if order is None:
         order = number_or_none(row.get("ordem_corte"))
     if order is None:
         order = number_or_none(row.get("source_row_number")) or 0
@@ -230,7 +238,7 @@ def fallback_bracket_label(row: dict[str, str]) -> str:
     for lower_field, upper_field in LIMIT_PAIRS:
         lower = clean(row.get(lower_field))
         upper = clean(row.get(upper_field))
-        top_open = clean(row.get("faixa_topo_aberta")) == "1"
+        top_open = clean(row.get("faixa_topo_aberta") or row.get("open_top_bracket")) == "1"
         if lower and upper:
             return f"{lower}-{upper}"
         if lower and top_open:
@@ -271,6 +279,8 @@ def english_income_type(value: str) -> str:
     if not normalized:
         return ""
     if "renda" in normalized and "liquida" in normalized:
+        return "Net income"
+    if "net income" in normalized:
         return "Net income"
     if "rendimento bruto total" in normalized or "renda bruta" in normalized or "rendimento bruto" in normalized:
         return "Gross income"
@@ -387,7 +397,15 @@ def english_observation_note(value: str) -> str:
 def infer_unit(rows: list[dict[str, str]], label_field: str) -> str:
     if "sm" in label_field:
         return "monthly minimum wages"
-    for field in ("unidade_limites_faixa", "unidade_monetaria_fonte", "unidade_monetaria_agregados", "moeda"):
+    for field in (
+        "unidade_limites_faixa",
+        "bracket_limit_unit",
+        "unidade_monetaria_fonte",
+        "unidade_monetaria_agregados",
+        "aggregate_unit",
+        "moeda",
+        "currency",
+    ):
         value = english_unit(first_present(rows, field))
         if value:
             return value
@@ -481,7 +499,9 @@ def make_histogram_spec(rows: list[dict[str, str]], output_dir: Path) -> tuple[H
         subtitle = subtitle[:167].rstrip() + "..."
 
     base_note = f"X-axis: income brackets as published by the source ({unit}). Y-axis: {frequency_label.lower()}."
-    if scope and scope.lower() != "brazil":
+    if "geographically extrapolated" in scope.lower():
+        base_note += " National estimate obtained by geographic extrapolation; values are not directly published Brazil totals."
+    elif scope and scope.lower() != "brazil":
         base_note += f" Regional/local series: {scope}."
     observation = english_observation_note(first_present(rows, "observacao") or first_present(rows, "observacao_linha"))
     if observation:
