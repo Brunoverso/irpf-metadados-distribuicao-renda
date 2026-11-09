@@ -129,6 +129,7 @@ COUNT_TOKENS = (
     "dependentes",
     "numero_",
     "quantidade",
+    "taxpayer",
     "row_count",
     "column_count",
     "ufs_",
@@ -155,6 +156,10 @@ MONEY_TOKENS = (
     "doacoes",
     "valor",
     "valores",
+    "income",
+    "tax_liability",
+    "lower_bound",
+    "upper_bound",
     "limite_inferior",
     "limite_superior",
     "desconto",
@@ -659,7 +664,7 @@ def unit_multiplier_from_unit_text(unit_text: str) -> Decimal | None:
         return None
     if "milhoes" in unit_text or "1.000.000" in unit_text:
         return Decimal("1000000")
-    if "mil-reis" in unit_text or "1.000" in unit_text:
+    if "mil-reis" in unit_text or "1.000" in unit_text or "thousand" in unit_text:
         return Decimal("1000")
     if "1,00" in unit_text or "1.00" in unit_text:
         return Decimal("1")
@@ -678,6 +683,9 @@ def infer_multiplier(field: str, row: dict[str, str]) -> Decimal | None:
     if "_rs" in field:
         return Decimal("1")
 
+    if field.endswith("_thousand") or "_thousand_" in field:
+        return Decimal("1000")
+
     for currency_token in ("_ncr", "_cr", "_ncz", "_cz"):
         if f"{currency_token}_mil" in field:
             return Decimal("1000")
@@ -689,8 +697,11 @@ def infer_multiplier(field: str, row: dict[str, str]) -> Decimal | None:
         if "mil-reis" in unit.lower() or clean(row.get("moeda")).lower() == "reis":
             return Decimal("1000")
 
-    if field in {"limite_inferior", "limite_superior"}:
-        return unit_multiplier_from_unit_text(clean(row.get("unidade_limites_faixa")))
+    if field in {"limite_inferior", "limite_superior", "lower_bound", "upper_bound"}:
+        return unit_multiplier_from_unit_text(
+            clean(row.get("unidade_limites_faixa"))
+            or clean(row.get("bracket_limit_unit"))
+        )
 
     if field in {"renda_liquida_media", "renda_media_tributavel_rs_torres_calculada"}:
         return Decimal("1")
@@ -707,7 +718,7 @@ def effective_exchange_rate_for_row(
         return None, Decimal("1"), ""
 
     unit = clean(factor.get("exchange_rate_reported_unit")).lower()
-    currency = clean(source_row.get("moeda")).lower()
+    currency = (clean(source_row.get("moeda")) or clean(source_row.get("currency"))).lower()
     if unit == "1 mil-reis/us$" and currency == "reis":
         return (
             exchange * Decimal("1000"),
@@ -770,7 +781,12 @@ def convert_table_to_long(
 
             out = {"dataset_kind": dataset_kind}
             for meta_field in META_FIELDS:
-                out[meta_field] = clean(row.get(meta_field))
+                fallback_field = {
+                    "moeda": "currency",
+                    "unidade_monetaria_agregados": "aggregate_unit",
+                    "unidade_limites_faixa": "bracket_limit_unit",
+                }.get(meta_field, "")
+                out[meta_field] = clean(row.get(meta_field)) or clean(row.get(fallback_field))
             out.update(
                 {
                     "field_name": field,

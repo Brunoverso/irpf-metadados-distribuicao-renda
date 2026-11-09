@@ -8,7 +8,7 @@ The `src` directory contains the canonical scientific workflow. Its stage organi
 | ---: | --- | --- |
 | 00 | `stage_00_build_metadata.py` | validate source metadata, inventory raw PDFs, and build the metadata reference table |
 | 01 | `stage_01_build_refined_irpf.py` | consolidate source-specific transcriptions and extraction audits |
-| 02 | `stage_02_build_trusted_irpf.py` | build currency conversions and liquid-income-compatible subsets |
+| 02 | `stage_02_build_trusted_irpf.py` | build documented historical geographic extrapolations, currency conversions, and liquid-income-compatible subsets |
 | 03 | `stage_03_irpf_analysis.py` | build histograms, CCDFs, Lorenz curves, and inequality-index series |
 | 04 | `stage_04_build_analytic_irpf.py` | create consolidated Parquets, schemas, metadata, and checksums |
 | 05 | `stage_05_publication.py` | select and format publication-facing figures and tables |
@@ -20,6 +20,12 @@ The analysis operates on grouped distributions. Histograms preserve published br
 Inequality outputs include the Gini coefficient, Zanardi asymmetry index, Kolkata index, Pietra index, and area under the Lorenz curve. Primary estimates use straight segments between published cumulative Lorenz points. Shape-preserving cubic interpolation is retained as a sensitivity representation where applicable; it does not replace the published points.
 
 Income concepts are never silently harmonized. The strict comparable series uses liquid-income-compatible tables, while the broader figures retain gross, taxable, and total income as labeled methodological segments.
+
+## Historical geographic adjustment
+
+The published distributions for 1927-1928 and 1933-1942 cover the Federal District rather than Brazil. `build_historical_geographic_adjustments.py` reproduces the procedure documented by Souza: each published bracket is divided by the Federal District share of national income-tax collection in the corresponding tax-return year. For calendar year 1943, the builder first sums the published distributions for Sao Paulo, the Federal District, Rio Grande do Sul, and Minas Gerais and then applies the reported geographic factor.
+
+These products are explicitly labeled as geographically extrapolated estimates. They do not overwrite or replace the source transcriptions. The factor metadata records both the source-recomputed 1943 collection share and the different rounded factor reported by Souza.
 
 ## Execution
 
@@ -36,7 +42,7 @@ python src/stage_05_publication.py
 python src/build_release_manifest.py
 ```
 
-Individual builders remain callable for focused reconstruction, including `build_irpf_histograms.py`, `build_irpf_ccdfs.py`, `build_irpf_lorenz.py`, `build_irpf_gini_series.py`, and `build_metadata_reference_table.py`.
+Individual builders remain callable for focused reconstruction, including `build_historical_geographic_adjustments.py`, `build_irpf_histograms.py`, `build_irpf_ccdfs.py`, `build_irpf_lorenz.py`, `build_irpf_gini_series.py`, and `build_metadata_reference_table.py`.
 
 ## Automated workflows
 

@@ -9,8 +9,16 @@ The files are tracked with Git LFS. They are included for research reproducibili
 
 Current contents:
 
-- 85 source PDFs
-- approximately 1.82 GB
+- 59 source PDFs
+- approximately 1.18 GiB
+
+Early geographic-scaling sources added to the repository:
+
+- `impostrenda1924souz.pdf`: https://archive.org/download/impostrenda1924souz/impostrenda1924souz.pdf
+- `aeb_1938.pdf`: https://biblioteca.ibge.gov.br/visualizacao/periodicos/20/aeb_1938.pdf
+- `aeb_1939_1940.pdf`: https://biblioteca.ibge.gov.br/visualizacao/periodicos/20/aeb_1939_1940.pdf
+- `aeb_1941_1945.pdf`: https://biblioteca.ibge.gov.br/visualizacao/periodicos/20/aeb_1941_1945.pdf
+- `aeb_1946.pdf`: https://biblioteca.ibge.gov.br/visualizacao/periodicos/20/aeb_1946.pdf
 
 Not included here:
 

@@ -20,6 +20,15 @@ This directory contains the analysis-ready tables generated from the refined tra
 - `irpf_distribution_renda_liquida_excluded_years.csv` documents exclusions from the strict comparable subset.
 - Files ending in `_renda_liquida_compatible.csv` contain the corresponding filtered observations.
 
+## Historical geographic estimates
+
+- `irpf_distribution_brackets_geographically_adjusted_1927_1943.csv` preserves every published regional bracket and adds the corresponding geographically extrapolated Brazil estimate.
+- `irpf_distribution_totals_geographically_adjusted_1927_1943.csv` summarizes the published bracket sums and extrapolated totals by year.
+- Calendar years 1927-1928 and 1933-1942 expand the Federal District table by the inverse of its national collection share.
+- Calendar year 1943 first aggregates Sao Paulo, the Federal District, Rio Grande do Sul, and Minas Gerais, then applies Souza's reported factor of 1.216.
+
+These are derived estimates, not directly published national distributions. The original regional transcriptions remain in `../refined/extractions/`.
+
 Stage 02 rebuilds this layer:
 
 ```bash

@@ -2,19 +2,19 @@
 
 This summary describes the generated raw PDF manifest and the raw PDF files versioned in this repository through Git LFS.
 
-- PDF files listed: 103
-- Total listed size: 1944.27 MB
+- PDF files listed: 106
+- Total listed size: 2076.72 MB
 
 ## Access Categories
 
 - `local_copy_no_public_url_identified`: 39
 - `public_origin_no_public_url_identified`: 3
-- `public_url_identified`: 61
+- `public_url_identified`: 64
 
 ## Document Roles
 
 - `project_document`: 4
-- `source_pdf`: 99
+- `source_pdf`: 102
 
 ## Files
 

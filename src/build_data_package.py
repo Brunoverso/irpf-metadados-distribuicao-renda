@@ -95,7 +95,7 @@ def classify_table(path: Path) -> str:
         return "historical_consolidated"
     if name.endswith("_faixas_origem.csv"):
         return "bracket_source_detail"
-    if name.endswith("_totais.csv"):
+    if name.endswith(("_totais.csv", "_totals.csv")):
         return "total"
     if name.endswith("_acima.csv"):
         return "above_threshold_distribution"
@@ -103,7 +103,7 @@ def classify_table(path: Path) -> str:
         return "bracket_distribution"
     if name.endswith("_renda_liquida_por_rendimento_bruto.csv"):
         return "bracket_distribution"
-    if name.endswith("_faixas.csv"):
+    if name.endswith(("_faixas.csv", "_brackets.csv")):
         return "bracket_distribution"
     return "other"
 
@@ -129,7 +129,7 @@ def tax_return_year(row: dict[str, str]) -> str:
 
 
 def geographic_scope(row: dict[str, str]) -> str:
-    return first_present(row, ("unidade_geografica", "geographic_scope"))
+    return first_present(row, ("unidade_geografica", "geographic_scope", "geographic_unit"))
 
 
 def source_block(row: dict[str, str], fallback: str) -> str:

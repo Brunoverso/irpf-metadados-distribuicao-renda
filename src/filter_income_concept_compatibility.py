@@ -95,8 +95,12 @@ def write_csv(path: Path, fieldnames: list[str], rows: list[dict[str, str]]) -> 
 def is_renda_liquida_compatible(row: dict[str, str]) -> bool:
     ordering = ascii_lower(row.get("ordering_concept"))
     reported = ascii_lower(row.get("reported_incomes"))
-    has_liquid_order = "renda liquida" in ordering or ordering == "rliq"
-    has_liquid_measure = "rliq" in reported or "renda liquida" in reported
+    has_liquid_order = (
+        "renda liquida" in ordering or ordering == "rliq" or "net income" in ordering
+    )
+    has_liquid_measure = (
+        "rliq" in reported or "renda liquida" in reported or "net income" in reported
+    )
     return has_liquid_order and has_liquid_measure
 
 
@@ -123,6 +127,17 @@ def compatible_scope(row: dict[str, str]) -> str:
 
 def year_scope_key(row: dict[str, str]) -> tuple[str, str]:
     return (clean(row.get("calendar_year")), ascii_lower(row.get("geographic_scope")))
+
+
+def metadata_year_scope_keys(row: dict[str, str]) -> list[tuple[str, str]]:
+    year = clean(row.get("calendar_year"))
+    scopes = [clean(value) for value in clean(row.get("geographic_scope")).split(";")]
+    keys = [
+        (year, ascii_lower(scope))
+        for scope in scopes
+        if scope and ascii_lower(scope) not in {"estimated brazil", "brazil (geographically extrapolated)"}
+    ]
+    return keys or [year_scope_key(row)]
 
 
 def compact_identifier(value: str | None) -> str:
@@ -167,13 +182,13 @@ def compatible_for_data_row(
     if primary_matches:
         return primary_matches[0]
 
-    source_table_count = len(source_tables_by_year_scope.get(key, set()))
-    if source_table_count > 1:
-        return None
-
     related_matches = [candidate for candidate in candidates if related_source_match(row, candidate)]
     if related_matches:
         return related_matches[0]
+
+    source_table_count = len(source_tables_by_year_scope.get(key, set()))
+    if source_table_count > 1:
+        return None
 
     if len(candidates) == 1:
         return candidates[0]
@@ -188,7 +203,8 @@ def filter_compatible_table(
     fieldnames, rows = read_csv_with_fieldnames(input_path)
     compatible_by_year_scope: dict[tuple[str, str], list[dict[str, str]]] = {}
     for row in compatible_rows:
-        compatible_by_year_scope.setdefault(year_scope_key(row), []).append(row)
+        for key in metadata_year_scope_keys(row):
+            compatible_by_year_scope.setdefault(key, []).append(row)
     source_tables_by_year_scope: dict[tuple[str, str], set[str]] = {}
     for row in rows:
         source_tables_by_year_scope.setdefault(year_scope_key(row), set()).add(

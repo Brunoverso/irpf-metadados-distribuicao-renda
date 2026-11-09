@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import sys
 import unittest
+from decimal import Decimal
 from pathlib import Path
 
 
@@ -34,6 +35,21 @@ class UsdTargetYearConfigurationTest(unittest.TestCase):
             with self.subTest(path=path):
                 self.assertIn("2024", path.name)
                 self.assertNotIn("2025", path.name)
+
+    def test_english_source_fields_receive_correct_units(self) -> None:
+        row = {
+            "currency": "Cr$",
+            "aggregate_unit": "Cr$ thousand",
+            "bracket_limit_unit": "Cr$ thousand",
+        }
+        self.assertEqual(
+            adjusted.infer_multiplier("net_income_total_cr_thousand", row),
+            Decimal("1000"),
+        )
+        self.assertEqual(
+            adjusted.infer_multiplier("lower_bound_cr_thousand", row), Decimal("1000")
+        )
+        self.assertIsNone(adjusted.infer_multiplier("taxpayers", row))
 
 
 if __name__ == "__main__":
