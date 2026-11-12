@@ -65,8 +65,6 @@ python src/stage_05_publication.py
 python src/build_release_manifest.py
 ```
 
-Raw PDFs with confirmed public origin are versioned through Git LFS. Files without confirmed redistribution status must remain outside the public release or under ignored private paths.
-
 ## Citation and archival release
 
 This repository is under active development. Citation metadata are provided in [`CITATION.cff`](CITATION.cff). A versioned research dataset will be deposited in Zenodo so that the analytical package can receive a DOI; release-specific files and checksums are documented under `data/analytics/`.
