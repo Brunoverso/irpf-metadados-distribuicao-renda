@@ -1,0 +1,12 @@
+table_name,description,source_stage
+table_01_source_metadata.csv,"Annual source, coverage, and extraction metadata.",03
+table_02_gini_series.csv,Grouped Gini estimates for all available income concepts.,03
+table_03_inequality_indices.csv,Lorenz-based inequality indices for all available income concepts.,03
+table_04_gini_historical_periods.csv,Selected period endpoints and cautious historical comparisons.,03
+table_05_gini_kolkata_yearly_changes.csv,Consecutive-year Gini and original Kolkata changes within compatible runs.,03
+table_06_gini_kolkata_summary.csv,Descriptive Gini-Kolkata correlations and direction agreement.,03
+table_09_pietra_interpolation_comparison.csv,Annual linear and convex-cubic Pietra estimates and their differences.,03
+table_10_income_strata.csv,"Annual bottom-50, top-10, top-1, and top-0.1 income-share estimates under linear and convex-cubic Lorenz interpolation.",03
+table_11_irpf_pnad_gini_comparison.csv,Calendar-year comparison of grouped IRPF Gini estimates with the Queiroz-Santos et al. PNAD/PNAD-C series and their IPEA and World Bank reference values for 1976-2024.,03
+table_12_irpf_annual_metrics.csv,"One-row-per-year analytical table joining source metadata, grouped and convex-cubic inequality metrics, income strata, yearly changes, and external Gini references.",03
+table_08_annual_source_monetary_metadata.csv,"Annual source, extraction-status, exchange-rate, U.S. CPI, and 2024-dollar conversion metadata.",05

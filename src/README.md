@@ -9,7 +9,7 @@ The `src` directory contains the canonical scientific workflow. Its stage organi
 | 00 | `stage_00_build_metadata.py` | validate source metadata, inventory raw PDFs, and build the metadata reference table |
 | 01 | `stage_01_build_refined_irpf.py` | consolidate source-specific transcriptions and extraction audits |
 | 02 | `stage_02_build_trusted_irpf.py` | build documented historical geographic extrapolations, currency conversions, and liquid-income-compatible subsets |
-| 03 | `stage_03_irpf_analysis.py` | build histograms, CCDFs, Lorenz curves, and inequality-index series |
+| 03 | `stage_03_irpf_analysis.py` | build histograms, CCDFs, Lorenz curves, inequality-index series, and validation figures |
 | 04 | `stage_04_build_analytic_irpf.py` | create consolidated Parquets, schemas, metadata, and checksums |
 | 05 | `stage_05_publication.py` | select and format publication-facing figures and tables |
 
@@ -17,7 +17,9 @@ The `src` directory contains the canonical scientific workflow. Its stage organi
 
 The analysis operates on grouped distributions. Histograms preserve published bracket frequencies. CCDFs use published lower bracket thresholds converted to 2024 U.S. dollars when conversion inputs are available. Lorenz coordinates are built from cumulative population and income shares; plots use square frames with identical axis scales.
 
-Inequality outputs include the Gini coefficient, Zanardi asymmetry index, Kolkata index, Pietra index, and area under the Lorenz curve. Primary estimates use straight segments between published cumulative Lorenz points. Shape-preserving cubic interpolation is retained as a sensitivity representation where applicable; it does not replace the published points.
+Inequality outputs include the Gini coefficient, Zanardi asymmetry index, Kolkata index, Pietra index, and area under the Lorenz curve. Primary estimates use straight segments between published cumulative Lorenz points. A convexity-preserving piecewise-cubic Hermite interpolation is retained as a sensitivity representation; it passes through the published points and does not replace the linear estimates. Cubic Pietra values maximize the vertical gap continuously inside each segment.
+
+Validation outputs place the grouped Gini series beside selected historical events and compare the Gini coefficient with the original Kolkata index reported as a percentage. Year-to-year changes are calculated only for consecutive observations with unchanged income concept and geographic scope. The historical annotations provide descriptive context and are not causal estimates.
 
 Income concepts are never silently harmonized. The strict comparable series uses liquid-income-compatible tables, while the broader figures retain gross, taxable, and total income as labeled methodological segments.
 
@@ -42,7 +44,7 @@ python src/stage_05_publication.py
 python src/build_release_manifest.py
 ```
 
-Individual builders remain callable for focused reconstruction, including `build_historical_geographic_adjustments.py`, `build_irpf_analysis_inputs.py`, `build_irpf_histograms.py`, `build_irpf_ccdfs.py`, `build_irpf_lorenz.py`, `build_irpf_gini_series.py`, and `build_metadata_reference_table.py`.
+Individual builders remain callable for focused reconstruction, including `build_historical_geographic_adjustments.py`, `build_irpf_analysis_inputs.py`, `build_irpf_histograms.py`, `build_irpf_ccdfs.py`, `build_irpf_lorenz.py`, `build_irpf_gini_series.py`, `build_irpf_validation_figures.py`, `build_irpf_publication_atlases.py`, `build_irpf_annual_metrics_table.py`, `build_annual_source_monetary_table.py`, `build_source_bibliography.py`, and `build_metadata_reference_table.py`. The annual-metrics builder joins the scalar values behind the publication figures into one row per selected calendar year. The source-bibliography builder creates one BibTeX record per distinct annual publication and the citation-key map used by the manuscript's data-source column.
 
 ## Automated workflows
 
@@ -63,4 +65,4 @@ The `.github/workflows/` directory uses the same eight workflow roles as `projec
 python -m unittest discover -s tests -v
 ```
 
-The current tests cover grouped Lorenz geometry, square plotting frames, and the pure inequality-index calculations. Pipeline stages also validate required files, schemas, checksums, and deterministic generated outputs.
+The current tests cover grouped Lorenz geometry, square plotting frames, pure inequality-index calculations, annual atlas selection, panel endpoints, and income-concept coverage. Pipeline stages also validate required files, schemas, checksums, and deterministic generated outputs.

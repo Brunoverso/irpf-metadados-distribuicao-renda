@@ -1,0 +1,8 @@
+start_year,end_year,start_gini,end_gini,minimum_gini,maximum_gini,income_concepts,geographic_scopes,historical_comparison
+1937,1943,0.487567325828,0.584686127436,0.448077989010,0.604571611003,net_income,Brazil (geographically extrapolated),The endpoint increase is broadly aligned with Souza's chronology for the Estado Novo and World War II; these observations are geographically extrapolated.
+1946,1960,0.484619622511,0.350475468310,0.350475468310,0.491544843731,net_income,Brazil,"The endpoint decline, concentrated in the late 1950s, is broadly aligned with Souza's post-war chronology."
+1963,1974,0.344689467234,0.715638226289,0.344689467234,0.715638226289,gross_income|net_income,Brazil|Guanabara,"The large endpoint increase follows the 1964 military coup, although its magnitude is sensitive to grouped brackets and intervening source discontinuities."
+1975,1977,0.527516222991,0.511141877782,0.511141877782,0.527516222991,net_income,Brazil,The modest endpoint decline is directionally aligned with the easing reported for the late 1970s.
+1978,1988,0.443804445631,0.430574822424,0.415292735968,0.443804445631,gross_income,Brazil,The near-flat endpoint decline does not reproduce the 1980s rise in top-income concentration reported by Souza; this block is organized by gross income.
+2007,2020,0.610379243332,0.589924128701,0.570102900447,0.616041247070,total_income,Brazil,The series declines through 2013 and then partially reverses; this block is organized by total declared income.
+2021,2024,0.617880291834,0.611309890188,0.603980253240,0.620830762541,total_income,Brazil,"The series remains on a high plateau after the 2021 increase, unlike the falling PNAD household-income Gini; the populations and income concepts are not equivalent."

@@ -1,0 +1,2 @@
+level_observations,annual_change_pairs,level_pearson_correlation,level_spearman_correlation,change_pearson_correlation,change_spearman_correlation,same_direction_pairs,same_direction_share,opposite_direction_pairs,change_regression_slope,change_regression_intercept
+78,65,0.956023767496,0.988315481986,0.964707635271,0.927054195804,61,0.938461538462,4,0.521385298016,-0.000072174545

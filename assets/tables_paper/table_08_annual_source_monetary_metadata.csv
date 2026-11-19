@@ -1,0 +1,99 @@
+calendar_year,data_status,geographic_scope,income_concept,number_of_brackets,currency,exchange_rate_domestic_currency_per_usd,exchange_rate_series_id,us_cpi_annual_average,usd_inflation_factor_to_2024,source_short,source_pages,source_citation_key
+1927,extracted,DF,Net income,20,reis,8.4570,3690,17.358,18.0714,Souza Reis 1930,38/33,irpfsource_souza_reis_1930
+1928,extracted,DF,Net income,20,reis,8.3650,3690,17.158,18.2820,Souza Reis 1930,38/33,irpfsource_souza_reis_1930
+1929,no_data,--,--,--,--,--,--,--,--,No data,--,
+1930,no_data,--,--,--,--,--,--,--,--,No data,--,
+1931,no_data,--,--,--,--,--,--,--,--,No data,--,
+1932,no_data,--,--,--,--,--,--,--,--,No data,--,
+1933,extracted,DF,Net income,12,Cr$,12.7000,3690,12.933,24.2543,AEB 1941-1945,501-502/496-497,irpfsource_aeb_1941_1945
+1934,extracted,DF,Net income,12,Cr$,12.0780,3690,13.383,23.4388,AEB 1941-1945,501-502/496-497,irpfsource_aeb_1941_1945
+1935,extracted,DF,Net income,12,Cr$,11.9030,3690,13.725,22.8553,AEB 1946,506/489,irpfsource_aeb_1946
+1936,extracted,DF,Net income,12,Cr$,11.7910,3690,13.867,22.6218,AEB 1946,506/489,irpfsource_aeb_1946
+1937,extracted,DF,Net income,12,Cr$,11.3970,3690,14.383,21.8092,AEB 1946,506/489,irpfsource_aeb_1946
+1938,extracted,DF,Net income,12,Cr$,17.6200,3690,14.092,22.2606,AEB 1946,506/489,irpfsource_aeb_1946
+1939,extracted,DF,Net income,12,Cr$,16.6450,3690,13.908,22.5540,AEB 1946,506/489,irpfsource_aeb_1946
+1940,extracted,DF,Net income,12,Cr$,16.6320,3690,14.008,22.3930,AEB 1946,506/489,irpfsource_aeb_1946
+1941,extracted,DF,Net income,12,Cr$,16.5990,3690,14.725,21.3031,AEB 1946,506/489,irpfsource_aeb_1946
+1942,extracted,DF,Net income,12,Cr$,--,--,16.333,19.2054,AEB 1946,506/489,irpfsource_aeb_1946
+1943,extracted,BR est.,Net income,13,Cr$,19.6300,3694,17.308,18.1236,AEB 1946,506/489,irpfsource_aeb_1946
+1944,source_located,DF,Net income,11,Cr$,19.5800,3694,17.592,17.8317,AEB 1946,506/489,irpfsource_aeb_1946
+1945,source_located,DF,Net income,11,Cr$,19.5000,3694,17.992,17.4352,AEB 1946,506/489,irpfsource_aeb_1946
+1946,extracted,BR,Net income,15,Cr$,19.4100,3694,19.517,16.0729,AEB 1949,603/570,irpfsource_aeb_1949
+1947,extracted,BR,Net income,15,Cr$,18.7200,3694,22.332,14.0472,AEB 1949,603/570,irpfsource_aeb_1949
+1948,extracted,BR,Net income,15,Cr$,18.7200,3694,24.045,13.0463,AEB 1950,512/496,irpfsource_aeb_1950
+1949,extracted,BR,Net income,15,Cr$,18.7200,3694,23.809,13.1755,AEB 1951,529/506,irpfsource_aeb_1951
+1950,extracted,BR,Net income,15,Cr$,18.7200,3694,24.062,13.0368,AEB 1952,530/515,irpfsource_aeb_1952
+1951,extracted,BR,Net income,14,Cr$,18.7200,3694,25.973,12.0777,AEB 1953,469/444,irpfsource_aeb_1953
+1952,extracted,BR,Net income,14,Cr$,18.7200,3694,26.567,11.8080,AEB 1954,517/482,irpfsource_aeb_1954
+1953,extracted,BR,Net income,14,Cr$,39.5473,3694,26.768,11.7190,AEB 1955,552/531,irpfsource_aeb_1955
+1954,extracted,BR,Net income,14,Cr$,59.7837,3694,26.865,11.6768,AEB 1956,400/404,irpfsource_aeb_1956
+1955,extracted,BR,Net income,14,Cr$,71.4275,3694,26.796,11.7070,AEB 1957,474/452,irpfsource_aeb_1957
+1956,extracted,BR,Net income,13,Cr$,70.4018,3694,27.191,11.5369,AEB 1958,476/450,irpfsource_aeb_1958
+1957,extracted,BR,Net income,13,Cr$,74.2286,3694,28.113,11.1583,AEB 1959,440/436,irpfsource_aeb_1959
+1958,extracted,BR,Net income,13,Cr$,127.3604,3694,28.881,10.8618,AEB 1960,383/377,irpfsource_aeb_1960
+1959,extracted,BR,Net income,13,Cr$,151.3496,3694,29.150,10.7615,AEB 1961,420/423,irpfsource_aeb_1961
+1960,extracted,BR,Net income,16,Cr$,186.4685,3694,29.585,10.6033,Relatorio DIR 1961,50/46,irpfsource_relatorio_dir_1961
+1961,no_data,--,--,--,--,--,--,--,--,No data,--,
+1962,no_data,--,--,--,--,--,--,--,--,No data,--,
+1963,extracted,BR,Net income,15,Cr$,575.0000,3694,30.633,10.2404,Relatorio DIR 1964,71,irpfsource_relatorio_dir_1964
+1964,extracted,BR,Net income,15,Cr$,1253.0000,3694,31.038,10.1068,Relatorio DIR 1965,57/53,irpfsource_relatorio_dir_1965
+1965,extracted,BR,Net income,13,NCr$,1899.0000,3694,31.528,9.9497,Boletim 28,77/36,irpfsource_boletim_28
+1966,extracted,GB,Net income,13,NCr$,2220.0000,3694,32.471,9.6609,Boletim 32,61/29,irpfsource_boletim_32
+1967,extracted,BR,Net income,13,NCr$,2.6630,3694,33.375,9.3992,CIEF 1968,121/48,irpfsource_cief_1968
+1968,extracted,BR,Net income,18,Cr$,3.4000,3694,34.792,9.0165,AEF 1970,120/114,irpfsource_aef_1970
+1969,extracted,BR,Net income,15,Cr$,4.0740,3694,36.683,8.5515,AEF 1971,168/178,irpfsource_aef_1971
+1970,extracted,BR,Net income,8,Cr$,4.5935,3694,38.842,8.0763,AEF 1972,145/141,irpfsource_aef_1972
+1971,extracted,BR,Net income,8,Cr$,5.2876,3694,40.483,7.7488,AEF 1973,202/200,irpfsource_aef_1973
+1972,extracted,BR,Net income,8,Cr$,5.9340,3694,41.808,7.5032,AEF 1974,220; 221/218; 219,irpfsource_aef_1974
+1973,extracted,BR,Gross income,15,Cr$,6.1260,3694,44.425,7.0613,AEF 1975,148/157,irpfsource_aef_1975
+1974,extracted,BR,Net income,8,Cr$,6.7900,3694,49.317,6.3609,AEF 1976,219; 220/216; 217,irpfsource_aef_1976
+1975,extracted,BR,Net income,10,Cr$,8.1270,3694,53.825,5.8281,AEF 1977,298; 299; 302; 303/295; 296; 299; 300,irpfsource_aef_1977
+1976,extracted,BR,Net income,10,Cr$,10.6730,3694,56.933,5.5099,AEF 1978,306; 307; 310; 311/315; 316; 319; 320,irpfsource_aef_1978
+1977,extracted,BR,Net income,10,Cr$,14.1440,3694,60.617,5.1751,AEF 1979,598; 599; 604; 605/607; 608; 613; 614,irpfsource_aef_1979
+1978,extracted,BR,Gross income,14,Cr$,18.0780,3694,65.242,4.8082,AEF 1980,376/383,irpfsource_aef_1980
+1979,extracted,BR,Gross income,14,Cr$,26.8180,3694,72.583,4.3219,AEF 1981,438/449,irpfsource_aef_1981
+1980,extracted,BR,Gross income,14,Cr$,52.8110,3694,82.383,3.8078,AEF 1982,259/270,irpfsource_aef_1982
+1981,extracted,BR,Gross income,14,Cr$,93.3490,3694,90.933,3.4498,IRPF 1982,25/21,irpfsource_irpf_1982
+1982,extracted,BR,Gross income,14,Cr$,180.3660,3694,96.533,3.2496,IRPF 1983,25/21,irpfsource_irpf_1983
+1983,extracted,BR,Gross income,14,Cr$,580.1990,3694,99.583,3.1501,IRPF 1984,23/21,irpfsource_irpf_1984
+1984,extracted,BR,Gross income,14,Cr$,1842.6080,3694,103.933,3.0183,AEF 1986,224/230,irpfsource_aef_1986
+1985,extracted,BR,Gross income,14,CZ$,6222.2840,3694,107.600,2.9154,IRPF 1986,165/165,irpfsource_irpf_1986
+1986,extracted,BR,Gross income,11,CZ$,13.6550,3694,109.692,2.8598,IRPF 1987,165/161,irpfsource_irpf_1987
+1987,extracted,BR,Gross income,11,CZ$,39.5230,3694,113.617,2.7610,IRPF 1988,2/157,irpfsource_irpf_1988
+1988,extracted,BR,Gross income,9,NCz$,265.5720,3694,118.275,2.6523,IRPF 1989,160/158,irpfsource_irpf_1989
+1989,no_data,--,--,--,--,--,--,--,--,No data,--,
+1990,no_data,--,--,--,--,--,--,--,--,No data,--,
+1991,no_data,--,--,--,--,--,--,--,--,No data,--,
+1992,no_data,--,--,--,--,--,--,--,--,No data,--,
+1993,no_data,--,--,--,--,--,--,--,--,No data,--,
+1994,no_data,--,--,--,--,--,--,--,--,No data,--,
+1995,no_data,--,--,--,--,--,--,--,--,No data,--,
+1996,extracted,BR,Taxable income,11,R$,1.0052,3694,156.858,1.9999,Pos-Real 2001,5; 6/148; 149,irpfsource_pos_real_2001
+1997,extracted,BR,Taxable income,11,R$,1.0787,3694,160.525,1.9542,Pos-Real 2001,5; 6/148; 149,irpfsource_pos_real_2001
+1998,extracted,BR,Taxable income,11,R$,1.1611,3694,163.008,1.9244,DIRPF 1999,10,irpfsource_dirpf_1999
+1999,no_data,--,--,--,--,--,--,--,--,No data,--,
+2000,extracted,BR,Taxable income,41,R$,1.8295,3694,172.192,1.8218,Torres 2003,--,irpfsource_torres_2003
+2001,no_data,--,--,--,--,--,--,--,--,No data,--,
+2002,extracted,BR,Taxable income,7,R$,2.9309,3694,179.867,1.7441,SRF 2004,9/5,irpfsource_srf_2004
+2003,no_data,--,--,--,--,--,--,--,--,No data,--,
+2004,no_data,--,--,--,--,--,--,--,--,No data,--,
+2005,no_data,--,--,--,--,--,--,--,--,No data,--,
+2006,extracted,BR,Gross income,10,R$,2.1771,3694,201.558,1.5564,Castro 2014,99/99,irpfsource_castro_2014
+2007,extracted,BR,Total income,11,R$,1.9483,3694,207.344,1.5129,GNIRPF 2007,22; 23/14; 15,irpfsource_gnirpf_2007
+2008,extracted,BR,Total income,11,R$,1.8375,3694,215.254,1.4573,GNIRPF 2008,22; 23/14; 15,irpfsource_gnirpf_2008
+2009,extracted,BR,Total income,11,R$,1.9935,3694,214.565,1.4620,GNIRPF 2009,22; 23/14; 15,irpfsource_gnirpf_2009
+2010,extracted,BR,Total income,11,R$,1.7593,3694,218.076,1.4385,GNIRPF 2010,22; 23/14; 15,irpfsource_gnirpf_2010
+2011,extracted,BR,Total income,11,R$,1.6746,3694,224.923,1.3947,GNIRPF 2011,22; 23/14; 15,irpfsource_gnirpf_2011
+2012,extracted,BR,Total income,11,R$,1.9550,3694,229.586,1.3664,GNIRPF 2012,22; 23/14; 15,irpfsource_gnirpf_2012
+2013,extracted,BR,Total income,11,R$,2.1605,3694,232.952,1.3466,GNIRPF 2013,22; 23/14; 15,irpfsource_gnirpf_2013
+2014,extracted,BR,Total income,17,R$,2.3547,3694,236.715,1.3252,GNIRPF 2014,27; 28; 29; 30; 31/23; 24; 25; 26; 27,irpfsource_gnirpf_2014
+2015,extracted,BR,Total income,17,R$,3.3387,3694,237.002,1.3236,GNIRPF 2015,13/9,irpfsource_gnirpf_2015
+2016,extracted,BR,Total income,17,R$,3.4833,3694,240.005,1.3070,GNIRPF 2016,13/9,irpfsource_gnirpf_2016
+2017,extracted,BR,Total income,17,R$,3.1925,3694,245.121,1.2798,GNIRPF 2017,14/9,irpfsource_gnirpf_2017
+2018,extracted,BR,Total income,17,R$,3.6558,3694,251.100,1.2493,GNIRPF 2018,14/9,irpfsource_gnirpf_2018
+2019,extracted,BR,Total income,17,R$,3.9461,3694,255.653,1.2270,GNIRPF 2019,13/9,irpfsource_gnirpf_2019
+2020,extracted,BR,Total income,17,R$,5.1578,3694,258.856,1.2119,GNIRPF 2020,13/9,irpfsource_gnirpf_2020
+2021,extracted,BR,Total income,17,R$,5.3956,3694,270.973,1.1577,GNIRPF 2021,4/metadados; tabela completa no XLSX,irpfsource_gnirpf_2021
+2022,extracted,BR,Total income,17,R$,5.1655,3694,292.626,1.0720,GNIRPF 2022,5/metadados; tabela completa no XLSX,irpfsource_gnirpf_2022
+2023,extracted,BR,Total income,17,R$,4.9953,3694,304.703,1.0295,GNIRPF 2023,4/metadados; tabela completa no XLSX,irpfsource_gnirpf_2023
+2024,extracted,BR,Total income,17,R$,5.3920,3694,313.698,1.0000,GNIRPF 2024,4/metadados; tabela completa no XLSX,irpfsource_gnirpf_2024

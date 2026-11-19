@@ -151,6 +151,68 @@ def ascii_text(value: str) -> str:
     return re.sub(r"\s+", " ", value).strip()
 
 
+def _decimal_milreis_label(match: re.Match[str]) -> str:
+    contos = int(match.group(1).replace(".", ""))
+    milreis = int(match.group(2))
+    reis = int(match.group(3))
+    value = contos * 1000 + milreis + reis / 1000
+    if math.isclose(value, round(value), abs_tol=1e-9):
+        return f"{int(round(value)):,}"
+    return f"{value:,.3f}".rstrip("0").rstrip(".")
+
+
+def english_bracket_label(value: str) -> str:
+    label = ascii_text(value)
+    if not label:
+        return ""
+
+    label = re.sub(
+        r"\b(\d+(?:\.\d{3})*):(\d{3})\$(\d{3})\b",
+        _decimal_milreis_label,
+        label,
+    )
+
+    label = re.sub(r"\bSalarios? Minimos?\b\.?", "", label, flags=re.IGNORECASE)
+    label = re.sub(r"\bSalarios? Min\.?\b", "", label, flags=re.IGNORECASE)
+    label = re.sub(r"\s+", " ", label).strip(" .-")
+
+    exact = {
+        "negativa": "Negative",
+        "renda negativa": "Negative",
+        "sem rendimento": "No income",
+        "sem rendimentos": "No income",
+        "nao informado": "Not reported",
+        "nao especificado": "Not specified",
+    }
+    if label.lower() in exact:
+        return exact[label.lower()]
+
+    label = re.sub(
+        r"^De\s+mais\s+de\s+(.+?)\s+a\s+(.+)$",
+        r"Over \1 up to \2",
+        label,
+        flags=re.IGNORECASE,
+    )
+    label = re.sub(r"^Ate\s+", "Up to ", label, flags=re.IGNORECASE)
+    label = re.sub(
+        r"^(Mais de|Acima(?: de)?)\s+",
+        "Over ",
+        label,
+        flags=re.IGNORECASE,
+    )
+    label = re.sub(
+        r"^De\s+(.+?)\s+(?:a|ate|up to)\s+(.+)$",
+        r"\1 to \2",
+        label,
+        flags=re.IGNORECASE,
+    )
+    label = re.sub(r"\s+ate\s+", " up to ", label, flags=re.IGNORECASE)
+    label = re.sub(r"\s+e\s+mais$", " and over", label, flags=re.IGNORECASE)
+    if re.match(r"^[0-9$A-Z]", label):
+        label = re.sub(r"^(.+?)\s+a\s+(.+)$", r"\1 to \2", label, flags=re.IGNORECASE)
+    return re.sub(r"\s+", " ", label).strip()
+
+
 def read_csv(path: Path) -> list[dict[str, str]]:
     with path.open(encoding="utf-8-sig", newline="") as f:
         return list(csv.DictReader(f, delimiter=";"))
@@ -309,6 +371,17 @@ def english_unit(value: str) -> str:
         return "source-published unit"
     if "moeda" in normalized and "fonte" in normalized:
         return "source currency"
+    exact = {
+        "r$ 1,00 anuais": "annual R$ 1",
+        "r$ 1,00; fonte rotula faixas em r$ 1.000 anuais": (
+            "annual R$ 1; source brackets in R$ 1,000"
+        ),
+        "r$ 1,00 mensais na fonte; limites anuais derivados x12": (
+            "monthly R$ 1; annual limits derived x12"
+        ),
+    }
+    if normalized in exact:
+        return exact[normalized]
     return value
 
 
@@ -464,11 +537,12 @@ def make_histogram_spec(rows: list[dict[str, str]], output_dir: Path) -> tuple[H
         value = number_or_none(row.get(frequency_field))
         if value is None:
             continue
-        full_label = clean(row.get(label_field)) if label_field else fallback_bracket_label(row)
+        source_label = clean(row.get(label_field)) if label_field else fallback_bracket_label(row)
+        full_label = english_bracket_label(source_label)
         points.append(
             HistogramPoint(
                 label=truncate_label(full_label, HISTOGRAM_LABEL_LIMIT),
-                full_label=ascii_text(full_label),
+                full_label=full_label,
                 value=value,
                 order=sort_key(row)[0],
             )
@@ -484,6 +558,15 @@ def make_histogram_spec(rows: list[dict[str, str]], output_dir: Path) -> tuple[H
     source_block = clean(first_present(rows, "source_block") or first_present(rows, "fonte_bloco"))
     income_type = english_income_type(first_present(rows, "tipo_rendimento") or first_present(rows, "tipo_rendimento_faixa"))
     unit = infer_unit(rows, label_field)
+    historical_milreis_notation = any(
+        re.search(r"\b\d+(?:\.\d{3})*:\d{3}\$\d{3}\b", clean(row.get(label_field)))
+        for row in rows
+        if label_field
+    )
+    if historical_milreis_notation:
+        x_axis_label = "Income brackets (mil-reis); 1 conto = 1,000 mil-reis"
+    else:
+        x_axis_label = f"Published income brackets ({unit})"
     histogram_id = f"irpf_histogram_{year}_{slugify(source_table_id, 86)}"
     svg_path = output_dir / f"{histogram_id}.svg"
 
@@ -499,6 +582,11 @@ def make_histogram_spec(rows: list[dict[str, str]], output_dir: Path) -> tuple[H
         subtitle = subtitle[:167].rstrip() + "..."
 
     base_note = f"X-axis: income brackets as published by the source ({unit}). Y-axis: {frequency_label.lower()}."
+    if historical_milreis_notation:
+        base_note += (
+            " Historical source notation is displayed in decimal mil-reis; "
+            "1:000$000 equals 1,000 mil-reis (one conto de reis)."
+        )
     if "geographically extrapolated" in scope.lower():
         base_note += " National estimate obtained by geographic extrapolation; values are not directly published Brazil totals."
     elif scope and scope.lower() != "brazil":
@@ -521,7 +609,7 @@ def make_histogram_spec(rows: list[dict[str, str]], output_dir: Path) -> tuple[H
             frequency_field=frequency_field,
             frequency_label=frequency_label,
             bracket_label_field=label_field,
-            x_axis_label=f"Published income brackets ({unit})",
+            x_axis_label=x_axis_label,
             y_axis_label=frequency_label,
             title=title,
             subtitle=subtitle,
@@ -567,7 +655,7 @@ def write_svg(spec: HistogramSpec, endnote_number: int) -> None:
         ".axis{font-size:34px;fill:#30343a}",
         ".tick{font-size:30px;fill:#4a4f55}",
         ".note{font-size:27px;fill:#4a4f55}",
-        ".bar{fill:#2f6f9f}",
+        ".bar{fill:#f2c94c}",
         ".bar:hover{fill:#c85a28}",
         ".grid{stroke:#d8dde3;stroke-width:1}",
         ".frame{stroke:#7f8790;stroke-width:1;fill:none}",
@@ -657,7 +745,7 @@ def draw_pdf_page(pdf: canvas.Canvas, spec: HistogramSpec, page_width: float, pa
 
     pdf.setStrokeColorRGB(0.48, 0.52, 0.56)
     pdf.rect(left, frame_bottom, plot_width, plot_height, stroke=1, fill=0)
-    pdf.setFillColorRGB(0.18, 0.44, 0.62)
+    pdf.setFillColorRGB(0.95, 0.74, 0.22)
     for index, point in enumerate(spec.points):
         x = left + index * band + bar_gap / 2
         height = (point.value / y_top) * plot_height if y_top else 0
@@ -735,14 +823,14 @@ def draw_histogram_panel(
 
     pdf.setStrokeColorRGB(0.48, 0.52, 0.56)
     pdf.rect(left, frame_bottom, plot_width, plot_height, stroke=1, fill=0)
-    pdf.setFillColorRGB(0.18, 0.44, 0.62)
+    pdf.setFillColorRGB(0.95, 0.74, 0.22)
     for index, point in enumerate(spec.points):
         bar_x = left + index * band + bar_gap / 2
         bar_height = (point.value / y_top) * plot_height if y_top else 0
         pdf.rect(bar_x, frame_bottom, bar_width, bar_height, stroke=0, fill=1)
 
     pdf.setFillColorRGB(0.18, 0.19, 0.21)
-    pdf.setFont("Helvetica", 4.8)
+    pdf.setFont("Helvetica", 6.0)
     for index, point in enumerate(spec.points):
         if index % label_stride != 0 and index != len(spec.points) - 1:
             continue
@@ -753,7 +841,7 @@ def draw_histogram_panel(
         pdf.drawString(0, 0, truncate_label(point.full_label, 16))
         pdf.restoreState()
 
-    pdf.setFont("Helvetica", 6.4)
+    pdf.setFont("Helvetica", 7.4)
     pdf.drawCentredString(left + plot_width / 2, y + 9, ascii_text(spec.x_axis_label)[:74])
     pdf.saveState()
     pdf.translate(x + 8, frame_bottom + plot_height / 2)
