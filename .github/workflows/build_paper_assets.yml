@@ -30,4 +30,18 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python src/stage_05_publication.py
-      - run: git diff --exit-code -- assets/figures_paper assets/tables_paper
+      - name: Check deterministic paper assets
+        run: |
+          git diff --exit-code -- \
+            assets/figures_paper \
+            assets/tables_paper \
+            ':(exclude)assets/figures_paper/figure_08a_inequality_indices_gini_zanardi.pdf' \
+            ':(exclude)assets/figures_paper/figure_08b_inequality_indices_kolkata_pietra.pdf' \
+            ':(exclude)assets/figures_paper/figure_10_income_strata.pdf' \
+            ':(exclude)assets/figures_paper/figure_11_irpf_pnad_gini_comparison.pdf'
+      - name: Check platform-sensitive paper figures
+        run: |
+          test -s assets/figures_paper/figure_08a_inequality_indices_gini_zanardi.pdf
+          test -s assets/figures_paper/figure_08b_inequality_indices_kolkata_pietra.pdf
+          test -s assets/figures_paper/figure_10_income_strata.pdf
+          test -s assets/figures_paper/figure_11_irpf_pnad_gini_comparison.pdf

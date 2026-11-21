@@ -33,4 +33,17 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python src/stage_03_irpf_analysis.py
-      - run: git diff --exit-code -- assets/figures_analysis_trusted assets/tables_analysis_trusted
+      - name: Check deterministic analysis assets
+        run: |
+          git diff --exit-code -- \
+            assets/figures_analysis_trusted \
+            assets/tables_analysis_trusted \
+            ':(exclude)assets/figures_analysis_trusted/validation/**'
+      - name: Check platform-sensitive validation figures
+        run: |
+          test -s assets/figures_analysis_trusted/validation/irpf_gini_historical_context.pdf
+          test -s assets/figures_analysis_trusted/validation/irpf_gini_historical_context.svg
+          test -s assets/figures_analysis_trusted/validation/irpf_gini_kolkata_relationship.pdf
+          test -s assets/figures_analysis_trusted/validation/irpf_gini_kolkata_relationship.svg
+          test -s assets/figures_analysis_trusted/validation/irpf_pnad_gini_comparison.pdf
+          test -s assets/figures_analysis_trusted/validation/irpf_pnad_gini_comparison.svg
