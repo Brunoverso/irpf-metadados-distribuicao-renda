@@ -6,7 +6,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
 .axis{font-size:34px;fill:#30343a}
 .tick{font-size:30px;fill:#4a4f55}
 .note{font-size:27px;fill:#4a4f55}
-.bar{fill:#2f6f9f}
+.bar{fill:#f2c94c}
 .bar:hover{fill:#c85a28}
 .grid{stroke:#d8dde3;stroke-width:1}
 .frame{stroke:#7f8790;stroke-width:1;fill:none}
@@ -28,29 +28,29 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
 <line x1="150" y1="180.0" x2="1540" y2="180.0" class="grid"/>
 <text x="132.0" y="190.0" class="tick" text-anchor="end">5M</text>
 <rect x="150" y="180" width="1390" height="530" class="frame"/>
-<rect class="bar" x="152.5" y="218.7" width="121.4" height="491.3"><title>0 a 12: 4.634.932</title></rect>
-<text class="tick" transform="translate(213.2,752.0) rotate(58)" text-anchor="start">0 a 12</text>
-<rect class="bar" x="278.9" y="453.7" width="121.4" height="256.3"><title>12 a 18: 2.417.918</title></rect>
-<text class="tick" transform="translate(339.5,752.0) rotate(58)" text-anchor="start">12 a 18</text>
-<rect class="bar" x="405.2" y="593.3" width="121.4" height="116.7"><title>18 a 24: 1.101.018</title></rect>
-<text class="tick" transform="translate(465.9,752.0) rotate(58)" text-anchor="start">18 a 24</text>
-<rect class="bar" x="531.6" y="640.2" width="121.4" height="69.8"><title>24 a 30: 658.598</title></rect>
-<text class="tick" transform="translate(592.3,752.0) rotate(58)" text-anchor="start">24 a 30</text>
-<rect class="bar" x="658.0" y="666.2" width="121.4" height="43.8"><title>30 a 36: 413.172</title></rect>
-<text class="tick" transform="translate(718.6,752.0) rotate(58)" text-anchor="start">30 a 36</text>
-<rect class="bar" x="784.3" y="657.8" width="121.4" height="52.2"><title>36 a 48: 492.834</title></rect>
-<text class="tick" transform="translate(845.0,752.0) rotate(58)" text-anchor="start">36 a 48</text>
-<rect class="bar" x="910.7" y="682.3" width="121.4" height="27.7"><title>48 a 60: 261.709</title></rect>
-<text class="tick" transform="translate(971.4,752.0) rotate(58)" text-anchor="start">48 a 60</text>
-<rect class="bar" x="1037.0" y="694.1" width="121.4" height="15.9"><title>60 a 72: 149.791</title></rect>
-<text class="tick" transform="translate(1097.7,752.0) rotate(58)" text-anchor="start">60 a 72</text>
-<rect class="bar" x="1163.4" y="693.7" width="121.4" height="16.3"><title>72 a 96: 154.140</title></rect>
-<text class="tick" transform="translate(1224.1,752.0) rotate(58)" text-anchor="start">72 a 96</text>
-<rect class="bar" x="1289.8" y="702.5" width="121.4" height="7.5"><title>96 a 120: 70.929</title></rect>
-<text class="tick" transform="translate(1350.5,752.0) rotate(58)" text-anchor="start">96 a 120</text>
-<rect class="bar" x="1416.1" y="700.3" width="121.4" height="9.7"><title>Mais de 120: 91.042</title></rect>
-<text class="tick" transform="translate(1476.8,752.0) rotate(58)" text-anchor="start">Mais de 120</text>
-<text x="845.0" y="1055.0" class="axis" text-anchor="middle">Published income brackets (R$ 1,00; fonte rotula faixas em R$ 1.000 anuais)</text>
+<rect class="bar" x="152.5" y="218.7" width="121.4" height="491.3"><title>0 to 12: 4.634.932</title></rect>
+<text class="tick" transform="translate(213.2,752.0) rotate(58)" text-anchor="start">0 to 12</text>
+<rect class="bar" x="278.9" y="453.7" width="121.4" height="256.3"><title>12 to 18: 2.417.918</title></rect>
+<text class="tick" transform="translate(339.5,752.0) rotate(58)" text-anchor="start">12 to 18</text>
+<rect class="bar" x="405.2" y="593.3" width="121.4" height="116.7"><title>18 to 24: 1.101.018</title></rect>
+<text class="tick" transform="translate(465.9,752.0) rotate(58)" text-anchor="start">18 to 24</text>
+<rect class="bar" x="531.6" y="640.2" width="121.4" height="69.8"><title>24 to 30: 658.598</title></rect>
+<text class="tick" transform="translate(592.3,752.0) rotate(58)" text-anchor="start">24 to 30</text>
+<rect class="bar" x="658.0" y="666.2" width="121.4" height="43.8"><title>30 to 36: 413.172</title></rect>
+<text class="tick" transform="translate(718.6,752.0) rotate(58)" text-anchor="start">30 to 36</text>
+<rect class="bar" x="784.3" y="657.8" width="121.4" height="52.2"><title>36 to 48: 492.834</title></rect>
+<text class="tick" transform="translate(845.0,752.0) rotate(58)" text-anchor="start">36 to 48</text>
+<rect class="bar" x="910.7" y="682.3" width="121.4" height="27.7"><title>48 to 60: 261.709</title></rect>
+<text class="tick" transform="translate(971.4,752.0) rotate(58)" text-anchor="start">48 to 60</text>
+<rect class="bar" x="1037.0" y="694.1" width="121.4" height="15.9"><title>60 to 72: 149.791</title></rect>
+<text class="tick" transform="translate(1097.7,752.0) rotate(58)" text-anchor="start">60 to 72</text>
+<rect class="bar" x="1163.4" y="693.7" width="121.4" height="16.3"><title>72 to 96: 154.140</title></rect>
+<text class="tick" transform="translate(1224.1,752.0) rotate(58)" text-anchor="start">72 to 96</text>
+<rect class="bar" x="1289.8" y="702.5" width="121.4" height="7.5"><title>96 to 120: 70.929</title></rect>
+<text class="tick" transform="translate(1350.5,752.0) rotate(58)" text-anchor="start">96 to 120</text>
+<rect class="bar" x="1416.1" y="700.3" width="121.4" height="9.7"><title>Over 120: 91.042</title></rect>
+<text class="tick" transform="translate(1476.8,752.0) rotate(58)" text-anchor="start">Over 120</text>
+<text x="845.0" y="1055.0" class="axis" text-anchor="middle">Published income brackets (annual R$ 1; source brackets in R$ 1,000)</text>
 <text class="axis" transform="translate(48,445.0) rotate(-90)" text-anchor="middle">Filers</text>
 <text x="50.0" y="1162.0" class="note">Endnote [57] is listed in the PDF endnotes and manifest.</text>
 </svg>

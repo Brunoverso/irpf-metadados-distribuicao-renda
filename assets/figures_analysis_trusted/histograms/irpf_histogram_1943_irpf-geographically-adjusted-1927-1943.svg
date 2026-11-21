@@ -6,7 +6,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
 .axis{font-size:34px;fill:#30343a}
 .tick{font-size:30px;fill:#4a4f55}
 .note{font-size:27px;fill:#4a4f55}
-.bar{fill:#2f6f9f}
+.bar{fill:#f2c94c}
 .bar:hover{fill:#c85a28}
 .grid{stroke:#d8dde3;stroke-width:1}
 .frame{stroke:#7f8790;stroke-width:1;fill:none}

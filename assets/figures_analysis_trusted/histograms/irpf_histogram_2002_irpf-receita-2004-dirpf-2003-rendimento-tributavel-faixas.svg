@@ -6,7 +6,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
 .axis{font-size:34px;fill:#30343a}
 .tick{font-size:30px;fill:#4a4f55}
 .note{font-size:27px;fill:#4a4f55}
-.bar{fill:#2f6f9f}
+.bar{fill:#f2c94c}
 .bar:hover{fill:#c85a28}
 .grid{stroke:#d8dde3;stroke-width:1}
 .frame{stroke:#7f8790;stroke-width:1;fill:none}
@@ -26,21 +26,21 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
 <line x1="150" y1="180.0" x2="1540" y2="180.0" class="grid"/>
 <text x="132.0" y="190.0" class="tick" text-anchor="end">8M</text>
 <rect x="150" y="180" width="1390" height="530" class="frame"/>
-<rect class="bar" x="152.5" y="283.4" width="193.6" height="426.6"><title>Ate R$ 1.000,00: 6.438.609</title></rect>
-<text class="tick" transform="translate(249.3,752.0) rotate(58)" text-anchor="start">Ate R$ 1.000,00</text>
-<rect class="bar" x="351.1" y="420.0" width="193.6" height="290.0"><title>De R$ 1.000,00 ate R$ 1.500,00: 4.377.834</title></rect>
-<text class="tick" transform="translate(447.9,752.0) rotate(58)" text-anchor="start">De R$ 1.000,00 ate R$...</text>
-<rect class="bar" x="549.6" y="541.4" width="193.6" height="168.6"><title>De R$ 1.500,00 ate R$ 2.500,00: 2.545.554</title></rect>
-<text class="tick" transform="translate(646.4,752.0) rotate(58)" text-anchor="start">De R$ 1.500,00 ate R$...</text>
-<rect class="bar" x="748.2" y="622.5" width="193.6" height="87.5"><title>De R$ 2.500,00 ate R$ 4.000,00: 1.320.174</title></rect>
-<text class="tick" transform="translate(845.0,752.0) rotate(58)" text-anchor="start">De R$ 2.500,00 ate R$...</text>
-<rect class="bar" x="946.8" y="667.2" width="193.6" height="42.8"><title>De R$ 4.000,00 ate R$ 6.000,00: 646.641</title></rect>
-<text class="tick" transform="translate(1043.6,752.0) rotate(58)" text-anchor="start">De R$ 4.000,00 ate R$...</text>
-<rect class="bar" x="1145.4" y="681.2" width="193.6" height="28.8"><title>De R$ 6.000,00 ate R$ 10.000,00: 434.070</title></rect>
-<text class="tick" transform="translate(1242.1,752.0) rotate(58)" text-anchor="start">De R$ 6.000,00 ate R$...</text>
-<rect class="bar" x="1343.9" y="696.6" width="193.6" height="13.4"><title>Acima de R$ 10.000,00: 202.658</title></rect>
-<text class="tick" transform="translate(1440.7,752.0) rotate(58)" text-anchor="start">Acima de R$ 10.000,00</text>
-<text x="845.0" y="1055.0" class="axis" text-anchor="middle">Published income brackets (R$ 1,00 mensais na fonte; limites anuais derivados x12)</text>
+<rect class="bar" x="152.5" y="283.4" width="193.6" height="426.6"><title>Up to R$ 1.000,00: 6.438.609</title></rect>
+<text class="tick" transform="translate(249.3,752.0) rotate(58)" text-anchor="start">Up to R$ 1.000,00</text>
+<rect class="bar" x="351.1" y="420.0" width="193.6" height="290.0"><title>R$ 1.000,00 to R$ 1.500,00: 4.377.834</title></rect>
+<text class="tick" transform="translate(447.9,752.0) rotate(58)" text-anchor="start">R$ 1.000,00 to R$ 1.5...</text>
+<rect class="bar" x="549.6" y="541.4" width="193.6" height="168.6"><title>R$ 1.500,00 to R$ 2.500,00: 2.545.554</title></rect>
+<text class="tick" transform="translate(646.4,752.0) rotate(58)" text-anchor="start">R$ 1.500,00 to R$ 2.5...</text>
+<rect class="bar" x="748.2" y="622.5" width="193.6" height="87.5"><title>R$ 2.500,00 to R$ 4.000,00: 1.320.174</title></rect>
+<text class="tick" transform="translate(845.0,752.0) rotate(58)" text-anchor="start">R$ 2.500,00 to R$ 4.0...</text>
+<rect class="bar" x="946.8" y="667.2" width="193.6" height="42.8"><title>R$ 4.000,00 to R$ 6.000,00: 646.641</title></rect>
+<text class="tick" transform="translate(1043.6,752.0) rotate(58)" text-anchor="start">R$ 4.000,00 to R$ 6.0...</text>
+<rect class="bar" x="1145.4" y="681.2" width="193.6" height="28.8"><title>R$ 6.000,00 to R$ 10.000,00: 434.070</title></rect>
+<text class="tick" transform="translate(1242.1,752.0) rotate(58)" text-anchor="start">R$ 6.000,00 to R$ 10....</text>
+<rect class="bar" x="1343.9" y="696.6" width="193.6" height="13.4"><title>Over R$ 10.000,00: 202.658</title></rect>
+<text class="tick" transform="translate(1440.7,752.0) rotate(58)" text-anchor="start">Over R$ 10.000,00</text>
+<text x="845.0" y="1055.0" class="axis" text-anchor="middle">Published income brackets (monthly R$ 1; annual limits derived x12)</text>
 <text class="axis" transform="translate(48,445.0) rotate(-90)" text-anchor="middle">Filers</text>
 <text x="50.0" y="1162.0" class="note">Endnote [60] is listed in the PDF endnotes and manifest.</text>
 </svg>

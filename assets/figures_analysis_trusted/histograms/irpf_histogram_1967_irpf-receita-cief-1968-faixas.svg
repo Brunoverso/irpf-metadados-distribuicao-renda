@@ -6,7 +6,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
 .axis{font-size:34px;fill:#30343a}
 .tick{font-size:30px;fill:#4a4f55}
 .note{font-size:27px;fill:#4a4f55}
-.bar{fill:#2f6f9f}
+.bar{fill:#f2c94c}
 .bar:hover{fill:#c85a28}
 .grid{stroke:#d8dde3;stroke-width:1}
 .frame{stroke:#7f8790;stroke-width:1;fill:none}
@@ -28,32 +28,32 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
 <line x1="150" y1="180.0" x2="1540" y2="180.0" class="grid"/>
 <text x="132.0" y="190.0" class="tick" text-anchor="end">100k</text>
 <rect x="150" y="180" width="1390" height="530" class="frame"/>
-<rect class="bar" x="152.5" y="206.3" width="101.9" height="503.7"><title>Ate 2.599: 95.043</title></rect>
-<text class="tick" transform="translate(203.5,752.0) rotate(58)" text-anchor="start">Ate 2.599</text>
-<rect class="bar" x="259.4" y="617.1" width="101.9" height="92.9"><title>2.600 a 3.118: 17.532</title></rect>
-<text class="tick" transform="translate(310.4,752.0) rotate(58)" text-anchor="start">2.600 a 3.118</text>
-<rect class="bar" x="366.3" y="510.2" width="101.9" height="199.8"><title>3.119 a 4.158: 37.698</title></rect>
-<text class="tick" transform="translate(417.3,752.0) rotate(58)" text-anchor="start">3.119 a 4.158</text>
-<rect class="bar" x="473.3" y="441.1" width="101.9" height="268.9"><title>4.159 a 5.717: 50.741</title></rect>
-<text class="tick" transform="translate(524.2,752.0) rotate(58)" text-anchor="start">4.159 a 5.717</text>
-<rect class="bar" x="580.2" y="334.2" width="101.9" height="375.8"><title>5.718 a 8.316: 70.915</title></rect>
-<text class="tick" transform="translate(631.2,752.0) rotate(58)" text-anchor="start">5.718 a 8.316</text>
-<rect class="bar" x="687.1" y="362.3" width="101.9" height="347.7"><title>8.317 a 11.434: 65.601</title></rect>
-<text class="tick" transform="translate(738.1,752.0) rotate(58)" text-anchor="start">8.317 a 11.434</text>
-<rect class="bar" x="794.0" y="421.5" width="101.9" height="288.5"><title>11.435 a 15.592: 54.426</title></rect>
-<text class="tick" transform="translate(845.0,752.0) rotate(58)" text-anchor="start">11.435 a 15.592</text>
-<rect class="bar" x="901.0" y="546.0" width="101.9" height="164.0"><title>15.593 a 20.789: 30.938</title></rect>
-<text class="tick" transform="translate(951.9,752.0) rotate(58)" text-anchor="start">15.593 a 20.789</text>
-<rect class="bar" x="1007.9" y="598.5" width="101.9" height="111.5"><title>20.790 a 31.183: 21.038</title></rect>
-<text class="tick" transform="translate(1058.8,752.0) rotate(58)" text-anchor="start">20.790 a 31.183</text>
-<rect class="bar" x="1114.8" y="673.1" width="101.9" height="36.9"><title>31.184 a 41.578: 6.964</title></rect>
-<text class="tick" transform="translate(1165.8,752.0) rotate(58)" text-anchor="start">31.184 a 41.578</text>
-<rect class="bar" x="1221.7" y="686.0" width="101.9" height="24.0"><title>41.579 a 62.366: 4.530</title></rect>
-<text class="tick" transform="translate(1272.7,752.0) rotate(58)" text-anchor="start">41.579 a 62.366</text>
-<rect class="bar" x="1328.7" y="702.4" width="101.9" height="7.6"><title>62.367 a 83.155: 1.442</title></rect>
-<text class="tick" transform="translate(1379.6,752.0) rotate(58)" text-anchor="start">62.367 a 83.155</text>
-<rect class="bar" x="1435.6" y="702.6" width="101.9" height="7.4"><title>Acima de 83.155: 1.388</title></rect>
-<text class="tick" transform="translate(1486.5,752.0) rotate(58)" text-anchor="start">Acima de 83.155</text>
+<rect class="bar" x="152.5" y="206.3" width="101.9" height="503.7"><title>Up to 2.599: 95.043</title></rect>
+<text class="tick" transform="translate(203.5,752.0) rotate(58)" text-anchor="start">Up to 2.599</text>
+<rect class="bar" x="259.4" y="617.1" width="101.9" height="92.9"><title>2.600 to 3.118: 17.532</title></rect>
+<text class="tick" transform="translate(310.4,752.0) rotate(58)" text-anchor="start">2.600 to 3.118</text>
+<rect class="bar" x="366.3" y="510.2" width="101.9" height="199.8"><title>3.119 to 4.158: 37.698</title></rect>
+<text class="tick" transform="translate(417.3,752.0) rotate(58)" text-anchor="start">3.119 to 4.158</text>
+<rect class="bar" x="473.3" y="441.1" width="101.9" height="268.9"><title>4.159 to 5.717: 50.741</title></rect>
+<text class="tick" transform="translate(524.2,752.0) rotate(58)" text-anchor="start">4.159 to 5.717</text>
+<rect class="bar" x="580.2" y="334.2" width="101.9" height="375.8"><title>5.718 to 8.316: 70.915</title></rect>
+<text class="tick" transform="translate(631.2,752.0) rotate(58)" text-anchor="start">5.718 to 8.316</text>
+<rect class="bar" x="687.1" y="362.3" width="101.9" height="347.7"><title>8.317 to 11.434: 65.601</title></rect>
+<text class="tick" transform="translate(738.1,752.0) rotate(58)" text-anchor="start">8.317 to 11.434</text>
+<rect class="bar" x="794.0" y="421.5" width="101.9" height="288.5"><title>11.435 to 15.592: 54.426</title></rect>
+<text class="tick" transform="translate(845.0,752.0) rotate(58)" text-anchor="start">11.435 to 15.592</text>
+<rect class="bar" x="901.0" y="546.0" width="101.9" height="164.0"><title>15.593 to 20.789: 30.938</title></rect>
+<text class="tick" transform="translate(951.9,752.0) rotate(58)" text-anchor="start">15.593 to 20.789</text>
+<rect class="bar" x="1007.9" y="598.5" width="101.9" height="111.5"><title>20.790 to 31.183: 21.038</title></rect>
+<text class="tick" transform="translate(1058.8,752.0) rotate(58)" text-anchor="start">20.790 to 31.183</text>
+<rect class="bar" x="1114.8" y="673.1" width="101.9" height="36.9"><title>31.184 to 41.578: 6.964</title></rect>
+<text class="tick" transform="translate(1165.8,752.0) rotate(58)" text-anchor="start">31.184 to 41.578</text>
+<rect class="bar" x="1221.7" y="686.0" width="101.9" height="24.0"><title>41.579 to 62.366: 4.530</title></rect>
+<text class="tick" transform="translate(1272.7,752.0) rotate(58)" text-anchor="start">41.579 to 62.366</text>
+<rect class="bar" x="1328.7" y="702.4" width="101.9" height="7.6"><title>62.367 to 83.155: 1.442</title></rect>
+<text class="tick" transform="translate(1379.6,752.0) rotate(58)" text-anchor="start">62.367 to 83.155</text>
+<rect class="bar" x="1435.6" y="702.6" width="101.9" height="7.4"><title>Over 83.155: 1.388</title></rect>
+<text class="tick" transform="translate(1486.5,752.0) rotate(58)" text-anchor="start">Over 83.155</text>
 <text x="845.0" y="1055.0" class="axis" text-anchor="middle">Published income brackets (NCr$ 1,00)</text>
 <text class="axis" transform="translate(48,445.0) rotate(-90)" text-anchor="middle">Taxpayers</text>
 <text x="50.0" y="1162.0" class="note">Endnote [34] is listed in the PDF endnotes and manifest.</text>

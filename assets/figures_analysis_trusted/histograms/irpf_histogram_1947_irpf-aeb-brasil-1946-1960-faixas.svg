@@ -6,7 +6,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
 .axis{font-size:34px;fill:#30343a}
 .tick{font-size:30px;fill:#4a4f55}
 .note{font-size:27px;fill:#4a4f55}
-.bar{fill:#2f6f9f}
+.bar{fill:#f2c94c}
 .bar:hover{fill:#c85a28}
 .grid{stroke:#d8dde3;stroke-width:1}
 .frame{stroke:#7f8790;stroke-width:1;fill:none}
@@ -25,36 +25,36 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#202124}
 <line x1="150" y1="180.0" x2="1540" y2="180.0" class="grid"/>
 <text x="132.0" y="190.0" class="tick" text-anchor="end">80k</text>
 <rect x="150" y="180" width="1390" height="530" class="frame"/>
-<rect class="bar" x="152.5" y="503.6" width="87.7" height="206.4"><title>De mais de 24 a 30: 31.161</title></rect>
-<text class="tick" transform="translate(196.3,752.0) rotate(58)" text-anchor="start">De mais de 24 a 30</text>
-<rect class="bar" x="245.2" y="202.1" width="87.7" height="507.9"><title>De mais de 30 a 60: 76.657</title></rect>
-<text class="tick" transform="translate(289.0,752.0) rotate(58)" text-anchor="start">De mais de 30 a 60</text>
-<rect class="bar" x="337.8" y="538.4" width="87.7" height="171.6"><title>De mais de 60 a 90: 25.908</title></rect>
-<text class="tick" transform="translate(381.7,752.0) rotate(58)" text-anchor="start">De mais de 60 a 90</text>
-<rect class="bar" x="430.5" y="628.9" width="87.7" height="81.1"><title>De mais de 90 a 120: 12.247</title></rect>
-<text class="tick" transform="translate(474.3,752.0) rotate(58)" text-anchor="start">De mais de 90 a 120</text>
-<rect class="bar" x="523.2" y="661.7" width="87.7" height="48.3"><title>De mais de 120 a 150: 7.291</title></rect>
-<text class="tick" transform="translate(567.0,752.0) rotate(58)" text-anchor="start">De mais de 120 a 150</text>
-<rect class="bar" x="615.8" y="665.8" width="87.7" height="44.2"><title>De mais de 150 a 200: 6.665</title></rect>
-<text class="tick" transform="translate(659.7,752.0) rotate(58)" text-anchor="start">De mais de 150 a 200</text>
-<rect class="bar" x="708.5" y="671.9" width="87.7" height="38.1"><title>De mais de 200 a 300: 5.750</title></rect>
-<text class="tick" transform="translate(752.3,752.0) rotate(58)" text-anchor="start">De mais de 200 a 300</text>
-<rect class="bar" x="801.2" y="693.6" width="87.7" height="16.4"><title>De mais de 300 a 400: 2.480</title></rect>
-<text class="tick" transform="translate(845.0,752.0) rotate(58)" text-anchor="start">De mais de 300 a 400</text>
-<rect class="bar" x="893.8" y="701.6" width="87.7" height="8.4"><title>De mais de 400 a 500: 1.267</title></rect>
-<text class="tick" transform="translate(937.7,752.0) rotate(58)" text-anchor="start">De mais de 400 a 500</text>
-<rect class="bar" x="986.5" y="705.1" width="87.7" height="4.9"><title>De mais de 500 a 600: 734</title></rect>
-<text class="tick" transform="translate(1030.3,752.0) rotate(58)" text-anchor="start">De mais de 500 a 600</text>
-<rect class="bar" x="1079.2" y="707.1" width="87.7" height="2.9"><title>De mais de 600 a 700: 433</title></rect>
-<text class="tick" transform="translate(1123.0,752.0) rotate(58)" text-anchor="start">De mais de 600 a 700</text>
-<rect class="bar" x="1171.8" y="705.8" width="87.7" height="4.2"><title>De mais de 700 a 1000: 627</title></rect>
-<text class="tick" transform="translate(1215.7,752.0) rotate(58)" text-anchor="start">De mais de 700 a 1000</text>
-<rect class="bar" x="1264.5" y="706.8" width="87.7" height="3.2"><title>De mais de 1000 a 2000: 480</title></rect>
-<text class="tick" transform="translate(1308.3,752.0) rotate(58)" text-anchor="start">De mais de 1000 a 2000</text>
-<rect class="bar" x="1357.2" y="709.5" width="87.7" height="0.5"><title>De mais de 2000 a 3000: 78</title></rect>
-<text class="tick" transform="translate(1401.0,752.0) rotate(58)" text-anchor="start">De mais de 2000 a 3000</text>
-<rect class="bar" x="1449.8" y="709.7" width="87.7" height="0.3"><title>Mais de 3000: 43</title></rect>
-<text class="tick" transform="translate(1493.7,752.0) rotate(58)" text-anchor="start">Mais de 3000</text>
+<rect class="bar" x="152.5" y="503.6" width="87.7" height="206.4"><title>Over 24 up to 30: 31.161</title></rect>
+<text class="tick" transform="translate(196.3,752.0) rotate(58)" text-anchor="start">Over 24 up to 30</text>
+<rect class="bar" x="245.2" y="202.1" width="87.7" height="507.9"><title>Over 30 up to 60: 76.657</title></rect>
+<text class="tick" transform="translate(289.0,752.0) rotate(58)" text-anchor="start">Over 30 up to 60</text>
+<rect class="bar" x="337.8" y="538.4" width="87.7" height="171.6"><title>Over 60 up to 90: 25.908</title></rect>
+<text class="tick" transform="translate(381.7,752.0) rotate(58)" text-anchor="start">Over 60 up to 90</text>
+<rect class="bar" x="430.5" y="628.9" width="87.7" height="81.1"><title>Over 90 up to 120: 12.247</title></rect>
+<text class="tick" transform="translate(474.3,752.0) rotate(58)" text-anchor="start">Over 90 up to 120</text>
+<rect class="bar" x="523.2" y="661.7" width="87.7" height="48.3"><title>Over 120 up to 150: 7.291</title></rect>
+<text class="tick" transform="translate(567.0,752.0) rotate(58)" text-anchor="start">Over 120 up to 150</text>
+<rect class="bar" x="615.8" y="665.8" width="87.7" height="44.2"><title>Over 150 up to 200: 6.665</title></rect>
+<text class="tick" transform="translate(659.7,752.0) rotate(58)" text-anchor="start">Over 150 up to 200</text>
+<rect class="bar" x="708.5" y="671.9" width="87.7" height="38.1"><title>Over 200 up to 300: 5.750</title></rect>
+<text class="tick" transform="translate(752.3,752.0) rotate(58)" text-anchor="start">Over 200 up to 300</text>
+<rect class="bar" x="801.2" y="693.6" width="87.7" height="16.4"><title>Over 300 up to 400: 2.480</title></rect>
+<text class="tick" transform="translate(845.0,752.0) rotate(58)" text-anchor="start">Over 300 up to 400</text>
+<rect class="bar" x="893.8" y="701.6" width="87.7" height="8.4"><title>Over 400 up to 500: 1.267</title></rect>
+<text class="tick" transform="translate(937.7,752.0) rotate(58)" text-anchor="start">Over 400 up to 500</text>
+<rect class="bar" x="986.5" y="705.1" width="87.7" height="4.9"><title>Over 500 up to 600: 734</title></rect>
+<text class="tick" transform="translate(1030.3,752.0) rotate(58)" text-anchor="start">Over 500 up to 600</text>
+<rect class="bar" x="1079.2" y="707.1" width="87.7" height="2.9"><title>Over 600 up to 700: 433</title></rect>
+<text class="tick" transform="translate(1123.0,752.0) rotate(58)" text-anchor="start">Over 600 up to 700</text>
+<rect class="bar" x="1171.8" y="705.8" width="87.7" height="4.2"><title>Over 700 up to 1000: 627</title></rect>
+<text class="tick" transform="translate(1215.7,752.0) rotate(58)" text-anchor="start">Over 700 up to 1000</text>
+<rect class="bar" x="1264.5" y="706.8" width="87.7" height="3.2"><title>Over 1000 up to 2000: 480</title></rect>
+<text class="tick" transform="translate(1308.3,752.0) rotate(58)" text-anchor="start">Over 1000 up to 2000</text>
+<rect class="bar" x="1357.2" y="709.5" width="87.7" height="0.5"><title>Over 2000 up to 3000: 78</title></rect>
+<text class="tick" transform="translate(1401.0,752.0) rotate(58)" text-anchor="start">Over 2000 up to 3000</text>
+<rect class="bar" x="1449.8" y="709.7" width="87.7" height="0.3"><title>Over 3000: 43</title></rect>
+<text class="tick" transform="translate(1493.7,752.0) rotate(58)" text-anchor="start">Over 3000</text>
 <text x="845.0" y="1055.0" class="axis" text-anchor="middle">Published income brackets (source-published unit)</text>
 <text class="axis" transform="translate(48,445.0) rotate(-90)" text-anchor="middle">Notified individuals</text>
 <text x="50.0" y="1162.0" class="note">Endnote [15] is listed in the PDF endnotes and manifest.</text>
