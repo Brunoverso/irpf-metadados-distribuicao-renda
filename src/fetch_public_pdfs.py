@@ -15,7 +15,7 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_MANIFEST = ROOT / "data" / "raw" / "manifests" / "irpf_raw_pdf_manifest.csv"
-DEFAULT_DESTINATION_ROOT = ROOT / "data" / "raw" / "pdfs"
+DEFAULT_DESTINATION_ROOT = ROOT
 
 PUBLIC_ACCESS_CATEGORY = "public_url_identified"
 DEFAULT_USER_AGENT = (
@@ -193,8 +193,8 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--path-field",
-        choices=("source_root_relative_path", "workspace_relative_path"),
-        default="source_root_relative_path",
+        choices=("repository_path",),
+        default="repository_path",
         help="Manifest path column to recreate under the destination root.",
     )
     parser.add_argument(

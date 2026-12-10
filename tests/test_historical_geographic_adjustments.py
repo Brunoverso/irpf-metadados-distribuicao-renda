@@ -65,6 +65,22 @@ class HistoricalGeographicAdjustmentTest(unittest.TestCase):
         actual = Decimal(row["pedro_replication_factor"])
         self.assertLess(abs(expected - actual), Decimal("0.000000001"))
 
+    def test_1928_geographic_factor_points_to_quadro_15(self) -> None:
+        row = geographic.load_scaling_metadata(geographic.DEFAULT_SCALING_METADATA)[1928]
+        self.assertEqual(row["tax_return_year"], "1929")
+        self.assertEqual(row["weight_source_file"], "data/raw/pdfs/public/impostrenda1924souz.pdf")
+        self.assertEqual((row["pdf_page"], row["printed_page"]), ("41", "37"))
+        self.assertTrue(row["source_table"].startswith("Quadro 15"))
+        self.assertEqual(row["pedro_replication_factor"], "2.792516057")
+
+    def test_scaling_metadata_rejects_a_shifted_row(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            path = Path(temporary) / "scaling.csv"
+            original = geographic.DEFAULT_SCALING_METADATA.read_text(encoding="utf-8")
+            path.write_text(original.replace(";data/raw/pdfs/public/impostrenda1924souz.pdf;41", ";41", 1), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "misaligned scaling metadata"):
+                geographic.load_scaling_metadata(path)
+
     def test_1943_source_table_closes_to_published_four_state_totals(self) -> None:
         bracket_source_rows = geographic.read_csv(geographic.DEFAULT_AEB_FOUR_STATES_BRACKETS)
         total_source_rows = geographic.read_csv(geographic.DEFAULT_AEB_FOUR_STATES_TOTALS)

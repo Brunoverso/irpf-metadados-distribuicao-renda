@@ -2,7 +2,7 @@
 
 This directory contains the source and monetary metadata used throughout the pipeline.
 
-- `irpf_distribution_source_metadata_yearly.csv`: one row per calendar year from 1927 through 2024, including project coverage, Souza Table 4 coverage, geographic scope, income concept, bibliographic reference, public link, local source, page, table, and methodological notes.
+- `irpf_distribution_source_metadata_yearly.csv`: one row per calendar year from 1927 through 2024, including project coverage, Souza Table 4 coverage, geographic scope, income concept, bibliographic reference, public link, repository source document, page, table, and methodological notes.
 - `irpf_historical_geographic_scaling_1927_1943.csv`: collection shares and geographic expansion factors used to reproduce the early national estimates from regional source tables. The 1943 row preserves both the source-recomputed share and Souza's reported replication factor.
 - `usd_2024_conversion_factors.csv`: annual exchange-rate and U.S. CPI factors, method identifiers, source series, target-year multiplier, and data-availability status.
 

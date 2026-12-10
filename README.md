@@ -67,6 +67,9 @@ python src/build_release_manifest.py
 
 ## Citation and archival release
 
+See the [reproduction guide](REPRODUCIBILITY.md) for the path from original
+publications and versioned transcriptions to the analytical Parquets.
+
 This repository is under active development. Citation metadata are provided in [`CITATION.cff`](CITATION.cff). A versioned research dataset will be deposited in Zenodo so that the analytical package can receive a DOI; release-specific files and checksums are documented under `data/analytics/`.
 
 The repository software is released under the MIT License. Original publications and source PDFs remain attributable to and governed by their respective institutions and rights holders.

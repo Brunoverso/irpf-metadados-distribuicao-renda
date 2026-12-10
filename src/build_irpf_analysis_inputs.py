@@ -105,7 +105,7 @@ def map_adjusted_row(
             "tipo_rendimento": "estimated national net income",
             "fonte": clean(row.get("distribution_source")),
             "url_fonte": clean(row.get("distribution_source_url")),
-            "arquivo_fonte": clean(row.get("distribution_source_file")),
+            "source_document": clean(row.get("distribution_source_file")),
             "pagina_pdf": clean(row.get("distribution_pdf_page")),
             "pagina_impressa": clean(row.get("distribution_printed_page")),
             "quadro": "Geographically adjusted distribution",

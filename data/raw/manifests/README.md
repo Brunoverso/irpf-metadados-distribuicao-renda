@@ -4,10 +4,10 @@ This folder stores manifests for raw source files used by the project.
 
 ## Files
 
-- `irpf_raw_pdf_manifest.csv`: one row per local raw PDF file in the research workspace, with relative paths, SHA-256 checksums, file sizes, known public URLs, metadata links, and redistribution notes.
+- `irpf_raw_pdf_manifest.csv`: one row per versioned raw PDF file, with its repository path, SHA-256 checksum, file size, known public URLs, metadata links, and source classification.
 - `irpf_raw_pdf_manifest_summary.md`: generated summary of the PDF manifest.
 
-The manifest documents the local corpus and the raw PDFs versioned in this repository through Git LFS. Rows classified as `public_url_identified` can be fetched into the ignored local cache with:
+The manifest documents the raw PDFs versioned in this repository through Git LFS. Rows classified as `public_url_identified` can be fetched into the ignored cache with:
 
 ```powershell
 python src/fetch_public_pdfs.py

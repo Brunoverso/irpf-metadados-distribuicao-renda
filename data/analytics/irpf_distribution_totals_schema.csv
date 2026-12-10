@@ -26,8 +26,7 @@ totals,tipo_rendimento,string,See data/trusted/irpf_distribution_data_dictionary
 totals,metodo_pessoas,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,80,2
 totals,fonte,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,5,66
 totals,url_fonte,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,63,19
-totals,arquivo_fonte,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,23,49
-totals,arquivo_imagem_tabela,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,35,46
+totals,source_document,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,0,68
 totals,pagina_pdf,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,32,41
 totals,pagina_impressa,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,32,40
 totals,quadro,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,46,15
@@ -100,15 +99,12 @@ totals,contribuintes_subcategorias_soma_faixas,string,See data/trusted/irpf_dist
 totals,contribuintes_total_menos_subcategorias_soma_faixas,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,url_archive,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,58,26
 totals,url_pdf,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,59,25
-totals,arquivo_ocr,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,63,21
 totals,pagina_pdf_monetaria,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,91,3
 totals,pagina_impressa_monetaria,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,91,3
 totals,quadro_monetario,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,91,3
-totals,arquivo_imagem_monetaria,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,90,4
 totals,pagina_pdf_contribuintes,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,91,3
 totals,pagina_impressa_contribuintes,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,91,3
 totals,quadro_contribuintes,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,91,3
-totals,arquivo_imagem_contribuintes,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,90,4
 totals,rendimento_bruto_total_cr_mil_total_publicado,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,rendimento_bruto_total_cr_mil_soma_faixas,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,85,9
 totals,rendimento_bruto_total_cr_mil_diferenca_total_menos_faixas,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,85,7
@@ -157,8 +153,6 @@ totals,declarantes_renda_liquida_negativa_total_publicado,string,See data/truste
 totals,renda_liquida_negativa_cr_mil_publicada,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,86,8
 totals,renda_liquida_positiva_cr_mil_soma_origem,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,86,8
 totals,url_cinii,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,79,2
-totals,arquivo_imagem_tabela_a,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,91,3
-totals,arquivo_imagem_tabela_b,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,91,3
 totals,pagina_pdf_a,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,91,3
 totals,pagina_impressa_a,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,91,3
 totals,pagina_pdf_b,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,91,3
@@ -184,10 +178,6 @@ totals,declarantes_mct_total_publicado,string,See data/trusted/irpf_distribution
 totals,renda_liquida_mct_cr_mil_total_publicado,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,90,4
 totals,declarantes_mso_total_publicado,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,90,4
 totals,renda_liquida_mso_cr_mil_total_publicado,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,90,4
-totals,arquivo_imagem_mct_a,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,90,4
-totals,arquivo_imagem_mct_b,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,90,4
-totals,arquivo_imagem_mso_a,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,90,4
-totals,arquivo_imagem_mso_b,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,90,4
 totals,pagina_pdf_mct_a,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,90,4
 totals,pagina_impressa_mct_a,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,90,4
 totals,pagina_pdf_mct_b,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,90,4
@@ -268,7 +258,6 @@ totals,renda_liquida_acima_146000_cr_mil_diferenca_total_menos_faixas,string,See
 totals,desconto_padrao_cr_mil_publicado,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,88,6
 totals,desconto_padrao_cr_mil_soma_faixas,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,88,6
 totals,desconto_padrao_cr_mil_diferenca_total_menos_faixas,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,88,5
-totals,arquivo_ocr_xml,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,81,7
 totals,renda_liquida_zero_a_2818000_declarantes_publicado,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,renda_liquida_zero_a_2818000_declarantes_soma_faixas,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,renda_liquida_zero_a_2818000_declarantes_diferenca_total_menos_faixas,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
@@ -320,7 +309,6 @@ totals,desconto_na_fonte_ncr_diferenca_total_menos_faixas,string,See data/truste
 totals,renda_liquida_media_ncr,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,ano_exercicio_inferido,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,fonte_bloco,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,70,23
-totals,arquivo_texto_extraido,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,90,4
 totals,total_declaracoes_publicado,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,total_declaracoes_soma_faixas,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,diferenca_declaracoes,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
@@ -497,7 +485,6 @@ totals,abatimentos_total_cr_mil_diferenca_total_menos_faixas,string,See data/tru
 totals,folha_scandata,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,91,3
 totals,fonte_cruzamento,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,url_fonte_cruzamento,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
-totals,arquivo_fonte_cruzamento,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,abatimentos_cr_mil_total_publicado,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,91,3
 totals,abatimentos_cr_mil_soma_faixas,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,91,3
 totals,abatimentos_cr_mil_diferenca_total_menos_faixas,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,91,2
@@ -521,10 +508,6 @@ totals,contribuintes_solteiros_viuvos_total_publicado,string,See data/trusted/ir
 totals,contribuintes_solteiros_viuvos_soma_faixas,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,contribuintes_solteiros_viuvos_diferenca_total_menos_faixas,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,url_pdf_original,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
-totals,arquivo_imagem_quadro_04,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
-totals,arquivo_imagem_quadro_05,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
-totals,arquivo_imagem_tabela_ii_a,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
-totals,arquivo_imagem_tabela_iii_a,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,pagina_pdf_quadro_04,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,pagina_pdf_quadro_05,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,pagina_pdf_tabela_ii_a,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
@@ -546,8 +529,6 @@ totals,url_pdf_view,string,See data/trusted/irpf_distribution_data_dictionary.cs
 totals,url_pdf_download,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,73,20
 totals,url_xlsx_view,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,75,19
 totals,url_xlsx_download,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,75,19
-totals,arquivo_pdf,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,75,19
-totals,arquivo_xlsx,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,75,19
 totals,pagina_pdf_tabela,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,75,7
 totals,pagina_impressa_tabela,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,75,5
 totals,aba_planilha,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,75,7
@@ -617,8 +598,6 @@ totals,fonte_primaria_validacao,string,See data/trusted/irpf_distribution_data_d
 totals,url_torres,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,url_primaria_archive,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,url_primaria_original,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
-totals,arquivo_fonte_primaria,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
-totals,arquivo_texto_primaria,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,numero_cortes_acumulados,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,numero_intervalos_derivados,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2
 totals,numero_declaracoes_total_torres,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_totals_all_sources.csv,False,93,92,2

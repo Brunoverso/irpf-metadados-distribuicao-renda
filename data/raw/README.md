@@ -2,9 +2,9 @@
 
 This directory preserves original documentary evidence and its provenance.
 
-- `manifests/irpf_raw_pdf_manifest.csv` records file paths, public links, checksums, sizes, source classifications, and redistribution notes.
+- `manifests/irpf_raw_pdf_manifest.csv` records file paths, public links, checksums, sizes, and source classifications.
 - `pdfs/public/` contains publications with a documented public origin.
-- `pdfs/local/` contains locally collected research material whose public origin or redistribution status must remain documented.
+- `pdfs/archived/` contains versioned research material without a public URL recorded in the current metadata.
 - `pdfs/cache/`, `pdfs/private/`, and `pdfs/tmp/` are ignored working locations.
 
 PDFs are tracked with Git LFS. The manifest can be rebuilt with:

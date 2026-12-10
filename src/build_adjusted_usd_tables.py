@@ -60,7 +60,7 @@ META_FIELDS = [
     "tipo_rendimento_faixa",
     "fonte",
     "url_fonte",
-    "arquivo_fonte",
+    "source_document",
     "pagina_pdf",
     "pagina_impressa",
     "quadro",

@@ -13,8 +13,7 @@
 *.svg text eol=lf
 *.pdf binary
 *.parquet binary
-data/raw/pdfs/local/*.pdf filter=lfs diff=lfs merge=lfs -text
-data/raw/pdfs/local/**/*.pdf filter=lfs diff=lfs merge=lfs -text
+data/raw/pdfs/archived/**/*.pdf filter=lfs diff=lfs merge=lfs -text
 data/raw/pdfs/public/*.pdf filter=lfs diff=lfs merge=lfs -text
 data/raw/pdfs/public/**/*.pdf filter=lfs diff=lfs merge=lfs -text
 *.png binary

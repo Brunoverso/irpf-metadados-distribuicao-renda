@@ -28,8 +28,7 @@ brackets,tipo_rendimento,string,See data/trusted/irpf_distribution_data_dictiona
 brackets,metodo_pessoas,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1131,2
 brackets,fonte,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,134,66
 brackets,url_fonte,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,901,19
-brackets,arquivo_fonte,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,398,49
-brackets,arquivo_imagem_tabela,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,452,52
+brackets,source_document,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,0,68
 brackets,pagina_pdf,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,457,46
 brackets,pagina_impressa,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,457,45
 brackets,quadro,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,672,18
@@ -78,15 +77,12 @@ brackets,contribuintes_subcategorias_soma,string,See data/trusted/irpf_distribut
 brackets,contribuintes_subcategorias_diferenca_total_menos_soma,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1284,3
 brackets,url_archive,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,858,26
 brackets,url_pdf,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,869,25
-brackets,arquivo_ocr,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,928,21
 brackets,pagina_pdf_monetaria,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1269,3
 brackets,pagina_impressa_monetaria,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1269,3
 brackets,quadro_monetario,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1269,3
-brackets,arquivo_imagem_monetaria,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1254,4
 brackets,pagina_pdf_contribuintes,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1269,3
 brackets,pagina_impressa_contribuintes,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1269,3
 brackets,quadro_contribuintes,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1269,3
-brackets,arquivo_imagem_contribuintes,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1254,4
 brackets,rendimento_bruto_total_cr_mil,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1174,129
 brackets,deducao_cedular_calculada_cr_mil,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1287,16
 brackets,imposto_retido_na_fonte_cr_mil,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1287,16
@@ -147,7 +143,6 @@ brackets,renda_liquida_zero_a_146000_cr_mil,string,See data/trusted/irpf_distrib
 brackets,renda_liquida_acima_146000_declarantes,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1288,15
 brackets,renda_liquida_acima_146000_cr_mil,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1288,15
 brackets,desconto_padrao_cr_mil,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1232,71
-brackets,arquivo_ocr_xml,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1150,7
 brackets,renda_liquida_zero_a_2818000_declarantes,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1288,15
 brackets,renda_liquida_zero_a_2818000_cr_mil,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1288,15
 brackets,renda_liquida_acima_2818000_declarantes,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1288,15
@@ -175,7 +170,6 @@ brackets,imposto_progressivo_ncr,string,See data/trusted/irpf_distribution_data_
 brackets,desconto_na_fonte_ncr,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1289,14
 brackets,ano_exercicio_inferido,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1292,2
 brackets,fonte_bloco,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,899,23
-brackets,arquivo_texto_extraido,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1274,4
 brackets,tabela,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1021,8
 brackets,faixa_renda_bruta_anual_publicada,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1292,11
 brackets,limite_inferior_anual_rs_publicado,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1292,11
@@ -265,8 +259,6 @@ brackets,folha_contribuintes_scandata,string,See data/trusted/irpf_distribution_
 brackets,imposto_progressivo_cr_mil,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1287,16
 brackets,desconto_na_fonte_cr_mil,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1287,16
 brackets,url_pdf_original,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1291,2
-brackets,arquivo_imagem_declarantes,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1291,2
-brackets,arquivo_imagem_rendimento,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1291,2
 brackets,pagina_pdf_declarantes,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1291,2
 brackets,pagina_pdf_rendimento,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1291,2
 brackets,pagina_impressa_declarantes,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1291,2
@@ -284,8 +276,6 @@ brackets,url_pdf_view,string,See data/trusted/irpf_distribution_data_dictionary.
 brackets,url_pdf_download,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,998,20
 brackets,url_xlsx_view,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1038,19
 brackets,url_xlsx_download,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1038,19
-brackets,arquivo_pdf,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1038,19
-brackets,arquivo_xlsx,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1038,19
 brackets,pagina_pdf_tabela,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1038,7
 brackets,pagina_impressa_tabela,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1038,5
 brackets,aba_planilha,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1038,7
@@ -397,8 +387,6 @@ brackets,fonte_primaria_validacao,string,See data/trusted/irpf_distribution_data
 brackets,url_torres,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1220,2
 brackets,url_primaria_archive,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1220,2
 brackets,url_primaria_original,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1220,2
-brackets,arquivo_fonte_primaria,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1220,2
-brackets,arquivo_texto_primaria,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1220,2
 brackets,codigo_corte,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1261,42
 brackets,ordem_corte,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1261,42
 brackets,corte_rendimento_tributavel_anual_rs,string,See data/trusted/irpf_distribution_data_dictionary.csv.,data/trusted/irpf_distribution_brackets_all_sources.csv,False,1302,1261,42

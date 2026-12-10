@@ -3,14 +3,12 @@ from __future__ import annotations
 import argparse
 import csv
 import hashlib
-import re
 from collections import Counter, defaultdict
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PROJECT_ROOT = ROOT.parent
-DEFAULT_EXTERNAL_SOURCE_ROOT = PROJECT_ROOT / "outputs" / "fontes-pedro-souza-irpf"
+DEFAULT_RAW_PDF_MANIFEST = ROOT / "data" / "raw" / "manifests" / "irpf_raw_pdf_manifest.csv"
 DEFAULT_REFINED_EXTRACTIONS_DIR = ROOT / "data" / "refined" / "extractions"
 DEFAULT_REFINED_MANIFEST = ROOT / "data" / "refined" / "irpf_extracted_tables_manifest.csv"
 DEFAULT_REFINED_LONG = ROOT / "data" / "refined" / "irpf_extracted_values_long.csv"
@@ -18,8 +16,21 @@ DEFAULT_TRUSTED_BRACKETS = ROOT / "data" / "trusted" / "irpf_distribution_bracke
 DEFAULT_TRUSTED_TOTALS = ROOT / "data" / "trusted" / "irpf_distribution_totals_all_sources.csv"
 DEFAULT_TRUSTED_DICTIONARY = ROOT / "data" / "trusted" / "irpf_distribution_data_dictionary.csv"
 
-USER_DESKTOP_RE = re.compile(r"C:/Users/[^/]+/Desktop/", flags=re.IGNORECASE)
-USER_HOME_RE = re.compile(r"C:/Users/[^/]+/", flags=re.IGNORECASE)
+SOURCE_DOCUMENT_FIELDS = {
+    "arquivo_fonte",
+    "arquivo_pdf",
+    "arquivo_fonte_primaria",
+    "source_document",
+    "source_file",
+}
+LOCAL_AUXILIARY_FIELDS = {
+    "arquivo_ocr",
+    "arquivo_ocr_xml",
+    "arquivo_texto_extraido",
+    "arquivo_texto_primaria",
+    "arquivo_xlsx",
+    "arquivo_fonte_cruzamento",
+}
 
 META_COLUMNS = [
     "source_table_id",
@@ -39,26 +50,6 @@ def clean(value: str | None) -> str:
     return str(value).replace("\n", " ").strip()
 
 
-def normalize_path_text(value: str) -> str:
-    value = clean(value)
-    if not value:
-        return ""
-    if ":\\\\" in value or ":\\" in value or "outputs\\" in value:
-        value = value.replace("\\", "/")
-
-    project_prefix = PROJECT_ROOT.resolve().as_posix().rstrip("/") + "/"
-    repo_prefix = ROOT.resolve().as_posix().rstrip("/") + "/"
-    value = value.replace(project_prefix, "")
-    value = value.replace(repo_prefix, "")
-    value = USER_DESKTOP_RE.sub("local-desktop:/", value)
-    value = USER_HOME_RE.sub("local-user:/", value)
-    return value
-
-
-def sanitize_row(row: dict[str, str]) -> dict[str, str]:
-    return {field: normalize_path_text(value) for field, value in row.items()}
-
-
 def sha256_file(path: Path) -> str:
     digest = hashlib.sha256()
     with path.open("rb") as f:
@@ -71,8 +62,79 @@ def read_csv(path: Path) -> tuple[list[str], list[dict[str, str]]]:
     with path.open(encoding="utf-8-sig", newline="") as f:
         reader = csv.DictReader(f, delimiter=";")
         fieldnames = list(reader.fieldnames or [])
-        rows = [sanitize_row(row) for row in reader]
+        rows = [{field: clean(value) for field, value in row.items()} for row in reader]
     return fieldnames, rows
+
+
+def raw_pdf_index(manifest: Path = DEFAULT_RAW_PDF_MANIFEST) -> dict[str, str]:
+    fields, rows = read_csv(manifest)
+    if "repository_path" not in fields:
+        raise ValueError("raw PDF manifest has no repository_path column")
+    index = {}
+    for row in rows:
+        reference = row["repository_path"]
+        path = PurePosixPath(reference)
+        if (
+            not path.is_relative_to("data/raw/pdfs")
+            or path.suffix.lower() != ".pdf"
+            or ".." in path.parts
+            or "\\" in reference
+        ):
+            raise ValueError("raw PDF manifest contains a non-repository path")
+        key = path.name.casefold()
+        if key in index:
+            raise ValueError(f"raw PDF basename is ambiguous: {path.name}")
+        index[key] = reference
+    return index
+
+
+def is_local_auxiliary_field(field: str) -> bool:
+    return field in LOCAL_AUXILIARY_FIELDS or field.startswith("arquivo_imagem")
+
+
+def repository_source_document(value: str, pdf_index: dict[str, str]) -> str:
+    value = clean(value).replace("\\", "/")
+    if not value:
+        return ""
+    basename = PurePosixPath(value).name.casefold()
+    try:
+        return pdf_index[basename]
+    except KeyError as exc:
+        raise FileNotFoundError(
+            f"source document is not indexed in the raw PDF manifest: {basename}"
+        ) from exc
+
+
+def normalize_extraction_table(
+    fields: list[str],
+    rows: list[dict[str, str]],
+    pdf_index: dict[str, str],
+) -> tuple[list[str], list[dict[str, str]]]:
+    output_fields: list[str] = []
+    for field in fields:
+        if is_local_auxiliary_field(field):
+            continue
+        normalized = "source_document" if field in SOURCE_DOCUMENT_FIELDS else field
+        if normalized not in output_fields:
+            output_fields.append(normalized)
+
+    output_rows: list[dict[str, str]] = []
+    for row in rows:
+        normalized_row: dict[str, str] = {}
+        for field in fields:
+            if is_local_auxiliary_field(field):
+                continue
+            target = "source_document" if field in SOURCE_DOCUMENT_FIELDS else field
+            value = clean(row.get(field))
+            if field in SOURCE_DOCUMENT_FIELDS:
+                value = repository_source_document(value, pdf_index)
+            if value and normalized_row.get(target) not in {None, "", value}:
+                raise ValueError(f"conflicting values for {target}")
+            if value or target not in normalized_row:
+                normalized_row[target] = value
+        output_rows.append(normalized_row)
+
+    return output_fields, output_rows
 
 
 def write_csv(path: Path, fieldnames: list[str], rows: list[dict[str, str]]) -> None:
@@ -148,13 +210,6 @@ def iter_source_csvs(source_root: Path) -> list[Path]:
     return sorted(source_root.glob("irpf_*.csv"), key=lambda path: path.name.lower())
 
 
-def same_path(left: Path, right: Path) -> bool:
-    try:
-        return left.resolve() == right.resolve()
-    except FileNotFoundError:
-        return left.absolute() == right.absolute()
-
-
 def load_or_copy_extractions(source_root: Path, refined_dir: Path) -> list[dict[str, object]]:
     source_paths = iter_source_csvs(source_root)
     if not source_paths:
@@ -162,15 +217,13 @@ def load_or_copy_extractions(source_root: Path, refined_dir: Path) -> list[dict[
 
     refined_dir.mkdir(parents=True, exist_ok=True)
     records: list[dict[str, object]] = []
-    copying_from_external = not same_path(source_root, refined_dir)
+    pdf_index = raw_pdf_index()
 
     for source_path in source_paths:
         fields, rows = read_csv(source_path)
+        fields, rows = normalize_extraction_table(fields, rows, pdf_index)
         output_path = refined_dir / source_path.name
-        if copying_from_external:
-            write_csv(output_path, fields, rows)
-        elif not output_path.exists():
-            raise FileNotFoundError(f"refined extraction not found: {output_path}")
+        write_csv(output_path, fields, rows)
 
         records.append(
             {
@@ -189,8 +242,6 @@ def load_or_copy_extractions(source_root: Path, refined_dir: Path) -> list[dict[
 def source_root_for_build(args_source_root: Path | None, refined_dir: Path) -> Path:
     if args_source_root is not None:
         return args_source_root
-    if DEFAULT_EXTERNAL_SOURCE_ROOT.exists():
-        return DEFAULT_EXTERNAL_SOURCE_ROOT
     return refined_dir
 
 
@@ -426,8 +477,8 @@ def parse_args() -> argparse.Namespace:
         type=Path,
         default=None,
         help=(
-            "Directory containing extracted irpf_*.csv files. Defaults to the local "
-            "research workspace when present, otherwise data/refined/extractions."
+            "Directory containing extracted irpf_*.csv files. Defaults to the "
+            "versioned data/refined/extractions directory."
         ),
     )
     return parser.parse_args()

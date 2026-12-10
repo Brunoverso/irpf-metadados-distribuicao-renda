@@ -4,7 +4,7 @@ The `data` directory contains the empirical material used by the historical IRPF
 
 | Directory | Content | Produced or consumed by |
 | --- | --- | --- |
-| `raw/` | source PDFs, bibliographic links, checksums, and redistribution notes | consumed by Stages 00-01 |
+| `raw/` | source PDFs, bibliographic links, checksums, and source classifications | consumed by Stages 00-01 |
 | `metadata/` | yearly source inventory and annual exchange-rate/CPI factors | produced by Stages 00 and 02; consumed downstream |
 | `refined/` | source-specific transcriptions and consolidated audit tables | produced by Stage 01; consumed by Stages 02-04 |
 | `trusted/` | analysis-ready combined tables, conversions, and concept-compatible subsets | produced by Stage 02; consumed by Stages 03-04 |

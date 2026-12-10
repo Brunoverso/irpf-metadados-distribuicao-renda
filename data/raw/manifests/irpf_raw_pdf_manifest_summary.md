@@ -7,9 +7,9 @@ This summary describes the generated raw PDF manifest and the raw PDF files vers
 
 ## Access Categories
 
-- `local_copy_no_public_url_identified`: 39
 - `public_origin_no_public_url_identified`: 3
 - `public_url_identified`: 64
+- `repository_copy_no_public_url_identified`: 39
 
 ## Document Roles
 
@@ -18,9 +18,9 @@ This summary describes the generated raw PDF manifest and the raw PDF files vers
 
 ## Files
 
-- `irpf_raw_pdf_manifest.csv`: one row per local raw PDF file, including relative path, SHA-256 checksum, size, identified public URLs, and redistribution notes.
+- `irpf_raw_pdf_manifest.csv`: one row per versioned raw PDF file, including its repository path, SHA-256 checksum, size, identified public URLs, and source classifications.
 
-The manifest can be regenerated locally with:
+The manifest can be regenerated with:
 
 ```powershell
 python src/stage_00_build_metadata.py

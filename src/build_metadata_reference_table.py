@@ -147,11 +147,8 @@ def source_reference(row: dict[str, str]) -> str:
     link = value(row, "pdf_download_url", "link_pdf_download") or value(
         row, "primary_source_url", "link_fonte_principal"
     )
-    local_file = value(row, "local_file", "arquivo_local")
     if link:
         return f"{source} URL: {link}"
-    if local_file:
-        return f"{source} Arquivo local: {local_file}"
     return source
 
 

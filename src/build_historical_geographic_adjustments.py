@@ -154,6 +154,9 @@ def write_csv(path: Path, fields: list[str], rows: list[dict[str, str]]) -> None
 
 def load_scaling_metadata(path: Path) -> dict[int, dict[str, str]]:
     rows = read_csv(path)
+    for row in rows:
+        if None in row or None in row.values():
+            raise ValueError(f"misaligned scaling metadata fields for {row.get('calendar_year')}")
     by_year = {int(row["calendar_year"]): row for row in rows}
     if set(by_year) != EXPECTED_YEARS:
         missing = sorted(EXPECTED_YEARS - set(by_year))
@@ -162,6 +165,8 @@ def load_scaling_metadata(path: Path) -> dict[int, dict[str, str]]:
     for year, row in by_year.items():
         if decimal_value(row["pedro_replication_factor"]) <= 1:
             raise ValueError(f"invalid scaling factor for {year}")
+        if not row["weight_source_file"].startswith("data/raw/pdfs/"):
+            raise ValueError(f"invalid source PDF reference for {year}")
     return by_year
 
 
@@ -274,7 +279,7 @@ def aggregate_four_state_rows(rows: list[dict[str, str]]) -> list[dict[str, str]
                 "income_concept": clean(first["income_concept"]),
                 "distribution_source": clean(first["source"]),
                 "distribution_source_url": clean(first["source_url"]),
-                "distribution_source_file": clean(first["source_file"]),
+                "distribution_source_file": clean(first["source_document"]),
                 "distribution_pdf_page": clean(first["pdf_page"]),
                 "distribution_printed_page": clean(first["printed_page"]),
             }

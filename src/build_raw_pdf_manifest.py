@@ -10,7 +10,6 @@ from urllib.parse import unquote, urlparse
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PROJECT_ROOT = ROOT.parent
 DEFAULT_SOURCE_ROOT = ROOT / "data" / "raw" / "pdfs"
 DEFAULT_TRUSTED_METADATA = ROOT / "data" / "metadata" / "irpf_distribution_source_metadata_yearly.csv"
 DEFAULT_OUTPUT_CSV = ROOT / "data" / "raw" / "manifests" / "irpf_raw_pdf_manifest.csv"
@@ -18,7 +17,7 @@ DEFAULT_OUTPUT_SUMMARY = ROOT / "data" / "raw" / "manifests" / "irpf_raw_pdf_man
 
 URL_RE = re.compile(r"https?://[^\s<>)\"'`;|]+")
 PDF_REF_RE = re.compile(
-    r"(?:outputs[\\/]+fontes-pedro-souza-irpf[\\/]+)?[^\s;\"'<>,|]*?\.pdf",
+    r"[^\s;\"'<>,|]*?\.pdf",
     re.IGNORECASE,
 )
 
@@ -27,8 +26,7 @@ OUTPUT_FIELDS = [
     "manifest_id",
     "file_name",
     "document_role",
-    "workspace_relative_path",
-    "source_root_relative_path",
+    "repository_path",
     "size_bytes",
     "size_mb",
     "sha256",
@@ -38,7 +36,6 @@ OUTPUT_FIELDS = [
     "trusted_metadata_sources",
     "source_blocks",
     "access_category",
-    "redistribution_status",
     "manifest_evidence_files",
     "notes",
 ]
@@ -54,11 +51,8 @@ def normalize_path_text(value: str) -> str:
     return unquote(clean(value).strip("`'\"")).replace("\\", "/")
 
 
-def workspace_relative(path: Path) -> str:
-    try:
-        return path.resolve().relative_to(PROJECT_ROOT.resolve()).as_posix()
-    except ValueError:
-        return path.resolve().as_posix()
+def repository_relative(path: Path) -> str:
+    return path.resolve().relative_to(ROOT.resolve()).as_posix()
 
 
 def source_relative(path: Path, source_root: Path) -> str:
@@ -113,7 +107,7 @@ def resolve_pdf_reference(
     unique_basename_index: dict[str, str],
 ) -> str:
     ref = normalize_path_text(ref)
-    marker = "outputs/fontes-pedro-souza-irpf/"
+    marker = "data/raw/pdfs/"
     if marker in ref:
         ref = ref.split(marker, 1)[1]
     ref = ref.lstrip("./")
@@ -159,7 +153,7 @@ def index_trusted_metadata(
 
     for row in rows:
         candidates = [
-            row.get("local_file", ""),
+            row.get("repository_pdf", ""),
             row.get("primary_source_url", ""),
             row.get("pdf_download_url", ""),
             row.get("alternative_url", ""),
@@ -206,29 +200,26 @@ def index_auxiliary_files(
                 lines = path.read_text(encoding="utf-8-sig", errors="ignore").splitlines()
             except OSError:
                 continue
-            evidence_file = workspace_relative(path)
+            evidence_file = repository_relative(path)
             for line in lines:
                 add_links_from_text(line, evidence_file, link_index, rel_index, unique_basename_index)
 
 
-def classify_access(rel_path: str, urls: set[str]) -> tuple[str, str, str]:
+def classify_access(rel_path: str, urls: set[str]) -> tuple[str, str]:
     rel_lower = rel_path.lower()
     if "pedro_herculano_anexos/" in rel_lower:
         return (
             "public_origin_no_public_url_identified",
-            "public_origin_confirmed_by_project_owner",
             "File received through correspondence from Pedro Herculano G. F. de Souza; the project owner reports public origin, but no direct public URL has been identified in the metadata.",
         )
     if urls:
         return (
             "public_url_identified",
-            "review_source_terms_before_redistribution",
             "At least one public URL was identified in the project metadata or auxiliary files.",
         )
     return (
-        "local_copy_no_public_url_identified",
-        "review_before_redistribution",
-        "No public URL was identified automatically; check the source manually before redistribution.",
+        "repository_copy_no_public_url_identified",
+        "No public URL was identified automatically.",
     )
 
 
@@ -263,15 +254,14 @@ def build_manifest(
         rel = source_relative(path, source_root)
         info = link_index[rel]
         urls = info["urls"]
-        access_category, redistribution_status, notes = classify_access(rel, urls)
+        access_category, notes = classify_access(rel, urls)
         size_bytes = path.stat().st_size
         rows.append(
             {
                 "manifest_id": f"PDF-{idx:04d}",
                 "file_name": path.name,
                 "document_role": classify_document_role(rel),
-                "workspace_relative_path": workspace_relative(path),
-                "source_root_relative_path": rel,
+                "repository_path": repository_relative(path),
                 "size_bytes": str(size_bytes),
                 "size_mb": f"{size_bytes / (1024 * 1024):.2f}",
                 "sha256": sha256_file(path),
@@ -281,7 +271,6 @@ def build_manifest(
                 "trusted_metadata_sources": join_values(info["trusted_sources"]),
                 "source_blocks": join_values(info["source_blocks"]),
                 "access_category": access_category,
-                "redistribution_status": redistribution_status,
                 "manifest_evidence_files": join_values(info["evidence_files"]),
                 "notes": notes,
             }
@@ -327,9 +316,9 @@ def write_summary(rows: list[dict[str, str]], output_summary: Path) -> None:
             "",
             "## Files",
             "",
-            "- `irpf_raw_pdf_manifest.csv`: one row per local raw PDF file, including relative path, SHA-256 checksum, size, identified public URLs, and redistribution notes.",
+            "- `irpf_raw_pdf_manifest.csv`: one row per versioned raw PDF file, including its repository path, SHA-256 checksum, size, identified public URLs, and source classifications.",
             "",
-            "The manifest can be regenerated locally with:",
+            "The manifest can be regenerated with:",
             "",
             "```powershell",
             "python src/stage_00_build_metadata.py",
@@ -341,13 +330,13 @@ def write_summary(rows: list[dict[str, str]], output_summary: Path) -> None:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Build a manifest of local raw PDF source files and known public links."
+        description="Build a manifest of versioned raw PDF source files and known public links."
     )
     parser.add_argument(
         "--source-root",
         type=Path,
         default=DEFAULT_SOURCE_ROOT,
-        help="Local source corpus root containing raw PDFs.",
+        help="Versioned source corpus root containing raw PDFs.",
     )
     parser.add_argument(
         "--trusted-metadata",
